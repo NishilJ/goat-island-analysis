@@ -1,0 +1,25 @@
+candidate,class,class_name,acres
+reference_augmented_18,11,Open Water,7.044480214865949
+reference_augmented_18,21,Developed,7.897487991690604
+reference_augmented_18,31,Barren Land (Rock/Sand/Clay),0.5218865656586532
+reference_augmented_18,41,Non-wetland forest,159.74275648173784
+reference_augmented_18,52,Low vegetation,48.28933364631345
+reference_augmented_18,81,Agriculture,16.578794253395056
+reference_augmented_18,90,Woody Wetlands,244.51472864786356
+reference_augmented_18,95,Emergent Herbaceous Wetlands,2.0153914912462003
+soils_water_23,11,Open Water,6.912031730399549
+soils_water_23,21,Developed,2.1409210250315205
+soils_water_23,31,Barren Land (Rock/Sand/Clay),0.16506639482006644
+soils_water_23,41,Non-wetland forest,35.12257050021701
+soils_water_23,52,Low vegetation,20.936744760949985
+soils_water_23,81,Agriculture,22.878993059281903
+soils_water_23,90,Woody Wetlands,393.40560519708936
+soils_water_23,95,Emergent Herbaceous Wetlands,5.04292662498191
+soils_water_embeddings_87,11,Open Water,7.91527957915624
+soils_water_embeddings_87,21,Developed,1.1011015798176886
+soils_water_embeddings_87,31,Barren Land (Rock/Sand/Clay),0.0
+soils_water_embeddings_87,41,Non-wetland forest,24.292435841274088
+soils_water_embeddings_87,52,Low vegetation,34.684699764257196
+soils_water_embeddings_87,81,Agriculture,5.509461585191918
+soils_water_embeddings_87,90,Woody Wetlands,413.09397357086726
+soils_water_embeddings_87,95,Emergent Herbaceous Wetlands,0.00790737220694929

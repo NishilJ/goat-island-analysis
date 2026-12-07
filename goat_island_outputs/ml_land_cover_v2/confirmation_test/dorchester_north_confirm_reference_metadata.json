@@ -1,0 +1,66 @@
+{
+  "bounds": [
+    -76.09,
+    38.53,
+    -76.03,
+    38.59
+  ],
+  "coverage": {
+    "total_2m_cells": 8707875,
+    "pure_mapped_cells": 6813707,
+    "mixed_mapped_cells": 102101,
+    "excluded_or_nodata_cells": 1792067
+  },
+  "population": [
+    {
+      "site": "dorchester_north_confirm",
+      "class": 11,
+      "eligible_pure_cells": 1718635
+    },
+    {
+      "site": "dorchester_north_confirm",
+      "class": 21,
+      "eligible_pure_cells": 2092187
+    },
+    {
+      "site": "dorchester_north_confirm",
+      "class": 31,
+      "eligible_pure_cells": 711
+    },
+    {
+      "site": "dorchester_north_confirm",
+      "class": 41,
+      "eligible_pure_cells": 1099978
+    },
+    {
+      "site": "dorchester_north_confirm",
+      "class": 52,
+      "eligible_pure_cells": 120634
+    },
+    {
+      "site": "dorchester_north_confirm",
+      "class": 81,
+      "eligible_pure_cells": 1180380
+    },
+    {
+      "site": "dorchester_north_confirm",
+      "class": 90,
+      "eligible_pure_cells": 541558
+    },
+    {
+      "site": "dorchester_north_confirm",
+      "class": 95,
+      "eligible_pure_cells": 59624
+    }
+  ],
+  "source_sha256": "019b9c940400e27bdbc95095c8901490e4c76f964547e1b0684e8095ecd7be6b",
+  "projection": "EPSG:5070",
+  "transform": [
+    2.0,
+    0.0,
+    1705403.0000000005,
+    0.0,
+    -2.0,
+    1909336.9999999981
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "sites": [
+    [
+      "pg_southwest_confirm",
+      "prince_georges",
+      [
+        -76.98,
+        38.65,
+        -76.92,
+        38.71
+      ]
+    ],
+    [
+      "dorchester_north_confirm",
+      "dorchester",
+      [
+        -76.09,
+        38.53,
+        -76.03,
+        38.59
+      ]
+    ]
+  ],
+  "model_sha256": "0ac1b487821069a2b5ac3a3cd4d858cdfd396b781b1c99cbdd2307effd92951b",
+  "selection_sha256": "84319e1d1db3c77477376a371e6dc3fd7d9f4b36fc4c6a95ff4a68969771fd2f",
+  "policy": "Selected corrected model only; no fitting, tuning, or candidate reselection. This check follows the documented CSV-category implementation correction.",
+  "classes": [
+    11,
+    21,
+    31,
+    41,
+    52,
+    81,
+    90,
+    95
+  ],
+  "seed": 6379,
+  "signature": "c22bf6ef9c382b0f7ed0eb3f395531fd641efbfc81b3e905332726dc501fc996",
+  "declared_utc": "2026-12-07T01:37:56.442885+00:00"
+}

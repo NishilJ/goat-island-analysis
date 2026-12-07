@@ -1,0 +1,7 @@
+{
+  "zip": "C:\\Users\\Nishil\\Downloads\\soils data.zip",
+  "zip_sha256": "4dbb557135acb6cced460d5890e9b16ced81a90746808aaac333d18e15f3e2c6",
+  "preserve_coverage_pct": 100.00000000000001,
+  "buffer_coverage_pct": 79.02289481509426,
+  "interpretation": "Hydric percentage describes map-unit components; components are not located at precise subpixel positions. Unknown ratings remain missing."
+}

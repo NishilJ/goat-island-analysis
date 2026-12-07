@@ -1,0 +1,5 @@
+{
+  "samples": 3670,
+  "macro_f1": 0.9264668167456126,
+  "note": "Previously examined NLCD-labelled samples, diagnostic only; not used for final selection."
+}

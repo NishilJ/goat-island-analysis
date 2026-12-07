@@ -1,0 +1,10 @@
+{
+  "samples": 280,
+  "labels_completed": 0,
+  "year": 2022,
+  "seed": 6379,
+  "original_prediction_sha256": "4d60811abdfaf0d42321a896b172133c55306fc2408d8c44c278c64f37b07222",
+  "imagery_sha256": "2d829242ffd2521d93a244ebf7a068457e3a3628d74a82aeb7a5b155890eb634",
+  "role": "Local validation only, not training or development.",
+  "stratification": "40 random cells per available original predicted class; design weights in a separate hidden table."
+}

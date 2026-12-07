@@ -1,0 +1,13 @@
+{
+  "original_artifacts_unchanged": true,
+  "fresh_samples": 2157,
+  "minimum_fresh_to_training_distance_m": 3366.8436257103917,
+  "sample_ids_unique_and_roles_disjoint": true,
+  "soil_percentages_valid": true,
+  "embedding_norms_valid": true,
+  "no_identifier_or_target_columns_in_model": true,
+  "test_metrics_recomputed": true,
+  "selection_frozen_before_test": true,
+  "local_raster_alignment_and_coverage_valid": true,
+  "local_reference_labels_intentionally_blank": true
+}

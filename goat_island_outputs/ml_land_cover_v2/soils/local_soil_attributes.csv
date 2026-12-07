@@ -1,0 +1,170 @@
+AREASYMBOL,SPATIALVER,MUSYM,mukey,muname,hydric_pct,drainage_class,soil_flood_frequency,ponding_pct,parcel_acres
+TX113,6,3,364811,"Arents, loamy, hilly, rarely flooded",0,Well drained,Rare,0,0.0
+TX113,6,37,364819,"Frio silty clay, 0 to 1 percent slopes, frequently flooded",2,Well drained,Frequent,2,0.0
+TX113,6,48,364831,"Lewisville silty clay, 5 to 8 percent slopes",0,Well drained,None,0,0.0
+TX113,6,44,364827,"Houston Black clay, 1 to 3 percent slopes",0,Moderately well drained,None,0,0.0
+TX113,6,51,364835,"Mabank fine sandy loam, 0 to 1 percent slopes",0,Moderately well drained,None,0,0.0
+TX113,6,60,364845,"Silawa fine sandy loam, 1 to 3 percent slopes",0,Well drained,None,0,0.0
+TX113,6,7,364855,"Austin-Lewisville complex, 5 to 8 percent slopes, erode d",0,Well drained,None,0,0.0
+TX113,6,5,364833,"Austin silty clay, 1 to 3 percent slopes",0,Well drained,None,0,0.0
+TX113,6,3,364811,"Arents, loamy, hilly, rarely flooded",0,Well drained,Rare,0,0.0
+TX113,6,72,364858,"Trinity clay, 0 to 1 percent slopes, occasionally flooded",1,Moderately well drained,Occasional,0,1.5905944354146433
+TX113,6,18,364798,"Burleson clay, 0 to 1 percent slopes",0,Moderately well drained,None,0,0.0
+TX113,6,30,364812,"Eddy-Stephen complex, 1 to 5 percent slopes",0,Well drained,None,0,0.0
+TX113,6,5,364833,"Austin silty clay, 1 to 3 percent slopes",0,Well drained,None,0,0.0
+TX113,6,48,364831,"Lewisville silty clay, 5 to 8 percent slopes",0,Well drained,None,0,0.0
+TX113,6,30,364812,"Eddy-Stephen complex, 1 to 5 percent slopes",0,Well drained,None,0,0.0
+TX113,6,3,364811,"Arents, loamy, hilly, rarely flooded",0,Well drained,Rare,0,0.0
+TX113,6,59,364843,"Seagoville clay, occasionally flooded",0,Moderately well drained,Occasional,0,0.0
+TX113,6,37,364819,"Frio silty clay, 0 to 1 percent slopes, frequently flooded",2,Well drained,Frequent,2,0.0
+TX113,6,16,364796,"Whitewright loam, 3 to 5 percent slopes",0,Well drained,None,0,0.0
+TX113,6,6,364844,"Austin silty clay, 2 to 5 percent slopes, moderately eroded",0,Well drained,None,0,0.0
+TX113,6,2,364800,"Arents loamy, gently undulating, frequently flooded",0,Well drained,Occasional,0,0.0
+TX113,6,25,364806,"Dutek loamy fine sand, 1 to 5 percent slopes",0,Well drained,None,0,0.0
+TX113,6,30,364812,"Eddy-Stephen complex, 1 to 5 percent slopes",0,Well drained,None,0,0.0
+TX113,6,44,364827,"Houston Black clay, 1 to 3 percent slopes",0,Moderately well drained,None,0,0.0
+TX113,6,46,364829,"Lewisville silty clay, 1 to 3 percent slopes",0,Well drained,None,0,0.0
+TX113,6,3,364811,"Arents, loamy, hilly, rarely flooded",0,Well drained,Rare,0,0.0
+TX113,6,73,364859,"Trinity clay, 0 to 1 percent slopes, frequently flooded",96,Moderately well drained,Frequent,0,41.31027737272152
+TX113,6,63,364848,"Silawa-Urban land complex, 2 to 6 percent slopes",0,Well drained,None,0,7.682653930529564
+TX113,6,W,364870,Water,0,,,0,0.0
+TX113,6,73,364859,"Trinity clay, 0 to 1 percent slopes, frequently flooded",96,Moderately well drained,Frequent,0,0.0
+TX113,6,78,364864,"Wilson clay loam, 0 to 1 percent slopes",0,Moderately well drained,None,0,0.6059044064725719
+TX113,6,61,364846,"Silawa fine sandy loam, 3 to 8 percent slopes",0,Well drained,None,0,0.0
+TX113,6,66,364851,Smithville loam,0,Well drained,None,0,0.0
+TX113,6,3,364811,"Arents, loamy, hilly, rarely flooded",0,Well drained,Rare,0,0.0
+TX113,6,64,364849,"Silstid loamy fine sand, 0 to 3 percent slopes",0,Well drained,None,0,0.0
+TX113,6,48,364831,"Lewisville silty clay, 5 to 8 percent slopes",0,Well drained,None,0,0.0
+TX113,6,76,364862,"Ustorthents, undulating",0,Well drained,None,0,0.0
+TX113,6,61,364846,"Silawa fine sandy loam, 3 to 8 percent slopes",0,Well drained,None,0,0.0
+TX113,6,64,364849,"Silstid loamy fine sand, 0 to 3 percent slopes",0,Well drained,None,0,0.0
+TX113,6,25,364806,"Dutek loamy fine sand, 1 to 5 percent slopes",0,Well drained,None,0,0.0
+TX113,6,43,364826,"Houston Black clay, 0 to 1 percent slopes",0,Moderately well drained,None,0,0.0
+TX113,6,66,364851,Smithville loam,0,Well drained,None,0,0.0
+TX113,6,60,364845,"Silawa fine sandy loam, 1 to 3 percent slopes",0,Well drained,None,0,0.0
+TX113,6,W,364870,Water,0,,,0,0.9571355660814185
+TX113,6,3,364811,"Arents, loamy, hilly, rarely flooded",0,Well drained,Rare,0,0.0
+TX113,6,46,364829,"Lewisville silty clay, 1 to 3 percent slopes",0,Well drained,None,0,0.0
+TX113,6,44,364827,"Houston Black clay, 1 to 3 percent slopes",0,Moderately well drained,None,0,0.0
+TX113,6,17,364797,"Branyon clay, 0 to 1 percent slopes",0,Moderately well drained,None,0,0.0
+TX113,6,7,364855,"Austin-Lewisville complex, 5 to 8 percent slopes, erode d",0,Well drained,None,0,0.0
+TX113,6,78,364864,"Wilson clay loam, 0 to 1 percent slopes",0,Moderately well drained,None,0,0.0
+TX113,6,72,364858,"Trinity clay, 0 to 1 percent slopes, occasionally flooded",1,Moderately well drained,Occasional,0,0.0
+TX113,6,3,364811,"Arents, loamy, hilly, rarely flooded",0,Well drained,Rare,0,0.0
+TX113,6,3,364811,"Arents, loamy, hilly, rarely flooded",0,Well drained,Rare,0,0.0
+TX113,6,73,364859,"Trinity clay, 0 to 1 percent slopes, frequently flooded",96,Moderately well drained,Frequent,0,0.0
+TX113,6,W,364870,Water,0,,,0,0.3344709994084504
+TX113,6,44,364827,"Houston Black clay, 1 to 3 percent slopes",0,Moderately well drained,None,0,0.0
+TX113,6,1,364789,"Altoga silty clay, 5 to 12 percent slopes, eroded",0,Well drained,None,0,0.0
+TX113,6,27,364808,"Eddy clay loam, 3 to 8 percent slopes",0,Well drained,None,0,0.0
+TX113,6,27,364808,"Eddy clay loam, 3 to 8 percent slopes",0,Well drained,None,0,0.0
+TX113,6,6,364844,"Austin silty clay, 2 to 5 percent slopes, moderately eroded",0,Well drained,None,0,0.0
+TX113,6,51,364835,"Mabank fine sandy loam, 0 to 1 percent slopes",0,Moderately well drained,None,0,0.0
+TX113,6,60,364845,"Silawa fine sandy loam, 1 to 3 percent slopes",0,Well drained,None,0,0.0
+TX113,6,62,364847,"Silawa fine sandy loam, 2 to 8 percent slopes, eroded",0,Well drained,None,0,0.0
+TX113,6,61,364846,"Silawa fine sandy loam, 3 to 8 percent slopes",0,Well drained,None,0,0.0
+TX113,6,3,364811,"Arents, loamy, hilly, rarely flooded",0,Well drained,Rare,0,0.0
+TX113,6,3,364811,"Arents, loamy, hilly, rarely flooded",0,Well drained,Rare,0,0.0
+TX113,6,64,364849,"Silstid loamy fine sand, 0 to 3 percent slopes",0,Well drained,None,0,0.0
+TX113,6,3,364811,"Arents, loamy, hilly, rarely flooded",0,Well drained,Rare,0,0.0
+TX113,6,2,364800,"Arents loamy, gently undulating, frequently flooded",0,Well drained,Occasional,0,0.0
+TX113,6,25,364806,"Dutek loamy fine sand, 1 to 5 percent slopes",0,Well drained,None,0,0.0
+TX113,6,3,364811,"Arents, loamy, hilly, rarely flooded",0,Well drained,Rare,0,0.0
+TX113,6,62,364847,"Silawa fine sandy loam, 2 to 8 percent slopes, eroded",0,Well drained,None,0,0.0
+TX113,6,61,364846,"Silawa fine sandy loam, 3 to 8 percent slopes",0,Well drained,None,0,0.0
+TX113,6,44,364827,"Houston Black clay, 1 to 3 percent slopes",0,Moderately well drained,None,0,0.0
+TX113,6,62,364847,"Silawa fine sandy loam, 2 to 8 percent slopes, eroded",0,Well drained,None,0,0.0
+TX113,6,6,364844,"Austin silty clay, 2 to 5 percent slopes, moderately eroded",0,Well drained,None,0,0.0
+TX113,6,27,364808,"Eddy clay loam, 3 to 8 percent slopes",0,Well drained,None,0,0.0
+TX113,6,47,364830,"Lewisville silty clay, 3 to 5 percent slopes, eroded",0,Well drained,None,0,0.0
+TX113,6,47,364830,"Lewisville silty clay, 3 to 5 percent slopes, eroded",0,Well drained,None,0,0.0
+TX113,6,6,364844,"Austin silty clay, 2 to 5 percent slopes, moderately eroded",0,Well drained,None,0,0.0
+TX113,6,42,364825,"Heiden clay, 2 to 5 percent slopes, moderately eroded",0,Well drained,None,0,0.0
+TX113,6,41,364824,"Heiden clay, 1 to 3 percent slopes",0,Well drained,None,0,0.0
+TX113,6,42,364825,"Heiden clay, 2 to 5 percent slopes, moderately eroded",0,Well drained,None,0,0.0
+TX113,6,42,364825,"Heiden clay, 2 to 5 percent slopes, moderately eroded",0,Well drained,None,0,0.0
+TX113,6,28,364809,"Eddy-Whitewright complex, 8 to 20 percent slopes",0,Well drained,None,0,0.0
+TX113,6,64,364849,"Silstid loamy fine sand, 0 to 3 percent slopes",0,Well drained,None,0,2.336976153375554
+TX113,6,48,364831,"Lewisville silty clay, 5 to 8 percent slopes",0,Well drained,None,0,0.0
+TX113,6,42,364825,"Heiden clay, 2 to 5 percent slopes, moderately eroded",0,Well drained,None,0,0.0
+TX113,6,1,364789,"Altoga silty clay, 5 to 12 percent slopes, eroded",0,Well drained,None,0,0.0
+TX113,6,78,364864,"Wilson clay loam, 0 to 1 percent slopes",0,Moderately well drained,None,0,0.0
+TX113,6,42,364825,"Heiden clay, 2 to 5 percent slopes, moderately eroded",0,Well drained,None,0,0.0
+TX113,6,66,364851,Smithville loam,0,Well drained,None,0,0.0
+TX113,6,17,364797,"Branyon clay, 0 to 1 percent slopes",0,Moderately well drained,None,0,0.0
+TX113,6,60,364845,"Silawa fine sandy loam, 1 to 3 percent slopes",0,Well drained,None,0,0.0
+TX113,6,27,364808,"Eddy clay loam, 3 to 8 percent slopes",0,Well drained,None,0,0.0
+TX113,6,61,364846,"Silawa fine sandy loam, 3 to 8 percent slopes",0,Well drained,None,0,0.0
+TX113,6,64,364849,"Silstid loamy fine sand, 0 to 3 percent slopes",0,Well drained,None,0,0.0
+TX113,6,72,364858,"Trinity clay, 0 to 1 percent slopes, occasionally flooded",1,Moderately well drained,Occasional,0,28.90531230712805
+TX113,6,33,364815,"Eufaula loamy fine sand, 0 to 2 percent slopes",0,Somewhat excessively drained,None,0,0.0
+TX113,6,27,364808,"Eddy clay loam, 3 to 8 percent slopes",0,Well drained,None,0,0.0
+TX113,6,30,364812,"Eddy-Stephen complex, 1 to 5 percent slopes",0,Well drained,None,0,0.0
+TX113,6,6,364844,"Austin silty clay, 2 to 5 percent slopes, moderately eroded",0,Well drained,None,0,0.0
+TX113,6,74,364860,"Trinity-Urban land complex, 0 to 1 percent slopes, occasionally flooded",0,Moderately well drained,Occasional,0,0.0
+TX113,6,20,364801,"Crockett fine sandy loam, 0 to 1 percent slopes",0,Moderately well drained,None,0,0.0
+TX113,6,72,364858,"Trinity clay, 0 to 1 percent slopes, occasionally flooded",1,Moderately well drained,Occasional,0,0.0
+TX113,6,46,364829,"Lewisville silty clay, 1 to 3 percent slopes",0,Well drained,None,0,0.0
+TX113,6,W,364870,Water,0,,,0,0.5344678625484465
+TX113,6,74,364860,"Trinity-Urban land complex, 0 to 1 percent slopes, occasionally flooded",0,Moderately well drained,Occasional,0,0.0
+TX113,6,1,364789,"Altoga silty clay, 5 to 12 percent slopes, eroded",0,Well drained,None,0,0.0
+TX113,6,5,364833,"Austin silty clay, 1 to 3 percent slopes",0,Well drained,None,0,0.0
+TX113,6,3,364811,"Arents, loamy, hilly, rarely flooded",0,Well drained,Rare,0,0.0
+TX113,6,48,364831,"Lewisville silty clay, 5 to 8 percent slopes",0,Well drained,None,0,0.0
+TX113,6,25,364806,"Dutek loamy fine sand, 1 to 5 percent slopes",0,Well drained,None,0,0.0
+TX113,6,W,364870,Water,0,,,0,0.0
+TX113,6,64,364849,"Silstid loamy fine sand, 0 to 3 percent slopes",0,Well drained,None,0,0.0
+TX113,6,72,364858,"Trinity clay, 0 to 1 percent slopes, occasionally flooded",1,Moderately well drained,Occasional,0,0.0
+TX113,6,25,364806,"Dutek loamy fine sand, 1 to 5 percent slopes",0,Well drained,None,0,0.0
+TX113,6,3,364811,"Arents, loamy, hilly, rarely flooded",0,Well drained,Rare,0,0.0
+TX113,6,79,364865,"Wilson clay loam, 1 to 3 percent slopes",0,Moderately well drained,None,0,0.0
+TX113,6,60,364845,"Silawa fine sandy loam, 1 to 3 percent slopes",0,Well drained,None,0,0.0
+TX113,6,78,364864,"Wilson clay loam, 0 to 1 percent slopes",0,Moderately well drained,None,0,0.0
+TX113,6,44,364827,"Houston Black clay, 1 to 3 percent slopes",0,Moderately well drained,None,0,0.0
+TX113,6,47,364830,"Lewisville silty clay, 3 to 5 percent slopes, eroded",0,Well drained,None,0,0.0
+TX113,6,3,364811,"Arents, loamy, hilly, rarely flooded",0,Well drained,Rare,0,0.0
+TX113,6,25,364806,"Dutek loamy fine sand, 1 to 5 percent slopes",0,Well drained,None,0,0.0
+TX113,6,M-W,364869,Miscellaneous water,0,,,0,0.0
+TX113,6,46,364829,"Lewisville silty clay, 1 to 3 percent slopes",0,Well drained,None,0,0.0
+TX113,6,43,364826,"Houston Black clay, 0 to 1 percent slopes",0,Moderately well drained,None,0,0.0
+TX113,6,25,364806,"Dutek loamy fine sand, 1 to 5 percent slopes",0,Well drained,None,0,0.0
+TX113,6,78,364864,"Wilson clay loam, 0 to 1 percent slopes",0,Moderately well drained,None,0,0.0
+TX113,6,56,364840,Pits and Dumps,0,Well drained,None,0,0.014958222607936387
+TX113,6,39,364821,"Gowen loam, occasionally flooded",0,Well drained,Occasional,0,0.0
+TX113,6,21,364802,"Crockett fine sandy loam, 1 to 3 percent slopes",0,Moderately well drained,None,0,0.0
+TX113,6,26,364807,"Eddy clay loam, 1 to 3 percent slopes",0,Well drained,None,0,0.0
+TX113,6,47,364830,"Lewisville silty clay, 3 to 5 percent slopes, eroded",0,Well drained,None,0,0.0
+TX113,6,17,364797,"Branyon clay, 0 to 1 percent slopes",0,Moderately well drained,None,0,0.0
+TX113,6,14,364794,"Bastsil fine sandy loam, 0 to 2 percent slopes",0,Well drained,None,0,0.0
+TX113,6,42,364825,"Heiden clay, 2 to 5 percent slopes, moderately eroded",0,Well drained,None,0,0.0
+TX113,6,3,364811,"Arents, loamy, hilly, rarely flooded",0,Well drained,Rare,0,0.0
+TX113,6,42,364825,"Heiden clay, 2 to 5 percent slopes, moderately eroded",0,Well drained,None,0,0.0
+TX113,6,64,364849,"Silstid loamy fine sand, 0 to 3 percent slopes",0,Well drained,None,0,0.0
+TX113,6,59,364843,"Seagoville clay, occasionally flooded",0,Moderately well drained,Occasional,0,51.953772062519676
+TX113,6,10,364790,"Axtell fine sandy loam, 0 to 1 percent slopes",0,Moderately well drained,None,0,0.0
+TX113,6,60,364845,"Silawa fine sandy loam, 1 to 3 percent slopes",0,Well drained,None,0,0.0
+TX113,6,63,364848,"Silawa-Urban land complex, 2 to 6 percent slopes",0,Well drained,None,0,7.302050440058902
+TX113,6,3,364811,"Arents, loamy, hilly, rarely flooded",0,Well drained,Rare,0,0.0
+TX113,6,60,364845,"Silawa fine sandy loam, 1 to 3 percent slopes",0,Well drained,None,0,0.0
+TX113,6,61,364846,"Silawa fine sandy loam, 3 to 8 percent slopes",0,Well drained,None,0,0.0
+TX113,6,19,364799,"Burleson clay, 1 to 3 percent slopes",0,Moderately well drained,None,0,0.0
+TX113,6,61,364846,"Silawa fine sandy loam, 3 to 8 percent slopes",0,Well drained,None,0,0.0
+TX113,6,17,364797,"Branyon clay, 0 to 1 percent slopes",0,Moderately well drained,None,0,0.0
+TX113,6,48,364831,"Lewisville silty clay, 5 to 8 percent slopes",0,Well drained,None,0,0.0
+TX113,6,33,364815,"Eufaula loamy fine sand, 0 to 2 percent slopes",0,Somewhat excessively drained,None,0,0.0
+TX113,6,64,364849,"Silstid loamy fine sand, 0 to 3 percent slopes",0,Well drained,None,0,7.740722077495633
+TX113,6,21,364802,"Crockett fine sandy loam, 1 to 3 percent slopes",0,Moderately well drained,None,0,0.0
+TX113,6,72,364858,"Trinity clay, 0 to 1 percent slopes, occasionally flooded",1,Moderately well drained,Occasional,0,0.0
+TX113,6,43,364826,"Houston Black clay, 0 to 1 percent slopes",0,Moderately well drained,None,0,0.0
+TX113,6,3,364811,"Arents, loamy, hilly, rarely flooded",0,Well drained,Rare,0,0.0
+TX113,6,64,364849,"Silstid loamy fine sand, 0 to 3 percent slopes",0,Well drained,None,0,9.514310602722189
+TX113,6,79,364865,"Wilson clay loam, 1 to 3 percent slopes",0,Moderately well drained,None,0,1.8691254158232444
+TX113,6,78,364864,"Wilson clay loam, 0 to 1 percent slopes",0,Moderately well drained,None,0,0.0
+TX113,6,3,364811,"Arents, loamy, hilly, rarely flooded",0,Well drained,Rare,0,0.0
+TX113,6,73,364859,"Trinity clay, 0 to 1 percent slopes, frequently flooded",96,Moderately well drained,Frequent,0,323.9245791048323
+TX113,6,73,364859,"Trinity clay, 0 to 1 percent slopes, frequently flooded",96,Moderately well drained,Frequent,0,0.0
+TX113,6,44,364827,"Houston Black clay, 1 to 3 percent slopes",0,Moderately well drained,None,0,0.0
+TX113,6,44,364827,"Houston Black clay, 1 to 3 percent slopes",0,Moderately well drained,None,0,0.0
+TX113,6,44,364827,"Houston Black clay, 1 to 3 percent slopes",0,Moderately well drained,None,0,0.0
+TX113,6,44,364827,"Houston Black clay, 1 to 3 percent slopes",0,Moderately well drained,None,0,0.0
+TX113,6,44,364827,"Houston Black clay, 1 to 3 percent slopes",0,Moderately well drained,None,0,0.0

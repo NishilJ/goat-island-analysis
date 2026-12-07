@@ -1,0 +1,262 @@
+{
+  "bounds": [
+    -76.77,
+    38.81,
+    -76.71,
+    38.87
+  ],
+  "crs": "EPSG:5070",
+  "transform": [
+    2.0,
+    0.0,
+    1641661.0000000005,
+    0.0,
+    -2.0,
+    1928041.9999999981
+  ],
+  "coverage": {
+    "total_2m_cells": 8674404,
+    "pure_mapped_cells": 7308689,
+    "mixed_mapped_cells": 271036,
+    "excluded_or_nodata_cells": 1094679
+  },
+  "population": [
+    {
+      "site": "pg_central_fresh",
+      "class": 11,
+      "eligible_pure_cells": 147451
+    },
+    {
+      "site": "pg_central_fresh",
+      "class": 21,
+      "eligible_pure_cells": 2171852
+    },
+    {
+      "site": "pg_central_fresh",
+      "class": 31,
+      "eligible_pure_cells": 2229
+    },
+    {
+      "site": "pg_central_fresh",
+      "class": 41,
+      "eligible_pure_cells": 4027895
+    },
+    {
+      "site": "pg_central_fresh",
+      "class": 52,
+      "eligible_pure_cells": 328401
+    },
+    {
+      "site": "pg_central_fresh",
+      "class": 81,
+      "eligible_pure_cells": 411232
+    },
+    {
+      "site": "pg_central_fresh",
+      "class": 90,
+      "eligible_pure_cells": 178680
+    },
+    {
+      "site": "pg_central_fresh",
+      "class": 95,
+      "eligible_pure_cells": 40949
+    }
+  ],
+  "raw_areas": [
+    {
+      "chesapeake_code": 0,
+      "area_m2": 110110,
+      "mapped_class": null
+    },
+    {
+      "chesapeake_code": 10,
+      "area_m2": 13284,
+      "mapped_class": 11
+    },
+    {
+      "chesapeake_code": 11,
+      "area_m2": 296572,
+      "mapped_class": 11
+    },
+    {
+      "chesapeake_code": 12,
+      "area_m2": 218592,
+      "mapped_class": 11
+    },
+    {
+      "chesapeake_code": 13,
+      "area_m2": 57153,
+      "mapped_class": 11
+    },
+    {
+      "chesapeake_code": 14,
+      "area_m2": 31348,
+      "mapped_class": 11
+    },
+    {
+      "chesapeake_code": 15,
+      "area_m2": 1435,
+      "mapped_class": 31
+    },
+    {
+      "chesapeake_code": 20,
+      "area_m2": 1410304,
+      "mapped_class": 21
+    },
+    {
+      "chesapeake_code": 21,
+      "area_m2": 1407529,
+      "mapped_class": 21
+    },
+    {
+      "chesapeake_code": 22,
+      "area_m2": 2596878,
+      "mapped_class": 21
+    },
+    {
+      "chesapeake_code": 23,
+      "area_m2": 203311,
+      "mapped_class": null
+    },
+    {
+      "chesapeake_code": 24,
+      "area_m2": 50792,
+      "mapped_class": null
+    },
+    {
+      "chesapeake_code": 25,
+      "area_m2": 410697,
+      "mapped_class": null
+    },
+    {
+      "chesapeake_code": 26,
+      "area_m2": 1342073,
+      "mapped_class": null
+    },
+    {
+      "chesapeake_code": 27,
+      "area_m2": 3939806,
+      "mapped_class": 21
+    },
+    {
+      "chesapeake_code": 28,
+      "area_m2": 129806,
+      "mapped_class": null
+    },
+    {
+      "chesapeake_code": 36,
+      "area_m2": 4608,
+      "mapped_class": null
+    },
+    {
+      "chesapeake_code": 37,
+      "area_m2": 1312513,
+      "mapped_class": null
+    },
+    {
+      "chesapeake_code": 38,
+      "area_m2": 9020,
+      "mapped_class": null
+    },
+    {
+      "chesapeake_code": 40,
+      "area_m2": 15008736,
+      "mapped_class": 41
+    },
+    {
+      "chesapeake_code": 41,
+      "area_m2": 1765267,
+      "mapped_class": 41
+    },
+    {
+      "chesapeake_code": 42,
+      "area_m2": 8909,
+      "mapped_class": 31
+    },
+    {
+      "chesapeake_code": 43,
+      "area_m2": 1547667,
+      "mapped_class": 52
+    },
+    {
+      "chesapeake_code": 44,
+      "area_m2": 112454,
+      "mapped_class": 52
+    },
+    {
+      "chesapeake_code": 46,
+      "area_m2": 53551,
+      "mapped_class": null
+    },
+    {
+      "chesapeake_code": 51,
+      "area_m2": 179456,
+      "mapped_class": 95
+    },
+    {
+      "chesapeake_code": 52,
+      "area_m2": 1682,
+      "mapped_class": 90
+    },
+    {
+      "chesapeake_code": 53,
+      "area_m2": 37820,
+      "mapped_class": 90
+    },
+    {
+      "chesapeake_code": 54,
+      "area_m2": 696877,
+      "mapped_class": 90
+    },
+    {
+      "chesapeake_code": 61,
+      "area_m2": 2707,
+      "mapped_class": 95
+    },
+    {
+      "chesapeake_code": 63,
+      "area_m2": 465,
+      "mapped_class": 90
+    },
+    {
+      "chesapeake_code": 64,
+      "area_m2": 11176,
+      "mapped_class": 90
+    },
+    {
+      "chesapeake_code": 71,
+      "area_m2": 14356,
+      "mapped_class": 95
+    },
+    {
+      "chesapeake_code": 73,
+      "area_m2": 16,
+      "mapped_class": 90
+    },
+    {
+      "chesapeake_code": 74,
+      "area_m2": 20876,
+      "mapped_class": 90
+    },
+    {
+      "chesapeake_code": 80,
+      "area_m2": 1055,
+      "mapped_class": 81
+    },
+    {
+      "chesapeake_code": 81,
+      "area_m2": 1249026,
+      "mapped_class": 81
+    },
+    {
+      "chesapeake_code": 85,
+      "area_m2": 2709,
+      "mapped_class": 81
+    },
+    {
+      "chesapeake_code": 86,
+      "area_m2": 436981,
+      "mapped_class": 81
+    }
+  ]
+}

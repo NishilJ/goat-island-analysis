@@ -1,0 +1,8 @@
+{
+  "completed_utc": "2026-12-07T01:32:17.244128+00:00",
+  "sample_sha256": "3dc67bd0071435e697d2c692c1271cea4a493101b7e3d7980bcb8edbffa49cb2",
+  "soil_service": "https://sdmdataaccess.sc.egov.usda.gov/Tabular/post.rest",
+  "base_feature_source": "Original notebook predictor functions, no training cells executed.",
+  "auxiliary_projection": "EPSG:5070, 10 m output; source water grid 30 m and embedding grid 10 m.",
+  "fine_labels": "Same declared conservative Chesapeake crosswalk; four native 1 m labels must map to one class."
+}

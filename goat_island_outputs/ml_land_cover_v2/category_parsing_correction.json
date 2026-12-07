@@ -1,0 +1,19 @@
+{
+  "corrected_utc": "2026-12-07T01:35:09.717797+00:00",
+  "reason": "Default CSV parsing treated the literal SSURGO flooding category None as missing. Only empty cells are now missing; None is retained as a valid no-flooding category in both fitting and inference.",
+  "initial_selection": {
+    "candidate": "soils_water_23",
+    "development_macro_f1": 0.5884148924319967,
+    "model_file": "models\\soils_water_23.joblib",
+    "model_sha256": "c7eb9a8e3df67fb4ccd588860d7b662b97f0202add698e30299b63d48925cb64",
+    "sample_sha256": "3dc67bd0071435e697d2c692c1271cea4a493101b7e3d7980bcb8edbffa49cb2",
+    "contract_signature": "4adcbefd47c1724c4493d2b040039e8654113605d26afe569e7a51a9bc85e842",
+    "selected_utc": "2026-12-07T01:32:38.040147+00:00",
+    "fresh_test_used_for_selection": false
+  },
+  "archive": "archive\\initial_category_parsing",
+  "changed_labels_regions_weights_hyperparameters": false,
+  "selection_rule_unchanged": true,
+  "fresh_geographic_results_already_examined_before_implementation_fix": true,
+  "interpretation": "Corrected implementation on the prespecified geographic test; not a newly untouched test after this bug fix. No choices are based on fresh-test scores."
+}

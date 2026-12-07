@@ -1,0 +1,8 @@
+{
+  "checked_pixels": 16,
+  "remote_point_predictions_match_saved_raster": true,
+  "coarse_auxiliary_raster_point_values_match": true,
+  "maximum_auxiliary_difference": 0.0,
+  "soil_data_requeried_for_point_check": true,
+  "selected_model_sha256": "0ac1b487821069a2b5ac3a3cd4d858cdfd396b781b1c99cbdd2307effd92951b"
+}

@@ -1,0 +1,50 @@
+{
+  "original_model_sha256": "5c8ff66a9108f92d0b22e399746c949b94f77dc48d290227de340857456afc73",
+  "original_samples_sha256": "ce703393ef17e2e8e4207bbacf2162e3a811cc657aa981085d38d79eb20d6ccb",
+  "old_fine_samples_sha256": "afa002506298061d57bf1a566400b271f33820c85f72031620ef96e1eb2e6cbb",
+  "constraints_manifest_sha256": "cdfd7c418e6e02d7de693615d9347a6518aa9ebe69f839258a86309dbb3484c4",
+  "fresh_sites": [
+    [
+      "pg_central_fresh",
+      "prince_georges",
+      [
+        -76.77,
+        38.81,
+        -76.71,
+        38.87
+      ]
+    ],
+    [
+      "dorchester_east_fresh",
+      "dorchester",
+      [
+        -76.05,
+        38.38,
+        -75.99,
+        38.44
+      ]
+    ]
+  ],
+  "seed": 6379,
+  "selection_rule": "Maximize macro F1 on pg_north development samples; ties within 0.001 prefer fewer raw predictors. Fresh-test predictions are evaluated only after selection is frozen.",
+  "training": "Original NLCD train split (source weight 0.5) plus fine-reference pg_south and blackwater samples (weight 1).",
+  "development": "Previously examined pg_north fine-reference samples; not an untouched test.",
+  "test": "New spatial windows outside all old Chesapeake windows and all original NLCD regions; same counties, not a new-state generalization test.",
+  "model_parameters": {
+    "n_estimators": 300,
+    "min_samples_leaf": 3,
+    "max_features": "sqrt",
+    "class_weight": "balanced_subsample",
+    "random_state": 6379
+  },
+  "candidates": [
+    "reference_augmented_18",
+    "soils_water_23",
+    "soils_water_embeddings_87"
+  ],
+  "water_feature": "Distance to JRC GSW 1.4 occurrence >=75%, on a fixed 30 m EPSG:5070 grid, capped at 3000 m. Proximity proxy, not connected-drainage HAND or flood depth.",
+  "embeddings": "GOOGLE/SATELLITE_EMBEDDING/V1/ANNUAL, matching year, all 64 axes. Evaluated on a fixed 10 m EPSG:5070 grid; native information remains 10 m. Pretraining includes NLCD targets.",
+  "source_policy": "No NWI, FEMA, coordinates, map-unit IDs or source IDs enter features. NWI is not assumed to be independent wetland truth.",
+  "signature": "4adcbefd47c1724c4493d2b040039e8654113605d26afe569e7a51a9bc85e842",
+  "declared_utc": "2026-12-07T01:17:05.282020+00:00"
+}

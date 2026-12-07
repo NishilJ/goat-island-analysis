@@ -1,0 +1,4 @@
+candidate,raw_predictors,train_samples,development_samples,development_macro_f1,development_agreement
+reference_augmented_18,18,5711,1143,0.5734493699572377,0.5905511811023622
+soils_water_23,23,5711,1143,0.590828777102009,0.6097987751531059
+soils_water_embeddings_87,87,5711,1143,0.6002012170602966,0.6561679790026247

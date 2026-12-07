@@ -1,0 +1,10 @@
+mukey,muname,hydric_pct,drainage_class,soil_flood_frequency,parcel_acres
+364840,Pits and Dumps,0,Well drained,None,0.014958222607936387
+364843,"Seagoville clay, occasionally flooded",0,Moderately well drained,Occasional,51.953772062519676
+364848,"Silawa-Urban land complex, 2 to 6 percent slopes",0,Well drained,None,14.984704370588465
+364849,"Silstid loamy fine sand, 0 to 3 percent slopes",0,Well drained,None,19.592008833593376
+364858,"Trinity clay, 0 to 1 percent slopes, occasionally flooded",1,Moderately well drained,Occasional,30.495906742542694
+364859,"Trinity clay, 0 to 1 percent slopes, frequently flooded",96,Moderately well drained,Frequent,365.2348564775538
+364864,"Wilson clay loam, 0 to 1 percent slopes",0,Moderately well drained,None,0.6059044064725719
+364865,"Wilson clay loam, 1 to 3 percent slopes",0,Moderately well drained,None,1.8691254158232444
+364870,Water,0,,,1.8260744280383152

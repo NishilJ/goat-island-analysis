@@ -1,0 +1,11 @@
+{
+  "candidate": "soils_water_embeddings_87",
+  "development_macro_f1": 0.6002012170602966,
+  "model_file": "models\\soils_water_embeddings_87.joblib",
+  "model_sha256": "0ac1b487821069a2b5ac3a3cd4d858cdfd396b781b1c99cbdd2307effd92951b",
+  "sample_sha256": "3dc67bd0071435e697d2c692c1271cea4a493101b7e3d7980bcb8edbffa49cb2",
+  "contract_signature": "4adcbefd47c1724c4493d2b040039e8654113605d26afe569e7a51a9bc85e842",
+  "selected_utc": "2026-12-07T01:35:27.978099+00:00",
+  "fresh_test_used_for_selection": false,
+  "soil_category_parsing_revision": 2
+}

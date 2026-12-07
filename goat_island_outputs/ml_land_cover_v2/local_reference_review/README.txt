@@ -1,0 +1,9 @@
+Local reference review — labels intentionally blank
+
+Use review_labels.csv or review_points.geojson with the numbered PNG sheets. They show only 2022 NAIP-derived RGB, never model predictions. This is a stratified random pixel sample from the original model map; the hidden design table stores inclusion probabilities for later area-weighted estimates. Spatial autocorrelation still affects uncertainty. There are no sampled original Barren pixels because that class was absent from the original map; absence in this sample does not establish absence on the ground.
+
+Record visible_cover (water, woody vegetation, low vegetation, built surface, bare ground, agriculture, or uncertain), wetland_status (supported wetland, supported non-wetland, or uncertain), evidence_source/date, confidence, reviewer, and notes. Only enter reference_label when evidence supports the complete eight-class definition: 11 Open Water; 21 Developed; 31 Barren Land (Rock/Sand/Clay); 41 Non-wetland forest; 52 Low vegetation; 81 Agriculture; 90 Woody Wetlands; 95 Emergent Herbaceous Wetlands. Leave unresolved labels blank. Aerial appearance alone does not establish wetland status or agricultural land use.
+
+Do not use model outputs or the NLCD training map as reference labels. If soils, NWI, or another model input informs the reference, record that fact; agreement will not establish independent validation of that input. Field observations or separate authoritative evidence are needed for stronger wetland verification. The PNGs provide context and may not resolve every 2 m cell; use original imagery when needed.
+
+This entire local sample remains excluded from fitting and model selection. No independent local accuracy has been calculated because no reference labels have been supplied. The training and external-reference automation is complete independently of this human review.

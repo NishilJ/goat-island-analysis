@@ -1,0 +1,328 @@
+{
+  "query": "SELECT mukey, hydclprs, drclassdcd, flodfreqdcd, pondfreqprs FROM muaggatt WHERE mukey IN ('364789','364790','364794','364796','364797','364798','364799','364800','364801','364802','364806','364807','364808','364809','364811','364812','364815','364819','364821','364824','364825','364826','364827','364829','364830','364831','364833','364835','364840','364843','364844','364845','364846','364847','364848','364849','364851','364855','364858','364859','364860','364862','364864','364865','364869','364870')",
+  "rows": [
+    {
+      "mukey": "364789",
+      "hydclprs": "0",
+      "drclassdcd": "Well drained",
+      "flodfreqdcd": "None",
+      "pondfreqprs": "0"
+    },
+    {
+      "mukey": "364790",
+      "hydclprs": "0",
+      "drclassdcd": "Moderately well drained",
+      "flodfreqdcd": "None",
+      "pondfreqprs": "0"
+    },
+    {
+      "mukey": "364794",
+      "hydclprs": "0",
+      "drclassdcd": "Well drained",
+      "flodfreqdcd": "None",
+      "pondfreqprs": "0"
+    },
+    {
+      "mukey": "364796",
+      "hydclprs": "0",
+      "drclassdcd": "Well drained",
+      "flodfreqdcd": "None",
+      "pondfreqprs": "0"
+    },
+    {
+      "mukey": "364797",
+      "hydclprs": "0",
+      "drclassdcd": "Moderately well drained",
+      "flodfreqdcd": "None",
+      "pondfreqprs": "0"
+    },
+    {
+      "mukey": "364798",
+      "hydclprs": "0",
+      "drclassdcd": "Moderately well drained",
+      "flodfreqdcd": "None",
+      "pondfreqprs": "0"
+    },
+    {
+      "mukey": "364799",
+      "hydclprs": "0",
+      "drclassdcd": "Moderately well drained",
+      "flodfreqdcd": "None",
+      "pondfreqprs": "0"
+    },
+    {
+      "mukey": "364800",
+      "hydclprs": "0",
+      "drclassdcd": "Well drained",
+      "flodfreqdcd": "Occasional",
+      "pondfreqprs": "0"
+    },
+    {
+      "mukey": "364801",
+      "hydclprs": "0",
+      "drclassdcd": "Moderately well drained",
+      "flodfreqdcd": "None",
+      "pondfreqprs": "0"
+    },
+    {
+      "mukey": "364802",
+      "hydclprs": "0",
+      "drclassdcd": "Moderately well drained",
+      "flodfreqdcd": "None",
+      "pondfreqprs": "0"
+    },
+    {
+      "mukey": "364806",
+      "hydclprs": "0",
+      "drclassdcd": "Well drained",
+      "flodfreqdcd": "None",
+      "pondfreqprs": "0"
+    },
+    {
+      "mukey": "364807",
+      "hydclprs": "0",
+      "drclassdcd": "Well drained",
+      "flodfreqdcd": "None",
+      "pondfreqprs": "0"
+    },
+    {
+      "mukey": "364808",
+      "hydclprs": "0",
+      "drclassdcd": "Well drained",
+      "flodfreqdcd": "None",
+      "pondfreqprs": "0"
+    },
+    {
+      "mukey": "364809",
+      "hydclprs": "0",
+      "drclassdcd": "Well drained",
+      "flodfreqdcd": "None",
+      "pondfreqprs": "0"
+    },
+    {
+      "mukey": "364811",
+      "hydclprs": "0",
+      "drclassdcd": "Well drained",
+      "flodfreqdcd": "Rare",
+      "pondfreqprs": "0"
+    },
+    {
+      "mukey": "364812",
+      "hydclprs": "0",
+      "drclassdcd": "Well drained",
+      "flodfreqdcd": "None",
+      "pondfreqprs": "0"
+    },
+    {
+      "mukey": "364815",
+      "hydclprs": "0",
+      "drclassdcd": "Somewhat excessively drained",
+      "flodfreqdcd": "None",
+      "pondfreqprs": "0"
+    },
+    {
+      "mukey": "364819",
+      "hydclprs": "2",
+      "drclassdcd": "Well drained",
+      "flodfreqdcd": "Frequent",
+      "pondfreqprs": "2"
+    },
+    {
+      "mukey": "364821",
+      "hydclprs": "0",
+      "drclassdcd": "Well drained",
+      "flodfreqdcd": "Occasional",
+      "pondfreqprs": "0"
+    },
+    {
+      "mukey": "364824",
+      "hydclprs": "0",
+      "drclassdcd": "Well drained",
+      "flodfreqdcd": "None",
+      "pondfreqprs": "0"
+    },
+    {
+      "mukey": "364825",
+      "hydclprs": "0",
+      "drclassdcd": "Well drained",
+      "flodfreqdcd": "None",
+      "pondfreqprs": "0"
+    },
+    {
+      "mukey": "364826",
+      "hydclprs": "0",
+      "drclassdcd": "Moderately well drained",
+      "flodfreqdcd": "None",
+      "pondfreqprs": "0"
+    },
+    {
+      "mukey": "364827",
+      "hydclprs": "0",
+      "drclassdcd": "Moderately well drained",
+      "flodfreqdcd": "None",
+      "pondfreqprs": "0"
+    },
+    {
+      "mukey": "364829",
+      "hydclprs": "0",
+      "drclassdcd": "Well drained",
+      "flodfreqdcd": "None",
+      "pondfreqprs": "0"
+    },
+    {
+      "mukey": "364830",
+      "hydclprs": "0",
+      "drclassdcd": "Well drained",
+      "flodfreqdcd": "None",
+      "pondfreqprs": "0"
+    },
+    {
+      "mukey": "364831",
+      "hydclprs": "0",
+      "drclassdcd": "Well drained",
+      "flodfreqdcd": "None",
+      "pondfreqprs": "0"
+    },
+    {
+      "mukey": "364833",
+      "hydclprs": "0",
+      "drclassdcd": "Well drained",
+      "flodfreqdcd": "None",
+      "pondfreqprs": "0"
+    },
+    {
+      "mukey": "364835",
+      "hydclprs": "0",
+      "drclassdcd": "Moderately well drained",
+      "flodfreqdcd": "None",
+      "pondfreqprs": "0"
+    },
+    {
+      "mukey": "364840",
+      "hydclprs": "0",
+      "drclassdcd": "Well drained",
+      "flodfreqdcd": "None",
+      "pondfreqprs": "0"
+    },
+    {
+      "mukey": "364843",
+      "hydclprs": "0",
+      "drclassdcd": "Moderately well drained",
+      "flodfreqdcd": "Occasional",
+      "pondfreqprs": "0"
+    },
+    {
+      "mukey": "364844",
+      "hydclprs": "0",
+      "drclassdcd": "Well drained",
+      "flodfreqdcd": "None",
+      "pondfreqprs": "0"
+    },
+    {
+      "mukey": "364845",
+      "hydclprs": "0",
+      "drclassdcd": "Well drained",
+      "flodfreqdcd": "None",
+      "pondfreqprs": "0"
+    },
+    {
+      "mukey": "364846",
+      "hydclprs": "0",
+      "drclassdcd": "Well drained",
+      "flodfreqdcd": "None",
+      "pondfreqprs": "0"
+    },
+    {
+      "mukey": "364847",
+      "hydclprs": "0",
+      "drclassdcd": "Well drained",
+      "flodfreqdcd": "None",
+      "pondfreqprs": "0"
+    },
+    {
+      "mukey": "364848",
+      "hydclprs": "0",
+      "drclassdcd": "Well drained",
+      "flodfreqdcd": "None",
+      "pondfreqprs": "0"
+    },
+    {
+      "mukey": "364849",
+      "hydclprs": "0",
+      "drclassdcd": "Well drained",
+      "flodfreqdcd": "None",
+      "pondfreqprs": "0"
+    },
+    {
+      "mukey": "364851",
+      "hydclprs": "0",
+      "drclassdcd": "Well drained",
+      "flodfreqdcd": "None",
+      "pondfreqprs": "0"
+    },
+    {
+      "mukey": "364855",
+      "hydclprs": "0",
+      "drclassdcd": "Well drained",
+      "flodfreqdcd": "None",
+      "pondfreqprs": "0"
+    },
+    {
+      "mukey": "364858",
+      "hydclprs": "1",
+      "drclassdcd": "Moderately well drained",
+      "flodfreqdcd": "Occasional",
+      "pondfreqprs": "0"
+    },
+    {
+      "mukey": "364859",
+      "hydclprs": "96",
+      "drclassdcd": "Moderately well drained",
+      "flodfreqdcd": "Frequent",
+      "pondfreqprs": "0"
+    },
+    {
+      "mukey": "364860",
+      "hydclprs": "0",
+      "drclassdcd": "Moderately well drained",
+      "flodfreqdcd": "Occasional",
+      "pondfreqprs": "0"
+    },
+    {
+      "mukey": "364862",
+      "hydclprs": "0",
+      "drclassdcd": "Well drained",
+      "flodfreqdcd": "None",
+      "pondfreqprs": "0"
+    },
+    {
+      "mukey": "364864",
+      "hydclprs": "0",
+      "drclassdcd": "Moderately well drained",
+      "flodfreqdcd": "None",
+      "pondfreqprs": "0"
+    },
+    {
+      "mukey": "364865",
+      "hydclprs": "0",
+      "drclassdcd": "Moderately well drained",
+      "flodfreqdcd": "None",
+      "pondfreqprs": "0"
+    },
+    {
+      "mukey": "364869",
+      "hydclprs": "0",
+      "drclassdcd": null,
+      "flodfreqdcd": null,
+      "pondfreqprs": "0"
+    },
+    {
+      "mukey": "364870",
+      "hydclprs": "0",
+      "drclassdcd": null,
+      "flodfreqdcd": null,
+      "pondfreqprs": "0"
+    }
+  ],
+  "retrieved_utc": "2026-12-07T01:33:36.585677+00:00"
+}

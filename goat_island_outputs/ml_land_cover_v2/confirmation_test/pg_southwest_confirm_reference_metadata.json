@@ -1,0 +1,66 @@
+{
+  "bounds": [
+    -76.98,
+    38.65,
+    -76.92,
+    38.71
+  ],
+  "coverage": {
+    "total_2m_cells": 8693557,
+    "pure_mapped_cells": 6679105,
+    "mixed_mapped_cells": 228408,
+    "excluded_or_nodata_cells": 1786044
+  },
+  "population": [
+    {
+      "site": "pg_southwest_confirm",
+      "class": 11,
+      "eligible_pure_cells": 40340
+    },
+    {
+      "site": "pg_southwest_confirm",
+      "class": 21,
+      "eligible_pure_cells": 926237
+    },
+    {
+      "site": "pg_southwest_confirm",
+      "class": 31,
+      "eligible_pure_cells": 100435
+    },
+    {
+      "site": "pg_southwest_confirm",
+      "class": 41,
+      "eligible_pure_cells": 4370222
+    },
+    {
+      "site": "pg_southwest_confirm",
+      "class": 52,
+      "eligible_pure_cells": 410009
+    },
+    {
+      "site": "pg_southwest_confirm",
+      "class": 81,
+      "eligible_pure_cells": 385364
+    },
+    {
+      "site": "pg_southwest_confirm",
+      "class": 90,
+      "eligible_pure_cells": 419538
+    },
+    {
+      "site": "pg_southwest_confirm",
+      "class": 95,
+      "eligible_pure_cells": 26960
+    }
+  ],
+  "source_sha256": "7324c5dd2bf2c69d49f5403774a22b171cb1e0f569c0ede25f950584b2a53e2e",
+  "projection": "EPSG:5070",
+  "transform": [
+    2.0,
+    0.0,
+    1627539.0000000005,
+    0.0,
+    -2.0,
+    1906849.9999999981
+  ]
+}

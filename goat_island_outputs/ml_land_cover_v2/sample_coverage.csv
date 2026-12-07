@@ -1,0 +1,17 @@
+source,site,split,samples,base_valid,aux_valid,hydric_known
+chesapeake_fine,blackwater,train,1064,1064,1064,1064
+chesapeake_fine,dorchester_east_fresh,fresh_test,1050,1050,1050,1050
+chesapeake_fine,pg_central_fresh,fresh_test,1107,1107,1107,1107
+chesapeake_fine,pg_north,development,1143,1143,1143,1143
+chesapeake_fine,pg_south,train,1200,1200,1200,1200
+nlcd_weak,barrier_island_train,train,120,120,120,120
+nlcd_weak,coastal_marsh_holdout,historical_nlcd_diagnostic,360,360,360,358
+nlcd_weak,coastal_marsh_train,train,240,240,240,240
+nlcd_weak,missouri,historical_nlcd_diagnostic,820,820,820,820
+nlcd_weak,ne_texas,train,1291,1291,1291,1291
+nlcd_weak,north_texas,train,1556,1556,1556,1556
+nlcd_weak,north_texas_holdout,historical_nlcd_diagnostic,1276,1276,1276,1276
+nlcd_weak,red_river_holdout,historical_nlcd_diagnostic,1094,1094,1094,1094
+nlcd_weak,rocky_texas_train,historical_nlcd_diagnostic,120,120,120,120
+nlcd_weak,southeast_texas,train,120,120,120,120
+nlcd_weak,west_texas_train,train,120,120,120,120

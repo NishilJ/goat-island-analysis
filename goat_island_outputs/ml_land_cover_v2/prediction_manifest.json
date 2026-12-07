@@ -1,0 +1,19 @@
+{
+  "year": 2022,
+  "model": "soils_water_embeddings_87",
+  "model_sha256": "0ac1b487821069a2b5ac3a3cd4d858cdfd396b781b1c99cbdd2307effd92951b",
+  "output_scale_m": 2,
+  "coarse_auxiliary_scale_m": 10,
+  "water_source_scale_m": 30,
+  "parcel_mask": "Cell-center geometry mask on the original EPSG:26914 2 m grid.",
+  "valid_pixels": 492305,
+  "disagreement_original_pixels": 173685,
+  "disagreement_original_pct": 35.279958562273386,
+  "confidence": "Uncalibrated classifier maximum probability; not measured accuracy.",
+  "limitations": [
+    "SSURGO map-unit context, not pixel-scale soil measurements.",
+    "No local independent reference labels completed yet.",
+    "No environmental constraints output changed.",
+    "2022 model products are not a 2026 map."
+  ]
+}

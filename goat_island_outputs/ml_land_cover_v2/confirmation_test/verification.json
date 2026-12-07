@@ -1,0 +1,10 @@
+{
+  "selected_model_unchanged": true,
+  "model_frozen_before_declaration": true,
+  "requested_samples": 2291,
+  "valid_samples": 2291,
+  "all_eight_classes_represented": true,
+  "sample_sha256": "1459ff69bb42516b5767c5078c43c345f58b02990170f0647e59d5e7e3e10d14",
+  "model_sha256": "0ac1b487821069a2b5ac3a3cd4d858cdfd396b781b1c99cbdd2307effd92951b",
+  "limitations": "Same-counties mapped-reference agreement; not field truth or independent local Texas accuracy."
+}
