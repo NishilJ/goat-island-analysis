@@ -1,5 +1,9 @@
 {
-  "valid_cells": 492305,
-  "parcel_cells": 492305,
-  "valid_pct": 100.0
+  "valid_cells": 563835,
+  "parcel_cells": 563835,
+  "valid_pct": 100.0,
+  "boundary_hash": "d9021365b9b11b3c29bc4996969c3319bd87f20d81b439be923a9d543c1f7458",
+  "parcel_count": 8,
+  "vector_acres": 557.2827316578918,
+  "raster_acres": 557.3066510381567
 }

@@ -1,0 +1,9 @@
+{
+  "status": "refreshed",
+  "client_date": "2026-12-07",
+  "current_selected_parcels": 8,
+  "current_area_acres": 557.2827316578918,
+  "boundary_hash": "d9021365b9b11b3c29bc4996969c3319bd87f20d81b439be923a9d543c1f7458",
+  "model_refitted": false,
+  "v2_scope": "Unchanged; separate experiment and spatial refresh still pending."
+}

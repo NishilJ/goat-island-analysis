@@ -25,7 +25,8 @@
     "soil maps and area summaries",
     "trail screening maps and corridors",
     "existing mapped path overlay",
-    "USGS hydrography and separate Parsons Slough screen"
+    "USGS hydrography and separate Parsons Slough screen",
+    "Notebook 07 ML land-cover predictions, confidence, class areas and local NLCD agreement (2026-12-07)"
   ],
   "pending_spatial_refresh": [
     "vegetation",
@@ -33,11 +34,19 @@
     "land-cover parcel summaries",
     "flooding parcel summaries",
     "environmental constraints",
-    "ML local prediction/area maps",
+    "V2 ML local prediction/area maps",
     "demographics/accessibility outputs"
   ],
   "regional_ml_evaluations": "Existing regional holdout results remain historical evaluations; this boundary update does not refit the models.",
   "archive": "C:\\Users\\Nishil\\Documents\\GitHub\\goat-island-analysis\\goat_island_outputs\\boundary_updates\\2026-12-06_east_parcel",
   "original_shapefile_unchanged": true,
-  "validation": "Eight confirmed parcels; full prior and added geometry retained; complete soil coverage; regenerated candidate lines stay within project and avoid mapped NHD water / provisional slough buffer; notebook code validated."
+  "validation": "Eight confirmed parcels; full prior and added geometry retained; complete soil coverage; regenerated candidate lines stay within project and avoid mapped NHD water / provisional slough buffer; notebook code validated.",
+  "main_ml_refresh": {
+    "client_date": "2026-12-07",
+    "boundary_hash": "d9021365b9b11b3c29bc4996969c3319bd87f20d81b439be923a9d543c1f7458",
+    "model_refitted": false,
+    "model_sha256": "5c8ff66a9108f92d0b22e399746c949b94f77dc48d290227de340857456afc73",
+    "coverage_pct": 100.0,
+    "v2_refreshed": false
+  }
 }

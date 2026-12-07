@@ -1,0 +1,30 @@
+{
+  "model_unchanged": true,
+  "model_sha256": "5c8ff66a9108f92d0b22e399746c949b94f77dc48d290227de340857456afc73",
+  "boundary_hash": "d9021365b9b11b3c29bc4996969c3319bd87f20d81b439be923a9d543c1f7458",
+  "sample_sha256": "ce703393ef17e2e8e4207bbacf2162e3a811cc657aa981085d38d79eb20d6ccb",
+  "predictor_sha256": "0baac74a9152534d42a7fe0f97c8388cd4a7c264387934c09a33e877347d117b",
+  "old_predictions_archived": "C:\\Users\\Nishil\\Documents\\GitHub\\goat-island-analysis\\goat_island_outputs\\ml_land_cover\\archive\\before_eight_parcel_refresh_2026-12-07",
+  "coverage": {
+    "valid_cells": 563835,
+    "parcel_cells": 563835,
+    "valid_pct": 100.0,
+    "boundary_hash": "d9021365b9b11b3c29bc4996969c3319bd87f20d81b439be923a9d543c1f7458",
+    "parcel_count": 8,
+    "vector_acres": 557.2827316578918,
+    "raster_acres": 557.3066510381567
+  },
+  "holdout": {
+    "samples": 3670,
+    "agreement": 0.8683923705722071,
+    "macro_f1": 0.8093732408513218
+  },
+  "audit": {
+    "scene_ids_match": true,
+    "checked_old_cells": 24,
+    "max_abs_predictor_difference": 93.765625,
+    "reused_existing_cells": 0,
+    "requested_new_cells": 563835,
+    "reuse_verified": false
+  }
+}

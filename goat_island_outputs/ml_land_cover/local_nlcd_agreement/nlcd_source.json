@@ -1,0 +1,20 @@
+{
+  "source": "https://dmsdata.cr.usgs.gov/geoserver/mrlc_Land-Cover-Native_conus_year_data/wcs?service=WCS&request=GetCoverage&version=1.0.0&coverage=mrlc_Land-Cover-Native_conus_year_data%3ALand-Cover-Native_conus_year_data&crs=EPSG%3A5070&response_crs=EPSG%3A5070&bbox=-62115%2C1060545%2C-57195%2C1063275&width=164&height=91&format=GeoTIFF&time=2022-01-01T00%3A00%3A00.000Z&interpolation=nearest+neighbor",
+  "params": {
+    "service": "WCS",
+    "request": "GetCoverage",
+    "version": "1.0.0",
+    "coverage": "mrlc_Land-Cover-Native_conus_year_data:Land-Cover-Native_conus_year_data",
+    "crs": "EPSG:5070",
+    "response_crs": "EPSG:5070",
+    "bbox": "-62115,1060545,-57195,1063275",
+    "width": 164,
+    "height": 91,
+    "format": "GeoTIFF",
+    "time": "2022-01-01T00:00:00.000Z",
+    "interpolation": "nearest neighbor"
+  },
+  "signature": "e54334d3ebd1e0e5bfde5d2fbae50312275156aaae620ac3967353b00e64d76a",
+  "sha256": "f734f4b9b1505a8a6187fcbe90b58d8223adc5d6ed514311aaa93dd0b376409f",
+  "retrieved_utc": "2026-12-07T06:45:33.117018+00:00"
+}

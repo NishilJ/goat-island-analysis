@@ -1,0 +1,19 @@
+{
+  "comparison": "2022 NLCD; native 30 m majority; >=50% exact parcel overlap",
+  "cells": 2498,
+  "agreement": 0.5072057646116893,
+  "macro_f1_reference_present": 0.26710255198528565,
+  "macro_f1_all_eight": 0.26710255198528565,
+  "reference_classes_present": [
+    11,
+    21,
+    31,
+    41,
+    52,
+    81,
+    90,
+    95
+  ],
+  "boundary_hash": "d9021365b9b11b3c29bc4996969c3319bd87f20d81b439be923a9d543c1f7458",
+  "interpretation": "Map agreement with weak-label source, not independent local accuracy or 2 m validation."
+}
