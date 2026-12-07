@@ -1,0 +1,16 @@
+source_code,source_class,final_code,final_class
+11,Open water,11,Open Water
+21,Developed open space,21,Developed
+22,Developed low intensity,21,Developed
+23,Developed medium intensity,21,Developed
+24,Developed high intensity,21,Developed
+31,Barren,31,Barren Land (Rock/Sand/Clay)
+41,Deciduous forest,41,Non-wetland forest
+42,Evergreen forest,41,Non-wetland forest
+43,Mixed forest,41,Non-wetland forest
+52,Shrub,52,Low vegetation
+71,Herbaceous,52,Low vegetation
+81,Pasture/hay,81,Agriculture
+82,Crops,81,Agriculture
+90,Woody wetland,90,Woody Wetlands
+95,Herbaceous wetland,95,Emergent Herbaceous Wetlands

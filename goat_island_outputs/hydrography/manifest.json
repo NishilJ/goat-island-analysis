@@ -1,0 +1,42 @@
+{
+  "checked_date": "2026-12-06",
+  "source": "https://hydro.nationalmap.gov/arcgis/rest/services/nhd/MapServer",
+  "query_receipts": [
+    {
+      "layer": 6,
+      "features": 70,
+      "names": [
+        "Cottonwood Creek",
+        "Gravel Slough",
+        "Hickory Creek",
+        "Parsons Slough",
+        "Prairie Creek",
+        "Trinity River"
+      ],
+      "query": "https://hydro.nationalmap.gov/arcgis/rest/services/nhd/MapServer/6/query?f=geojson&where=1%3D1&geometry=-96.6679857412129%2C32.61272793983068%2C-96.61021533346546%2C32.64166512448083&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outSR=4326&outFields=%2A&returnGeometry=true&resultRecordCount=2000"
+    },
+    {
+      "layer": 9,
+      "features": 1,
+      "names": [],
+      "query": "https://hydro.nationalmap.gov/arcgis/rest/services/nhd/MapServer/9/query?f=geojson&where=1%3D1&geometry=-96.6679857412129%2C32.61272793983068%2C-96.61021533346546%2C32.64166512448083&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outSR=4326&outFields=%2A&returnGeometry=true&resultRecordCount=2000"
+    },
+    {
+      "layer": 12,
+      "features": 122,
+      "names": [
+        "Dallas Hunting and Fishing Club Lake"
+      ],
+      "query": "https://hydro.nationalmap.gov/arcgis/rest/services/nhd/MapServer/12/query?f=geojson&where=1%3D1&geometry=-96.6679857412129%2C32.61272793983068%2C-96.61021533346546%2C32.64166512448083&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outSR=4326&outFields=%2A&returnGeometry=true&resultRecordCount=2000"
+    }
+  ],
+  "water_types": "Area: StreamRiver (460); waterbody: LakePond (390), Reservoir (436). SwampMarsh (466) is not classified as open water here.",
+  "parsons_source_fdates_ms": [
+    1455926400000
+  ],
+  "screening_buffer_m": 20,
+  "buffer_interpretation": "Project screening assumption around mapped centerline, not channel width, engineering design or legal setback.",
+  "water_in_selected_parcels_acres": 8.717419231051185,
+  "parsons_buffer_in_selected_parcels_acres": 5.345581093995313,
+  "limits": "Legacy NHD geometry may differ from current banks or wetness. Full parcel boundary retains water and drainage portions."
+}

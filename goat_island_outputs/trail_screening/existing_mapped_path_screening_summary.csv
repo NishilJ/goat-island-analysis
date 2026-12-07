@@ -1,0 +1,3 @@
+subset,mapped_length_m,mapped_length_miles,source,priority_length_m,priority_pct,conditional_length_m,conditional_pct,mapped_water_length_m,mapped_water_pct,steep_length_m,steep_pct,drainage_buffer_length_m,drainage_buffer_pct
+all_mapped_paths_tracks,10454.436535360735,6.496085694146643,"OSM geometry, not the DORBA total network",852.0742223713187,8.15036008386766,9347.222602841604,89.40914769749544,174.6473143099696,1.6705569326404954,40.459250432685934,0.3870055578398503,0.0,0.0
+without_restrictive_tags_or_with_foot_permission,10022.35356973314,6.227601786649181,"OSM geometry, not the DORBA total network",571.6163279037298,5.703414112529158,9213.851364250893,91.93301054630649,174.6473143099696,1.7425778595298531,40.459250432685934,0.40369011281811346,0.0,0.0

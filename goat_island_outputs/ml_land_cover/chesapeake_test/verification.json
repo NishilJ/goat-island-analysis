@@ -1,0 +1,10 @@
+{
+  "old_nlcd_holdout_samples": 3670,
+  "old_nlcd_holdout_macro_f1_reproduced": 0.8093732408513218,
+  "old_nlcd_holdout_agreement_reproduced": 0.8683923705722071,
+  "reference_alignment": "All 3,407 samples checked against exact four native reference pixels.",
+  "predictor_schema": "Same ordered 18 predictors; reused original processing definitions.",
+  "all_predictors_valid": 3407,
+  "original_and_frozen_model_sha256": "5c8ff66a9108f92d0b22e399746c949b94f77dc48d290227de340857456afc73",
+  "original_model_unchanged": true
+}

@@ -1,0 +1,955 @@
+{
+  "link": {
+    "rel": "self",
+    "url": "https://www.sciencebase.gov/catalog/item/68011bdcd4be0263cab0ff4c"
+  },
+  "relatedItems": {
+    "link": {
+      "url": "https://www.sciencebase.gov/catalog/itemLinks?itemId=68011bdcd4be0263cab0ff4c",
+      "rel": "related"
+    }
+  },
+  "id": "68011bdcd4be0263cab0ff4c",
+  "title": "Land Use/Land Cover (LULC) Rasters: Maryland - Dorchester County (24019)",
+  "summary": "The Chesapeake Bay Land Use/Land Cover (LULC) Database facilitates the characterization of the landscape over time for three discrete time periods at 1-meter spatial resolution. The database was developed by Chesapeake Conservancy (CC) in cooperation with the University of Vermont\u2019s Spatial Analysis Laboratory and U.S. Geological Survey (USGS) as part of a 6-year Cooperative Agreement between Chesapeake Conservancy and the U.S. Environmental Protection Agency (EPA) and a separate Interagency Agreement between the USGS and EPA to provide geospatial support to the Chesapeake Bay Program Office.Three 56-class Land Use/Land Cover (LULC) raster products are produced per jurisdiction, representing 2013/14, 2017/18, and 2021/22. The data [...]",
+  "body": "The Chesapeake Bay Land Use/Land Cover (LULC) Database facilitates the characterization of the landscape over time for three discrete time periods at 1-meter spatial resolution. The database was developed by Chesapeake Conservancy (CC) in cooperation with the University of Vermont\u2019s Spatial Analysis Laboratory and U.S. Geological Survey (USGS) as part of a 6-year Cooperative Agreement between Chesapeake Conservancy and the U.S. Environmental Protection Agency (EPA) and a separate Interagency Agreement between the USGS and EPA to provide geospatial support to the Chesapeake Bay Program Office.<br><br>Three 56-class Land Use/Land Cover (LULC) raster products are produced per jurisdiction, representing 2013/14, 2017/18, and 2021/22. The data are organized by state and then county. The county data are stored as Cloud-Optimized GeoTIFFs (COGs) in their respective county folders. The county folders are named 'County Name (FIPS), State'. The 'Chesapeake States Mosaics' folder hosts Virtual Raster Tiles (VRTs) of state-level data. <br><br> The main page has a lulc_visualization_2024-Edition.zip that has ArcGIS Pro layer files and QGIS style files for four LULC classification schemas, including land cover. The visualization files can be applied to both the county COGs and state VRTs. See the User Guide on the main page for more detailed information about the LULC classification schemas.<br><br>The LULC files for Dorchester County are:<br>&nbsp;&nbsp;&nbsp;&nbsp;LULC for 2013: dorc_24019_lulc_2013_2024-Edition.tif<br>&nbsp;&nbsp;&nbsp;&nbsp;LULC for 2018: dorc_24019_lulc_2018_2024-Edition.tif<br>&nbsp;&nbsp;&nbsp;&nbsp;LULC for 2021: dorc_24019_lulc_2021_2024-Edition.tif<br>",
+  "citation": "Claggett, P. R., McDonald, S. M., O\u2019Neil-Dunne, J., MacFaden, S., Walker, K., Guinn, S., Ahmed, L., Buford, E., Kurtz, E., McCabe, P., Pickford, J. A., Royar, A., Schulze, K., 2025, Chesapeake Bay Land Use/Land Cover (LULC) Database 2024 Edition: U.S. Geological Survey data release, https://doi.org/10.5066/P14BEBRC.",
+  "purpose": "The database was produced to inform effects of land use and land cover change on the water quality in the Chesapeake Bay watershed by providing states, counties and local jurisdictions with detailed and consistent land use information to make data-driven and effective management decisions. The products were developed to be broadly used for informing both conservation and restoration efforts decisions such as habitat suitability assessments, riparian buffer implementation, agriculture and forest conservation, and tracking the conversion of forests and farmlands to other uses.",
+  "provenance": {
+    "dateCreated": "2025-04-17T15:18:52Z",
+    "lastUpdated": "2026-03-18T19:40:30Z"
+  },
+  "maintenanceUpdateFrequency": "Irregular",
+  "hasChildren": false,
+  "parentId": "66d099c9d34e98e8a924e574",
+  "contacts": [
+    {
+      "name": "Sarah M. McDonald",
+      "type": "Point of Contact",
+      "contactType": "person",
+      "email": "smcdonald@usgs.gov",
+      "jobTitle": "Geographer",
+      "organization": {
+        "displayText": "U.S. Geological Survey, Lower-Mississippi Gulf Water Science Center"
+      },
+      "primaryLocation": {
+        "officePhone": "(410) 267-5749",
+        "streetAddress": {
+          "line1": "1750 Forest Drive",
+          "line2": "Suite 130",
+          "city": "Annapolis",
+          "state": "MD",
+          "zip": "21401",
+          "country": "US"
+        },
+        "mailAddress": {
+          "line1": "1750 Forest Drive",
+          "line2": "Suite 130",
+          "city": "Annapolis",
+          "state": "MD",
+          "zip": "21401",
+          "country": "US"
+        }
+      }
+    },
+    {
+      "name": "Peter R. Claggett",
+      "type": "Point of Contact",
+      "contactType": "person",
+      "email": "pclaggett@usgs.gov",
+      "jobTitle": "Research Geographer",
+      "organization": {
+        "displayText": "U.S. Geological Survey, Lower-Mississippi Gulf Water Science Center"
+      },
+      "primaryLocation": {
+        "officePhone": "(410) 267-5771",
+        "streetAddress": {
+          "line1": "1750 Forest Drive",
+          "line2": "Suite 130",
+          "city": "Annapolis",
+          "state": "MD",
+          "zip": "21401",
+          "country": "US"
+        },
+        "mailAddress": {
+          "line1": "1750 Forest Drive",
+          "line2": "Suite 130",
+          "city": "Annapolis",
+          "state": "MD",
+          "zip": "21401",
+          "country": "US"
+        }
+      }
+    },
+    {
+      "name": "Kelly Schulze",
+      "type": "Originator",
+      "contactType": "person",
+      "email": "Kelly.Schulze@uvm.edu",
+      "jobTitle": "GIS Specialist, UAS Pilot, Master Photographer",
+      "organization": {
+        "displayText": "University of Vermont, Spatial Analysis Lab"
+      },
+      "primaryLocation": {
+        "officePhone": "(802) 656-3324",
+        "streetAddress": {
+          "line1": "Spatial Analysis Laboratory, Rubenstein School of Environment & Natural Resources",
+          "line2": "205 George D. Aiken Center",
+          "city": "Burlington",
+          "state": "VT",
+          "zip": "05405",
+          "country": "US"
+        },
+        "mailAddress": {
+          "line1": "Spatial Analysis Laboratory, Rubenstein School of Environment & Natural Resources",
+          "line2": "205 George D. Aiken Center",
+          "city": "Burlington",
+          "state": "VT",
+          "zip": "05405",
+          "country": "US"
+        }
+      }
+    },
+    {
+      "name": "Anna Royar",
+      "type": "Originator",
+      "contactType": "person",
+      "email": "anna.royar@uvm.edu",
+      "jobTitle": "GIS Technical Lead",
+      "organization": {
+        "displayText": "University of Vermont, Spatial Analysis Lab"
+      },
+      "primaryLocation": {
+        "officePhone": "(802) 656-3324",
+        "streetAddress": {
+          "line1": "Spatial Analysis Laboratory, Rubenstein School of Environment & Natural Resources",
+          "line2": "205 George D. Aiken Center",
+          "city": "Burlington",
+          "state": "VT",
+          "zip": "05405",
+          "country": "US"
+        },
+        "mailAddress": {
+          "line1": "Spatial Analysis Laboratory, Rubenstein School of Environment & Natural Resources",
+          "line2": "205 George D. Aiken Center",
+          "city": "Burlington",
+          "state": "VT",
+          "zip": "05405",
+          "country": "US"
+        }
+      }
+    },
+    {
+      "name": "Jackie A. Pickford",
+      "type": "Originator",
+      "contactType": "person",
+      "email": "jpickford@usgs.gov",
+      "jobTitle": "Geographer",
+      "organization": {
+        "displayText": "U.S. Geological Survey, Lower-Mississippi Gulf Water Science Center"
+      },
+      "primaryLocation": {
+        "officePhone": "(410) 267-5777",
+        "streetAddress": {
+          "line1": "1750 Forest Drive",
+          "line2": "Suite 130",
+          "city": "Annapolis",
+          "state": "MD",
+          "zip": "21401",
+          "country": "US"
+        },
+        "mailAddress": {
+          "line1": "1750 Forest Drive",
+          "line2": "Suite 130",
+          "city": "Annapolis",
+          "state": "MD",
+          "zip": "21401",
+          "country": "US"
+        }
+      }
+    },
+    {
+      "name": "Patrick McCabe",
+      "type": "Originator",
+      "contactType": "person",
+      "email": "pmccabe@chesapeakeconservancy.org",
+      "jobTitle": "Senior Geospatial Analyst",
+      "organization": {
+        "displayText": "Chesapeake Conservancy, Conservation Innovation Center"
+      },
+      "primaryLocation": {
+        "officePhone": "(443) 321-3610",
+        "streetAddress": {
+          "line1": "Earl Conservation Center",
+          "line2": "1212 West Street",
+          "city": "Annapolis",
+          "state": "MD",
+          "zip": "21401",
+          "country": "US"
+        },
+        "mailAddress": {
+          "line1": "Earl Conservation Center",
+          "line2": "1212 West Street",
+          "city": "Annapolis",
+          "state": "MD",
+          "zip": "21401",
+          "country": "US"
+        }
+      }
+    },
+    {
+      "name": "Elliott Kurtz",
+      "type": "Originator",
+      "contactType": "person",
+      "email": "ekurtz@chesapeakeconservancy.org",
+      "jobTitle": "Geospatial Data Engineer",
+      "organization": {
+        "displayText": "Chesapeake Conservancy, Conservation Innovation Center"
+      },
+      "primaryLocation": {
+        "officePhone": "(443) 321-3610",
+        "streetAddress": {
+          "line1": "Earl Conservation Center",
+          "line2": "1212 West Street",
+          "city": "Annapolis",
+          "state": "MD",
+          "zip": "21401",
+          "country": "US"
+        },
+        "mailAddress": {
+          "line1": "Earl Conservation Center",
+          "line2": "1212 West Street",
+          "city": "Annapolis",
+          "state": "MD",
+          "zip": "21401",
+          "country": "US"
+        }
+      }
+    },
+    {
+      "name": "Ernie Buford",
+      "type": "Originator",
+      "contactType": "person",
+      "email": "Ernie.Buford@uvm.edu",
+      "jobTitle": "Geospatial Systems Lead",
+      "organization": {
+        "displayText": "University of Vermont, Spatial Analysis Lab"
+      },
+      "primaryLocation": {
+        "officePhone": "(802) 656-3324",
+        "streetAddress": {
+          "line1": "Spatial Analysis Laboratory, Rubenstein School of Environment & Natural Resources",
+          "line2": "205 George D. Aiken Center",
+          "city": "Burlington",
+          "state": "VT",
+          "zip": "05405",
+          "country": "US"
+        },
+        "mailAddress": {
+          "line1": "Spatial Analysis Laboratory, Rubenstein School of Environment & Natural Resources",
+          "line2": "205 George D. Aiken Center",
+          "city": "Burlington",
+          "state": "VT",
+          "zip": "05405",
+          "country": "US"
+        }
+      }
+    },
+    {
+      "name": "Labeeb Ahmed",
+      "type": "Originator",
+      "contactType": "person",
+      "email": "lahmed@usgs.gov",
+      "jobTitle": "Geographer",
+      "organization": {
+        "displayText": "U.S. Geological Survey, Lower-Mississippi Gulf Water Science Center"
+      },
+      "primaryLocation": {
+        "officePhone": "(410) 267-5715",
+        "streetAddress": {
+          "line1": "1750 Forest Drive",
+          "line2": "Suite 130",
+          "city": "Annapolis",
+          "state": "MD",
+          "zip": "21401",
+          "country": "US"
+        },
+        "mailAddress": {
+          "line1": "1750 Forest Drive",
+          "line2": "Suite 130",
+          "city": "Annapolis",
+          "state": "MD",
+          "zip": "21401",
+          "country": "US"
+        }
+      }
+    },
+    {
+      "name": "Steven Guinn",
+      "type": "Originator",
+      "contactType": "person",
+      "email": "sguinn@chesapeakeconservancy.org",
+      "jobTitle": "Geospatial Modeler",
+      "organization": {
+        "displayText": "Chesapeake Conservancy, Conservation Innovation Center"
+      },
+      "primaryLocation": {
+        "officePhone": "(443) 321-3610",
+        "streetAddress": {
+          "line1": "Earl Conservation Center",
+          "line2": "1212 West Street",
+          "city": "Annapolis",
+          "state": "MD",
+          "zip": "21401",
+          "country": "US"
+        },
+        "mailAddress": {
+          "line1": "Earl Conservation Center",
+          "line2": "1212 West Street",
+          "city": "Annapolis",
+          "state": "MD",
+          "zip": "21401",
+          "country": "US"
+        }
+      }
+    },
+    {
+      "name": "Katie Walker",
+      "type": "Originator",
+      "contactType": "person",
+      "email": "kwalker@chesapeakeconservancy.org",
+      "jobTitle": "Geospatial Program Manager",
+      "organization": {
+        "displayText": "Chesapeake Conservancy, Conservation Innovation Center"
+      },
+      "primaryLocation": {
+        "officePhone": "(443) 321-3610",
+        "streetAddress": {
+          "line1": "Earl Conservation Center",
+          "line2": "1212 West Street",
+          "city": "Annapolis",
+          "state": "MD",
+          "zip": "21401",
+          "country": "US"
+        },
+        "mailAddress": {
+          "line1": "Earl Conservation Center",
+          "line2": "1212 West Street",
+          "city": "Annapolis",
+          "state": "MD",
+          "zip": "21401",
+          "country": "US"
+        }
+      }
+    },
+    {
+      "name": "Sean MacFaden",
+      "type": "Originator",
+      "contactType": "person",
+      "email": "Sean.MacFaden@uvm.edu",
+      "jobTitle": "Senior Geospatial Analyst",
+      "organization": {
+        "displayText": "University of Vermont, Spatial Analysis Lab"
+      },
+      "primaryLocation": {
+        "officePhone": "(802) 656-3324",
+        "streetAddress": {
+          "line1": "Spatial Analysis Laboratory, Rubenstein School of Environment & Natural Resources",
+          "line2": "205 George D. Aiken Center",
+          "city": "Burlington",
+          "state": "VT",
+          "zip": "05405",
+          "country": "US"
+        },
+        "mailAddress": {
+          "line1": "Spatial Analysis Laboratory, Rubenstein School of Environment & Natural Resources",
+          "line2": "205 George D. Aiken Center",
+          "city": "Burlington",
+          "state": "VT",
+          "zip": "05405",
+          "country": "US"
+        }
+      }
+    },
+    {
+      "name": "Jarlath O\u2019Neil-Dunne",
+      "type": "Originator",
+      "contactType": "person",
+      "email": "Jarlath.ONeil-Dunne@uvm.edu",
+      "jobTitle": "Director",
+      "organization": {
+        "displayText": "University of Vermont, Spatial Analysis Lab"
+      },
+      "primaryLocation": {
+        "officePhone": "(802) 656-3324",
+        "streetAddress": {
+          "line1": "Spatial Analysis Laboratory, Rubenstein School of Environment & Natural Resources",
+          "line2": "205 George D. Aiken Center",
+          "city": "Burlington",
+          "state": "VT",
+          "zip": "05405",
+          "country": "US"
+        },
+        "mailAddress": {
+          "line1": "Spatial Analysis Laboratory, Rubenstein School of Environment & Natural Resources",
+          "line2": "205 George D. Aiken Center",
+          "city": "Burlington",
+          "state": "VT",
+          "zip": "05405",
+          "country": "US"
+        }
+      }
+    },
+    {
+      "name": "Sarah M. McDonald",
+      "type": "Originator",
+      "contactType": "person",
+      "email": "smcdonald@usgs.gov",
+      "jobTitle": "Geographer",
+      "organization": {
+        "displayText": "U.S. Geological Survey, Lower-Mississippi Gulf Water Science Center"
+      },
+      "primaryLocation": {
+        "officePhone": "(410) 267-5749",
+        "streetAddress": {
+          "line1": "1750 Forest Drive",
+          "line2": "Suite 130",
+          "city": "Annapolis",
+          "state": "MD",
+          "zip": "21401",
+          "country": "US"
+        },
+        "mailAddress": {
+          "line1": "1750 Forest Drive",
+          "line2": "Suite 130",
+          "city": "Annapolis",
+          "state": "MD",
+          "zip": "21401",
+          "country": "US"
+        }
+      }
+    },
+    {
+      "name": "Peter R. Claggett",
+      "type": "Originator",
+      "contactType": "person",
+      "email": "pclaggett@usgs.gov",
+      "jobTitle": "Research Geographer",
+      "organization": {
+        "displayText": "U.S. Geological Survey, Lower-Mississippi Gulf Water Science Center"
+      },
+      "primaryLocation": {
+        "officePhone": "(410) 267-5771",
+        "streetAddress": {
+          "line1": "1750 Forest Drive",
+          "line2": "Suite 130",
+          "city": "Annapolis",
+          "state": "MD",
+          "zip": "21401",
+          "country": "US"
+        },
+        "mailAddress": {
+          "line1": "1750 Forest Drive",
+          "line2": "Suite 130",
+          "city": "Annapolis",
+          "state": "MD",
+          "zip": "21401",
+          "country": "US"
+        }
+      }
+    },
+    {
+      "name": "Chesapeake Conservancy Conservation Innovation Center",
+      "type": "Contributor",
+      "contactType": "organization",
+      "organization": {},
+      "primaryLocation": {
+        "officePhone": "(443) 321-3610",
+        "streetAddress": {},
+        "mailAddress": {
+          "line1": "1212 West Street",
+          "city": "Annapolis",
+          "state": "MD",
+          "zip": "21401"
+        }
+      }
+    },
+    {
+      "name": "University of Vermont Spatial Analysis Lab",
+      "type": "Contributor",
+      "contactType": "organization",
+      "organization": {},
+      "primaryLocation": {
+        "officePhone": "(802) 656-3324",
+        "streetAddress": {},
+        "mailAddress": {
+          "line1": "Rubenstein School of Environment & Natural Resources",
+          "line2": "205 George D. Aiken Center",
+          "city": "Burlington",
+          "state": "VT",
+          "zip": "05405"
+        }
+      }
+    },
+    {
+      "name": "Lower Mississippi-Gulf Water Science Center",
+      "oldPartyId": 17256,
+      "type": "Contributor",
+      "contactType": "organization",
+      "onlineResource": "https://www.usgs.gov/centers/lmg-water",
+      "active": true,
+      "aliases": [
+        "{\"name\":\"TENNESSEE WATER SCI CTR\"}"
+      ],
+      "fbmsCodes": [
+        "GGESML0000"
+      ],
+      "logoUrl": "http://my.usgs.gov/static-cache/images/dataOwner/v1/logosMed/USGSLogo.gif",
+      "smallLogoUrl": "http://my.usgs.gov/static-cache/images/dataOwner/v1/logosSmall/USGSLogo.gif",
+      "organization": {},
+      "primaryLocation": {
+        "streetAddress": {
+          "line1": "640 Grassmere Park Dr",
+          "city": "Nashville",
+          "state": "TN",
+          "zip": "37211-0000",
+          "country": "USA"
+        },
+        "mailAddress": {
+          "line1": "640 Grassmere Park Drive",
+          "line2": "Suite 100",
+          "city": "Nashville",
+          "state": "TN",
+          "zip": "37211",
+          "country": "USA"
+        }
+      }
+    },
+    {
+      "name": "Chesapeake Bay Program",
+      "type": "Contributor",
+      "contactType": "organization",
+      "organization": {},
+      "primaryLocation": {
+        "officePhone": "(800) 968-7229",
+        "streetAddress": {},
+        "mailAddress": {
+          "line1": "1750 Forest Drive",
+          "line2": "Suite 130",
+          "city": "Annapolis",
+          "state": "MD",
+          "zip": "21401"
+        }
+      }
+    },
+    {
+      "name": "Sarah M. McDonald",
+      "type": "Metadata Contact",
+      "contactType": "person",
+      "email": "smcdonald@usgs.gov",
+      "jobTitle": "Geographer",
+      "organization": {
+        "displayText": "U.S. Geological Survey, Lower-Mississippi Gulf Water Science Center"
+      },
+      "primaryLocation": {
+        "officePhone": "(410) 267-5749",
+        "streetAddress": {
+          "line1": "1750 Forest Drive",
+          "line2": "Suite 130",
+          "city": "Annapolis",
+          "state": "MD",
+          "zip": "21401",
+          "country": "US"
+        },
+        "mailAddress": {
+          "line1": "1750 Forest Drive",
+          "line2": "Suite 130",
+          "city": "Annapolis",
+          "state": "MD",
+          "zip": "21401",
+          "country": "US"
+        }
+      }
+    },
+    {
+      "name": "U.S. Geological Survey",
+      "oldPartyId": 18139,
+      "type": "Publisher",
+      "contactType": "organization",
+      "onlineResource": "http://www.usgs.gov/",
+      "active": true,
+      "aliases": [
+        "{\"name\":\"USGS\"}",
+        "{\"name\":\"Geological Survey (U.S.)\"}",
+        "{\"name\":\"U.S. GEOLOGICAL SURVEY\"}"
+      ],
+      "fbmsCodes": [
+        "GG00000000"
+      ],
+      "logoUrl": "http://my.usgs.gov/static-cache/images/dataOwner/v1/logosMed/USGSLogo.gif",
+      "smallLogoUrl": "http://my.usgs.gov/static-cache/images/dataOwner/v1/logosSmall/USGSLogo.gif",
+      "organization": {},
+      "primaryLocation": {
+        "streetAddress": {},
+        "mailAddress": {}
+      }
+    },
+    {
+      "name": "Lower Mississippi-Gulf Water Science Center",
+      "oldPartyId": 17256,
+      "type": "Data Owner",
+      "contactType": "organization",
+      "onlineResource": "https://www.usgs.gov/centers/lmg-water",
+      "active": true,
+      "aliases": [
+        "{\"name\":\"TENNESSEE WATER SCI CTR\"}"
+      ],
+      "fbmsCodes": [
+        "GGESML0000"
+      ],
+      "logoUrl": "http://my.usgs.gov/static-cache/images/dataOwner/v1/logosMed/USGSLogo.gif",
+      "smallLogoUrl": "http://my.usgs.gov/static-cache/images/dataOwner/v1/logosSmall/USGSLogo.gif",
+      "organization": {},
+      "primaryLocation": {
+        "streetAddress": {
+          "line1": "640 Grassmere Park Dr",
+          "city": "Nashville",
+          "state": "TN",
+          "zip": "37211-0000",
+          "country": "USA"
+        },
+        "mailAddress": {
+          "line1": "640 Grassmere Park Drive",
+          "line2": "Suite 100",
+          "city": "Nashville",
+          "state": "TN",
+          "zip": "37211",
+          "country": "USA"
+        }
+      }
+    },
+    {
+      "name": "Ecosystems",
+      "oldPartyId": 17044,
+      "type": "USGS Mission Area",
+      "contactType": "organization",
+      "onlineResource": "https://www.usgs.gov/mission-areas/ecosystems",
+      "note": "We need to figure out what part of the new Ecosystems Mission Area this FBMS code belongs to.",
+      "active": true,
+      "aliases": [
+        "{\"name\":\"ECOSYSTEMS\"}"
+      ],
+      "fbmsCodes": [
+        "GGHEBB0200"
+      ],
+      "logoUrl": "http://my.usgs.gov/static-cache/images/dataOwner/v1/logosMed/USGSLogo.gif",
+      "smallLogoUrl": "http://my.usgs.gov/static-cache/images/dataOwner/v1/logosSmall/USGSLogo.gif",
+      "organization": {},
+      "primaryLocation": {
+        "streetAddress": {
+          "line1": "12201 Sunrise Valley Dr",
+          "city": "Reston",
+          "state": "VA",
+          "zip": "20192-0002",
+          "country": "USA"
+        },
+        "mailAddress": {
+          "line1": "12201 Sunrise Valley Drive",
+          "city": "Reston",
+          "state": "VA",
+          "zip": "20192-0002",
+          "country": "USA"
+        }
+      }
+    },
+    {
+      "name": "U.S. Geological Survey - ScienceBase",
+      "oldPartyId": 70157,
+      "type": "Distributor",
+      "contactType": "organization",
+      "onlineResource": "https://www.sciencebase.gov",
+      "email": "sciencebase@usgs.gov",
+      "organization": {},
+      "primaryLocation": {
+        "name": "U.S. Geological Survey - ScienceBase - Location",
+        "officePhone": "18882758747",
+        "streetAddress": {},
+        "mailAddress": {
+          "line1": "Denver Federal Center",
+          "line2": "Building 810",
+          "mailStopCode": "302",
+          "city": "Denver",
+          "state": "CO",
+          "zip": "80225",
+          "country": "United States"
+        }
+      }
+    }
+  ],
+  "webLinks": [
+    {
+      "type": "webapp",
+      "typeLabel": "Web Application",
+      "uri": "https://lulc-viewer.cicapps.org",
+      "rel": "related",
+      "title": "High-resolution Land Use/Land Cover (LULC), LULC Change, and Hydrography Web Viewer",
+      "hidden": false
+    }
+  ],
+  "tags": [
+    {
+      "type": "Theme",
+      "scheme": "ISO 19115 Topic Category",
+      "name": "imageryBaseMapsEarthCover"
+    },
+    {
+      "type": "Theme",
+      "scheme": "USGS Thesaurus",
+      "name": "land use and land cover"
+    },
+    {
+      "type": "Theme",
+      "scheme": "USGS Thesaurus",
+      "name": "land use change"
+    },
+    {
+      "type": "Theme",
+      "scheme": "USGS Thesaurus",
+      "name": "maps and atlases"
+    },
+    {
+      "type": "Theme",
+      "scheme": "USGS Thesaurus",
+      "name": "land change"
+    },
+    {
+      "type": "Place",
+      "scheme": "Common geographic areas",
+      "name": "Chesapeake"
+    },
+    {
+      "type": "Place",
+      "scheme": "Common geographic areas",
+      "name": "Maryland"
+    },
+    {
+      "type": "Place",
+      "scheme": "Common geographic areas",
+      "name": "Delaware"
+    },
+    {
+      "type": "Place",
+      "scheme": "Common geographic areas",
+      "name": "District of Columbia"
+    },
+    {
+      "type": "Place",
+      "scheme": "Common geographic areas",
+      "name": "Pennsylvania"
+    },
+    {
+      "type": "Place",
+      "scheme": "Common geographic areas",
+      "name": "New York"
+    },
+    {
+      "type": "Place",
+      "scheme": "Common geographic areas",
+      "name": "Virginia"
+    },
+    {
+      "type": "Place",
+      "scheme": "Common geographic areas",
+      "name": "West Virginia"
+    }
+  ],
+  "dates": [
+    {
+      "type": "Publication",
+      "dateString": "2025-06-23",
+      "label": "Publication Date"
+    },
+    {
+      "type": "Start",
+      "dateString": "2013",
+      "label": ""
+    },
+    {
+      "type": "End",
+      "dateString": "2022",
+      "label": ""
+    }
+  ],
+  "spatial": {
+    "representationalPoint": [
+      -76.0985956098442,
+      38.381475989649225
+    ],
+    "representationalPointIsDerived": true,
+    "boundingBox": {
+      "minX": -76.4388100429688,
+      "maxX": -75.70156355576162,
+      "minY": 38.058409699217584,
+      "maxY": 38.7041862890711
+    }
+  },
+  "files": [
+    {
+      "cuid": null,
+      "key": null,
+      "bucket": null,
+      "published": false,
+      "node": null,
+      "name": "lulc_2024-Edition.xml",
+      "title": null,
+      "contentType": "application/fgdc+xml",
+      "contentEncoding": null,
+      "pathOnDisk": "__disk__c0/17/b2/c017b2414fa63502fb3e30dc1868b5da1d3e53b9",
+      "processed": false,
+      "processToken": null,
+      "imageWidth": null,
+      "imageHeight": null,
+      "size": 33042,
+      "dateUploaded": "2026-03-18T19:39:55Z",
+      "originalMetadata": true,
+      "useForPreview": false,
+      "movedToS3": false,
+      "s3Object": null,
+      "checksum": {
+        "value": "e96290b1b76553a8e0fa28976b16c212",
+        "type": "MD5"
+      },
+      "url": "https://www.sciencebase.gov/catalog/file/get/68011bdcd4be0263cab0ff4c?f=__disk__c0%2F17%2Fb2%2Fc017b2414fa63502fb3e30dc1868b5da1d3e53b9",
+      "downloadUri": "https://www.sciencebase.gov/catalog/file/get/68011bdcd4be0263cab0ff4c?f=__disk__c0%2F17%2Fb2%2Fc017b2414fa63502fb3e30dc1868b5da1d3e53b9",
+      "viewUri": "https://www.sciencebase.gov/catalog/file/get/68011bdcd4be0263cab0ff4c?f=__disk__c0%2F17%2Fb2%2Fc017b2414fa63502fb3e30dc1868b5da1d3e53b9&allowOpen=true",
+      "metadataHtmlViewUri": "https://www.sciencebase.gov/catalog/file/get/68011bdcd4be0263cab0ff4c?f=__disk__c0%2F17%2Fb2%2Fc017b2414fa63502fb3e30dc1868b5da1d3e53b9&transform=1"
+    },
+    {
+      "cuid": "cm9u9jza307vh0vpl0cy93vs2",
+      "key": "68011bdcd4be0263cab0ff4c/dorc_24019_lulc_2013_2024-Edition.tif",
+      "bucket": "prod-is-usgs-sb-prod-publish",
+      "published": true,
+      "node": {
+        "managerUrl": "https://sciencebase.usgs.gov/manager"
+      },
+      "name": "dorc_24019_lulc_2013_2024-Edition.tif",
+      "title": null,
+      "contentType": "image/geotiff",
+      "contentEncoding": null,
+      "pathOnDisk": "__s3__",
+      "processed": false,
+      "processToken": null,
+      "imageWidth": null,
+      "imageHeight": null,
+      "size": 84637388,
+      "dateUploaded": "2025-06-18T16:10:24Z",
+      "originalMetadata": false,
+      "useForPreview": false,
+      "movedToS3": false,
+      "s3Object": null,
+      "checksum": null,
+      "url": "https://sciencebase.usgs.gov/manager/item/68011bdcd4be0263cab0ff4c/file/cm9u9jza307vh0vpl0cy93vs2",
+      "downloadUri": "https://sciencebase.usgs.gov/manager/download/cm9u9jza307vh0vpl0cy93vs2",
+      "publishedS3Uri": "https://prod-is-usgs-sb-prod-publish.s3.amazonaws.com/68011bdcd4be0263cab0ff4c/dorc_24019_lulc_2013_2024-Edition.tif"
+    },
+    {
+      "cuid": "cm9u9yt2808lo0wo6euflfkb5",
+      "key": "68011bdcd4be0263cab0ff4c/dorc_24019_lulc_2018_2024-Edition.tif",
+      "bucket": "prod-is-usgs-sb-prod-publish",
+      "published": true,
+      "node": {
+        "managerUrl": "https://sciencebase.usgs.gov/manager"
+      },
+      "name": "dorc_24019_lulc_2018_2024-Edition.tif",
+      "title": null,
+      "contentType": "image/geotiff",
+      "contentEncoding": null,
+      "pathOnDisk": "__s3__",
+      "processed": false,
+      "processToken": null,
+      "imageWidth": null,
+      "imageHeight": null,
+      "size": 84892014,
+      "dateUploaded": "2025-06-18T16:10:26Z",
+      "originalMetadata": false,
+      "useForPreview": false,
+      "movedToS3": false,
+      "s3Object": null,
+      "checksum": null,
+      "url": "https://sciencebase.usgs.gov/manager/item/68011bdcd4be0263cab0ff4c/file/cm9u9yt2808lo0wo6euflfkb5",
+      "downloadUri": "https://sciencebase.usgs.gov/manager/download/cm9u9yt2808lo0wo6euflfkb5",
+      "publishedS3Uri": "https://prod-is-usgs-sb-prod-publish.s3.amazonaws.com/68011bdcd4be0263cab0ff4c/dorc_24019_lulc_2018_2024-Edition.tif"
+    },
+    {
+      "cuid": "cm9uad2aa07w80vplgg3q1usm",
+      "key": "68011bdcd4be0263cab0ff4c/dorc_24019_lulc_2021_2024-Edition.tif",
+      "bucket": "prod-is-usgs-sb-prod-publish",
+      "published": true,
+      "node": {
+        "managerUrl": "https://sciencebase.usgs.gov/manager"
+      },
+      "name": "dorc_24019_lulc_2021_2024-Edition.tif",
+      "title": null,
+      "contentType": "image/geotiff",
+      "contentEncoding": null,
+      "pathOnDisk": "__s3__",
+      "processed": false,
+      "processToken": null,
+      "imageWidth": null,
+      "imageHeight": null,
+      "size": 86064873,
+      "dateUploaded": "2025-06-18T16:10:27Z",
+      "originalMetadata": false,
+      "useForPreview": false,
+      "movedToS3": false,
+      "s3Object": null,
+      "checksum": null,
+      "url": "https://sciencebase.usgs.gov/manager/item/68011bdcd4be0263cab0ff4c/file/cm9uad2aa07w80vplgg3q1usm",
+      "downloadUri": "https://sciencebase.usgs.gov/manager/download/cm9uad2aa07w80vplgg3q1usm",
+      "publishedS3Uri": "https://prod-is-usgs-sb-prod-publish.s3.amazonaws.com/68011bdcd4be0263cab0ff4c/dorc_24019_lulc_2021_2024-Edition.tif"
+    }
+  ],
+  "distributionLinks": [
+    {
+      "uri": "https://www.sciencebase.gov/catalog/file/get/68011bdcd4be0263cab0ff4c",
+      "title": "Download Attached Files",
+      "type": "downloadLink",
+      "typeLabel": "Download Link",
+      "rel": "alternate",
+      "name": "LandUse_LandCov.zip",
+      "files": [
+        {
+          "name": "lulc_2024-Edition.xml",
+          "title": null,
+          "contentType": "application/fgdc+xml",
+          "size": 33042,
+          "checksum": {
+            "value": "e96290b1b76553a8e0fa28976b16c212",
+            "type": "MD5"
+          }
+        },
+        {
+          "name": "dorc_24019_lulc_2013_2024-Edition.tif",
+          "title": null,
+          "contentType": "image/geotiff",
+          "size": 84637388,
+          "checksum": null
+        },
+        {
+          "name": "dorc_24019_lulc_2018_2024-Edition.tif",
+          "title": null,
+          "contentType": "image/geotiff",
+          "size": 84892014,
+          "checksum": null
+        },
+        {
+          "name": "dorc_24019_lulc_2021_2024-Edition.tif",
+          "title": null,
+          "contentType": "image/geotiff",
+          "size": 86064873,
+          "checksum": null
+        }
+      ]
+    }
+  ]
+}

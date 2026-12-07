@@ -1,0 +1,10 @@
+mukey,MUSYM,muname,hydric_pct,drainage_class,soil_flood_frequency,ponding_pct,area_acres,parcel_pct,map_label,source,water_or_misc
+364859,73,"Trinity clay, 0 to 1 percent slopes, frequently flooded",96,Moderately well drained,Frequent,0,365.2348564779018,65.53852034699588,73,USDA NRCS SSURGO; cached local export,False
+364843,59,"Seagoville clay, occasionally flooded",0,Moderately well drained,Occasional,0,117.07420611054596,21.008044832513527,59,USDA NRCS SSURGO; cached local export,False
+364858,72,"Trinity clay, 0 to 1 percent slopes, occasionally flooded",1,Moderately well drained,Occasional,0,30.495906742510027,5.472250441312983,72,USDA NRCS SSURGO; cached local export,False
+364849,64,"Silstid loamy fine sand, 0 to 3 percent slopes",0,Well drained,None,0,19.592008833576553,3.515631782684381,64,USDA NRCS SSURGO; cached local export,False
+364848,63,"Silawa-Urban land complex, 2 to 6 percent slopes",0,Well drained,None,0,14.984704370580989,2.6888872594351074,63,USDA NRCS SSURGO; cached local export,False
+364870,W,Water,0,,,0,7.411061077856891,1.3298565803051727,W,USDA NRCS SSURGO; cached local export,True
+364865,79,"Wilson clay loam, 1 to 3 percent slopes",0,Moderately well drained,None,0,1.8691254158285568,0.33539984457583866,79,USDA NRCS SSURGO; cached local export,False
+364864,78,"Wilson clay loam, 0 to 1 percent slopes",0,Moderately well drained,None,0,0.6059044064734517,0.10872477685983785,78,USDA NRCS SSURGO; cached local export,False
+364840,56,Pits and Dumps,0,Well drained,None,0,0.014958222626451717,0.002684135318880537,56,USDA NRCS SSURGO; cached local export,True

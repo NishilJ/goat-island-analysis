@@ -1,0 +1,31 @@
+{
+  "source": "https://geocode.arcgis.com/arcgis/rest/services/World/GeocodeServer/findAddressCandidates?SingleLine=2800+Post+Oak+Road%2C+Hutchins%2C+Texas&outFields=Match_addr%2CAddr_type&f=json",
+  "official_address_source": "https://www.dallascounty.org/departments/plandev/openspaces/locations/10-goat-island.php",
+  "response": {
+    "spatialReference": {
+      "wkid": 4326,
+      "latestWkid": 4326
+    },
+    "candidates": [
+      {
+        "address": "2800 Post Oak Rd, Hutchins, Texas, 75141",
+        "location": {
+          "x": -96.659435693482,
+          "y": 32.630953538525
+        },
+        "score": 100,
+        "attributes": {
+          "Match_addr": "2800 Post Oak Rd, Hutchins, Texas, 75141",
+          "Addr_type": "PointAddress"
+        },
+        "extent": {
+          "xmin": -96.660435693482,
+          "ymin": 32.629953538525,
+          "xmax": -96.658435693482,
+          "ymax": 32.631953538525
+        }
+      }
+    ]
+  },
+  "retrieved_utc": "2026-12-07T02:10:06.120793+00:00"
+}

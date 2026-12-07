@@ -1,0 +1,3 @@
+region,class,source_class,threshold,eligible_cells
+coastal_marsh_holdout,31,31,80,278
+coastal_marsh_holdout,95,95,80,139315

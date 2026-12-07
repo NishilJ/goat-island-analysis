@@ -1,0 +1,140 @@
+{
+  "prepared_utc": "2026-12-02T18:35:28.524368+00:00",
+  "year": 2021,
+  "model_sha256": "5c8ff66a9108f92d0b22e399746c949b94f77dc48d290227de340857456afc73",
+  "model_training_year": 2022,
+  "features": [
+    "red",
+    "green",
+    "blue",
+    "nir",
+    "N_contrast",
+    "N_ent",
+    "N_idm",
+    "naip_ndvi",
+    "winter_evi",
+    "winter_ndmi",
+    "winter_swir1",
+    "winter_swir2",
+    "summer_evi",
+    "summer_ndmi",
+    "summer_swir1",
+    "summer_swir2",
+    "relative_elevation",
+    "slope"
+  ],
+  "reference_release": "https://www.sciencebase.gov/catalog/item/66d099c9d34e98e8a924e574",
+  "guide": "https://cicwebresources.blob.core.windows.net/docs/ScienceBase_UserGuide_2024ed%20.pdf",
+  "reference_sources": {
+    "prince_georges": {
+      "catalog": "https://www.sciencebase.gov/catalog/item/68011be0d4be0263cab0ff61",
+      "download": "https://prod-is-usgs-sb-prod-publish.s3.amazonaws.com/68011be0d4be0263cab0ff61/prin_24033_lulc_2021_2024-Edition.tif",
+      "file": "prin_24033_lulc_2021_2024-Edition.tif",
+      "bytes": 163382047,
+      "sha256": "7324c5dd2bf2c69d49f5403774a22b171cb1e0f569c0ede25f950584b2a53e2e",
+      "reference_year": 2021,
+      "date_evidence": "2024 Edition User Guide p.72: T3 analysis and NAIP both 2021 for Dorchester and Prince George's."
+    },
+    "dorchester": {
+      "catalog": "https://www.sciencebase.gov/catalog/item/68011bdcd4be0263cab0ff4c",
+      "download": "https://prod-is-usgs-sb-prod-publish.s3.amazonaws.com/68011bdcd4be0263cab0ff4c/dorc_24019_lulc_2021_2024-Edition.tif",
+      "file": "dorc_24019_lulc_2021_2024-Edition.tif",
+      "bytes": 86064873,
+      "sha256": "019b9c940400e27bdbc95095c8901490e4c76f964547e1b0684e8095ecd7be6b",
+      "reference_year": 2021,
+      "date_evidence": "2024 Edition User Guide p.72: T3 analysis and NAIP both 2021 for Dorchester and Prince George's."
+    }
+  },
+  "sites": {
+    "pg_south": {
+      "county": "prince_georges",
+      "bounds_wgs84": [
+        -76.85,
+        38.73,
+        -76.79,
+        38.79
+      ],
+      "crs": "EPSG:5070",
+      "transform_2m": [
+        2.0,
+        0.0,
+        1636719.0000000005,
+        0.0,
+        -2.0,
+        1917875.9999999981
+      ],
+      "shape": [
+        3813,
+        3205
+      ]
+    },
+    "pg_north": {
+      "county": "prince_georges",
+      "bounds_wgs84": [
+        -76.85,
+        38.94,
+        -76.79,
+        39.0
+      ],
+      "crs": "EPSG:5070",
+      "transform_2m": [
+        2.0,
+        0.0,
+        1632007.0000000005,
+        0.0,
+        -2.0,
+        1940933.9999999981
+      ],
+      "shape": [
+        3812,
+        3198
+      ]
+    },
+    "blackwater": {
+      "county": "dorchester",
+      "bounds_wgs84": [
+        -76.17,
+        38.35,
+        -76.11,
+        38.41
+      ],
+      "crs": "EPSG:5070",
+      "transform_2m": [
+        2.0,
+        0.0,
+        1702829.0000000005,
+        0.0,
+        -2.0,
+        1888164.9999999981
+      ],
+      "shape": [
+        3829,
+        3238
+      ]
+    }
+  },
+  "seed": 6379,
+  "quota_per_class_site": 150,
+  "sampling": "Class-stratified random candidate order; one sample maximum per native 30 m block/site; eight-class-pure 2x2 native 1 m cells only.",
+  "purity": "All four 1 m pixels map to the same model class; this is not a buffer from every boundary.",
+  "overlap_check": "No overlap with previous training or selection-holdout rectangles.",
+  "crosswalk_sha256": "319b1e299e92b38cfeb035b24b67da1c8de156a51f9fc9b7badb06ded356c5c0",
+  "sample_sha256": "0f3ad82278cb9948c74472bcb12cc4dcb99ebe1dfc5f1f86828993b2af6688bc",
+  "limitations": [
+    "External map agreement, not field truth or Goat Island accuracy.",
+    "Chesapeake is also a mapped product using NAIP and ancillary data; mapping errors and shared inputs remain.",
+    "2021 imagery and reference matched locally; frozen model was trained with 2022 inputs in other regions.",
+    "Sample-based precision and overall agreement depend on the stratified/spaced sample mix; not area-weighted map accuracy.",
+    "Pure-cell selection excludes ambiguous categories and mapped mixed/boundary cells; does not assess every 2 m cell.",
+    "Sample spacing reduces adjacent duplicates but does not remove spatial autocorrelation.",
+    "Coarser Sentinel-2 and terrain are not independently measured at 2 m.",
+    "Managed turf and small tree patches differ from NLCD class definitions; report strict semantic subset separately."
+  ],
+  "predictor_function_sha256": "f667c0c0eb20e09c5d7d78515fa679153ff62e7adbae98637d456d3690741be3",
+  "extracted_utc": "2026-12-02T18:37:23.200670+00:00",
+  "imagery_provenance": "imagery_provenance.json",
+  "evaluated_utc": "2026-12-02T18:40:10.374122+00:00",
+  "model_unchanged_after_test": true,
+  "predictor_samples_sha256": "afa002506298061d57bf1a566400b271f33820c85f72031620ef96e1eb2e6cbb",
+  "reference_license": "CC0 1.0, as stated in the official parent release metadata."
+}

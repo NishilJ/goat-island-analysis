@@ -1,0 +1,4 @@
+site,total_2m_cells,pure_mapped_cells,mixed_mapped_cells,excluded_or_nodata_cells
+pg_south,8683988,7296136,286580,1101272
+pg_north,8658794,6595007,252753,1811034
+blackwater,8729280,8372915,222724,133641

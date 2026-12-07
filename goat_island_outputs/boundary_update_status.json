@@ -1,0 +1,43 @@
+{
+  "confirmed_date": "2026-12-06",
+  "added_parcel": "65055362010020100",
+  "old_area_acres": 486.5773109597455,
+  "current_area_acres": 557.2827316578914,
+  "net_added_acres": 70.70542069859697,
+  "parcel_count": 8,
+  "boundary_hash": "d9021365b9b11b3c29bc4996969c3319bd87f20d81b439be923a9d543c1f7458",
+  "water_policy": "Retain the complete mapped parcel, including slough and water portions. Water/drainage screening is separate from ownership/study boundary.",
+  "updated_boundary_notebooks": [
+    "00_Study_Area.ipynb",
+    "01b_Land_Cover_Development.ipynb",
+    "01_Vegetation.ipynb",
+    "02b_Flooding.ipynb",
+    "02_Terrain.ipynb",
+    "03_Environmental_Constraints.ipynb",
+    "04_Community_Demographics.ipynb",
+    "05_Accessibility.ipynb",
+    "07_ML_Land_Cover.ipynb"
+  ],
+  "refreshed_products": [
+    "canonical boundary",
+    "selected parcel layer",
+    "one-mile study buffer",
+    "soil maps and area summaries",
+    "trail screening maps and corridors",
+    "existing mapped path overlay",
+    "USGS hydrography and separate Parsons Slough screen"
+  ],
+  "pending_spatial_refresh": [
+    "vegetation",
+    "terrain parcel summaries",
+    "land-cover parcel summaries",
+    "flooding parcel summaries",
+    "environmental constraints",
+    "ML local prediction/area maps",
+    "demographics/accessibility outputs"
+  ],
+  "regional_ml_evaluations": "Existing regional holdout results remain historical evaluations; this boundary update does not refit the models.",
+  "archive": "C:\\Users\\Nishil\\Documents\\GitHub\\goat-island-analysis\\goat_island_outputs\\boundary_updates\\2026-12-06_east_parcel",
+  "original_shapefile_unchanged": true,
+  "validation": "Eight confirmed parcels; full prior and added geometry retained; complete soil coverage; regenerated candidate lines stay within project and avoid mapped NHD water / provisional slough buffer; notebook code validated."
+}

@@ -1,0 +1,57 @@
+chesapeake_code,chesapeake_name,model_class,model_name,reason
+10,Tidal Waters,11.0,Open Water,Approximate class correspondence; different mapping definitions.
+11,Lakes & Reservoirs,11.0,Open Water,Approximate class correspondence; different mapping definitions.
+12,Riverine Ponds,11.0,Open Water,Approximate class correspondence; different mapping definitions.
+13,Terrene Ponds,11.0,Open Water,Approximate class correspondence; different mapping definitions.
+14,Streams & Rivers,11.0,Open Water,Approximate class correspondence; different mapping definitions.
+15,Bare Shore,31.0,Barren Land (Rock/Sand/Clay),Approximate class correspondence; different mapping definitions.
+20,Roads,21.0,Developed,Approximate class correspondence; different mapping definitions.
+21,Structures,21.0,Developed,Approximate class correspondence; different mapping definitions.
+22,Other Impervious,21.0,Developed,Approximate class correspondence; different mapping definitions.
+23,Tree Canopy over Roads,,,Excluded: canopy over developed use has ambiguous cover/use correspondence.
+24,Tree Canopy over Structures,,,Excluded: canopy over developed use has ambiguous cover/use correspondence.
+25,Tree Canopy over Other Impervious,,,Excluded: canopy over developed use has ambiguous cover/use correspondence.
+26,Tree Canopy over Turf Grass,,,Excluded: canopy over developed use has ambiguous cover/use correspondence.
+27,Turf Grass,21.0,Developed,Managed turf assigned to NLCD Developed/Open Space; raw NLCD 21 absent from training.
+28,Bare Developed,,,Excluded: developed/extractive/solar/suspended use lacks an unambiguous NLCD cover match.
+30,Extractive Barren,,,Excluded: developed/extractive/solar/suspended use lacks an unambiguous NLCD cover match.
+31,Extractive Impervious,,,Excluded: developed/extractive/solar/suspended use lacks an unambiguous NLCD cover match.
+32,Solar Arrays,,,Excluded: developed/extractive/solar/suspended use lacks an unambiguous NLCD cover match.
+33,Solar Field Barren,,,Excluded: developed/extractive/solar/suspended use lacks an unambiguous NLCD cover match.
+34,Solar Field Herbaceous,,,Excluded: developed/extractive/solar/suspended use lacks an unambiguous NLCD cover match.
+35,Solar Field Shrubland,,,Excluded: developed/extractive/solar/suspended use lacks an unambiguous NLCD cover match.
+36,Suspended Succession Barren,,,Excluded: developed/extractive/solar/suspended use lacks an unambiguous NLCD cover match.
+37,Suspended Succession Herbaceous,,,Excluded: developed/extractive/solar/suspended use lacks an unambiguous NLCD cover match.
+38,Suspended Succession Shrubland,,,Excluded: developed/extractive/solar/suspended use lacks an unambiguous NLCD cover match.
+40,Forest,41.0,Non-wetland forest,Approximate class correspondence; different mapping definitions.
+41,"Forested, Other",41.0,Non-wetland forest,Tree-canopy other includes small/isolated trees; not identical to NLCD forest minimum area.
+42,Natural Succession Barren,31.0,Barren Land (Rock/Sand/Clay),Approximate class correspondence; different mapping definitions.
+43,Natural Succession Herbaceous,52.0,Low vegetation,Approximate class correspondence; different mapping definitions.
+44,Natural Succession Shrubland,52.0,Low vegetation,Approximate class correspondence; different mapping definitions.
+45,Harvested Forest Barren,,,Excluded: harvested land has ambiguous current cover versus land use.
+46,Harvested Forest Herbaceous,,,Excluded: harvested land has ambiguous current cover versus land use.
+50,Riverine Wetlands Barren,,,Excluded: bare wetland substrate is not vegetated wetland.
+51,Riverine Wetlands Herbaceous,95.0,Emergent Herbaceous Wetlands,Approximate class correspondence; different mapping definitions.
+52,Riverine Wetlands Shrubland,90.0,Woody Wetlands,Approximate class correspondence; different mapping definitions.
+53,Riverine Wetlands Forested Other,90.0,Woody Wetlands,Tree-canopy other includes small/isolated trees; not identical to NLCD forest minimum area.
+54,Riverine Wetlands Forest,90.0,Woody Wetlands,Approximate class correspondence; different mapping definitions.
+55,Riverine Wetlands Harvested Forest,,,Excluded: harvested land has ambiguous current cover versus land use.
+60,Terrene Wetlands Barren,,,Excluded: bare wetland substrate is not vegetated wetland.
+61,Terrene Wetlands Herbaceous,95.0,Emergent Herbaceous Wetlands,Approximate class correspondence; different mapping definitions.
+62,Terrene Wetlands Shrubland,90.0,Woody Wetlands,Approximate class correspondence; different mapping definitions.
+63,Terrene Wetlands Forested Other,90.0,Woody Wetlands,Tree-canopy other includes small/isolated trees; not identical to NLCD forest minimum area.
+64,Terrene Wetlands Forest,90.0,Woody Wetlands,Approximate class correspondence; different mapping definitions.
+65,Terrene Wetlands Harvested Forest,,,Excluded: harvested land has ambiguous current cover versus land use.
+70,Tidal Wetlands Barren,,,Excluded: bare wetland substrate is not vegetated wetland.
+71,Tidal Wetlands Herbaceous,95.0,Emergent Herbaceous Wetlands,Approximate class correspondence; different mapping definitions.
+72,Tidal Wetlands Shrubland,90.0,Woody Wetlands,Approximate class correspondence; different mapping definitions.
+73,Tidal Wetlands Forested Other,90.0,Woody Wetlands,Tree-canopy other includes small/isolated trees; not identical to NLCD forest minimum area.
+74,Tidal Wetlands Forest,90.0,Woody Wetlands,Approximate class correspondence; different mapping definitions.
+75,Tidal Wetlands Harvested Forest,,,Excluded: harvested land has ambiguous current cover versus land use.
+80,Cropland Barren,81.0,Agriculture,Approximate class correspondence; different mapping definitions.
+81,Cropland Herbaceous,81.0,Agriculture,Approximate class correspondence; different mapping definitions.
+82,Orchard/Vineyard Barren,81.0,Agriculture,Approximate class correspondence; different mapping definitions.
+83,Orchard/Vineyard Herbaceous,81.0,Agriculture,Approximate class correspondence; different mapping definitions.
+84,Orchard/Vineyard Shrubland,81.0,Agriculture,Approximate class correspondence; different mapping definitions.
+85,Pasture/Hay Barren,81.0,Agriculture,Approximate class correspondence; different mapping definitions.
+86,Pasture/Hay Herbaceous,81.0,Agriculture,Approximate class correspondence; different mapping definitions.

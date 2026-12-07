@@ -1,8 +1,22 @@
 {
-  "status": "Full eight-active-class confidence-80 workflow rerun after forest balancing; source release verified and holdout unchanged",
-  "training_forest": 481,
-  "training_wetland": 480,
+  "status": "Eight-category model rerun complete",
+  "required_final_classes": {
+    "21": "Developed",
+    "41": "Non-wetland forest",
+    "90": "Woody Wetlands",
+    "52": "Low vegetation",
+    "81": "Agriculture",
+    "95": "Emergent Herbaceous Wetlands",
+    "11": "Open Water",
+    "31": "Barren Land (Rock/Sand/Clay)"
+  },
   "confidence_threshold": 80,
-  "comparison": "forest_balance_comparison.json",
-  "note": "Evaluation is NLCD weak-label agreement, not independent 2 m accuracy."
+  "training_samples": 3447,
+  "holdout_samples": 3670,
+  "unsupported_source_subtypes": [
+    "Developed open space",
+    "Developed low intensity",
+    "Mixed forest"
+  ],
+  "note": "Class scheme and evaluation coverage changed; do not directly compare metrics with earlier detailed-class runs."
 }

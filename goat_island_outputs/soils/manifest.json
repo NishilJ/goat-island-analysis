@@ -1,0 +1,21 @@
+{
+  "source": "C:\\Users\\Nishil\\Documents\\GitHub\\goat-island-analysis\\goat_island_outputs\\ml_land_cover_v2\\soils\\goat_soils.gpkg",
+  "source_url": "https://www.nrcs.usda.gov/resources/data-and-reports/soil-survey-geographic-database-ssurgo",
+  "source_sha256": "11b04e9ed0ba53df053173b635f9c6543a92bbb94d5f9b53ccc07699d33f2082",
+  "crs_for_area": "EPSG:26914",
+  "selected_parcel_acres": 557.2827316578918,
+  "covered_acres": 557.282731657901,
+  "coverage_pct": 100.00000000000165,
+  "polygon_overlap_acres": -2.3013482006934036e-13,
+  "map_unit_count": 9,
+  "mapped_support": "Original SSURGO vector map-unit polygons, clipped to selected parcels; no upsampling.",
+  "interpretation": "Hydric share is map-unit component composition, not spatially located subpolygon hydric soil or present ground moisture. Water/miscellaneous units are separately styled.",
+  "flooding": "SSURGO dominant soil flooding-frequency rating; not FEMA flood zone or modeled depth.",
+  "source_provenance": {
+    "zip": "C:\\Users\\Nishil\\Downloads\\soils data.zip",
+    "zip_sha256": "4dbb557135acb6cced460d5890e9b16ced81a90746808aaac333d18e15f3e2c6",
+    "preserve_coverage_pct": 100.00000000000001,
+    "buffer_coverage_pct": 79.02289481509426,
+    "interpretation": "Hydric percentage describes map-unit components; components are not located at precise subpixel positions. Unknown ratings remain missing."
+  }
+}

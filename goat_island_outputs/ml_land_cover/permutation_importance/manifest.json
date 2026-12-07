@@ -1,0 +1,73 @@
+{
+  "model_sha256": "5c8ff66a9108f92d0b22e399746c949b94f77dc48d290227de340857456afc73",
+  "nlcd_samples_sha256": "ce703393ef17e2e8e4207bbacf2162e3a811cc657aa981085d38d79eb20d6ccb",
+  "chesapeake_samples_sha256": "afa002506298061d57bf1a566400b271f33820c85f72031620ef96e1eb2e6cbb",
+  "features": [
+    "red",
+    "green",
+    "blue",
+    "nir",
+    "N_contrast",
+    "N_ent",
+    "N_idm",
+    "naip_ndvi",
+    "winter_evi",
+    "winter_ndmi",
+    "winter_swir1",
+    "winter_swir2",
+    "summer_evi",
+    "summer_ndmi",
+    "summer_swir1",
+    "summer_swir2",
+    "relative_elevation",
+    "slope"
+  ],
+  "labels": [
+    11,
+    21,
+    31,
+    41,
+    52,
+    81,
+    90,
+    95
+  ],
+  "repeats": 10,
+  "seed": 6379,
+  "scoring": "macro F1 over all eight classes",
+  "sklearn_version": "1.6.1",
+  "signature": "1faea3cd5ef6c59af7005fdae1eaf3b0bdc1aedc55dbc97349677e9ff8cd68cd",
+  "completed_utc": "2026-12-02T19:00:44.468327+00:00",
+  "baselines": {
+    "nlcd_holdout": {
+      "samples": 3670,
+      "macro_f1": 0.8093732408513218
+    },
+    "chesapeake_all": {
+      "samples": 3407,
+      "macro_f1": 0.2618661834181859
+    },
+    "pg_south": {
+      "samples": 1200,
+      "macro_f1": 0.2459398353381654
+    },
+    "pg_north": {
+      "samples": 1143,
+      "macro_f1": 0.23575043113940108
+    },
+    "blackwater": {
+      "samples": 1064,
+      "macro_f1": 0.27394340726782285
+    }
+  },
+  "model_unchanged": true,
+  "units_in_heatmap": "100 * (baseline macro F1 - shuffled macro F1); F1 points",
+  "method": "Unconditional single-variable permutation; same saved full model for every column; no fitting.",
+  "limitations": [
+    "Repeated-shuffle standard deviations are not spatial confidence intervals.",
+    "Correlated predictors can substitute for one another.",
+    "Low importance in a poorly performing model does not imply a variable is intrinsically uninformative.",
+    "Chesapeake combined and individual-site columns reuse samples and are not independent tests.",
+    "No new untouched accuracy estimate is established by this diagnostic."
+  ]
+}

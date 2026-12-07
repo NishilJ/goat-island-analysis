@@ -1,0 +1,29 @@
+{
+  "checked_local_date": "2026-12-06",
+  "source_access": "Public web text reviewed; page crawl dates vary. No authenticated GPX export acquired.",
+  "county_source": "https://www.dallascounty.org/departments/plandev/openspaces/locations/10-goat-island.php",
+  "dorba_source": "https://www.dorba.org/content.aspx?club_id=600794&module_id=372086&page_id=22",
+  "trailforks_source": "https://www.trailforks.com/region/goat-island-preserve-33774/",
+  "association": "DORBA",
+  "manager": "Dallas County",
+  "county_preserve_acres": 637,
+  "county_soft_surface_trail_miles": 9,
+  "trailforks_overview_trail_count": 13,
+  "trailforks_overview_distance_miles_rounded": 9,
+  "reported_region_status": "Closed",
+  "reported_status_date": "2026-10-04",
+  "status_interpretation": "Dated trail-system report; operational status today and whole-preserve closure are not independently confirmed.",
+  "trailhead_lon_lat": [
+    -96.66235,
+    32.63254
+  ],
+  "trailhead_source": "https://www.trailforks.com/trails/goat-island-trailhead-access/",
+  "parking_lon_lat": [
+    -96.662279,
+    32.632745
+  ],
+  "parking_source": "https://www.trailforks.com/poi/72424/",
+  "geometry_source": "OpenStreetMap contributors (ODbL), cached extract; not DORBA/Trailforks linework.",
+  "geometry_limit": "Mapped paths/tracks can be incomplete, unnamed or have uncertain access. Geometry and operational status are separate evidence.",
+  "catalog_limit": "Trail counts differ between overview and filtered/cached lists; named-reference inventory is not a complete current network census."
+}

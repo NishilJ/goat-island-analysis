@@ -3,7 +3,7 @@
   "year": 2022,
   "delivery": "Official MRLC raw WCS pair; native EPSG:5070 30 m grid",
   "release_page": "https://www.mrlc.gov/data",
-  "checked_utc": "2026-11-18T20:08:55.229551+00:00",
+  "checked_utc": "2026-11-18T20:55:51.856711+00:00",
   "confidence_note": "Uncalibrated model confidence with documented caveats; high scores do not establish truth.",
   "regions": {
     "north_texas": {
@@ -13,7 +13,7 @@
         "year": 2022,
         "request_signature": "c9194ff0fe7f3872f64431c2ad24c94ce796f9b0288a921002c764775a5b0992",
         "sha256": "7e45f566a22bd2823320a623e7b10775606ad6a9d2081c0b9fdf5ae9dc8a3404",
-        "retrieved_utc": "2026-11-18T18:51:07.069525+00:00",
+        "retrieved_utc": "2026-11-18T18:48:36.055060+00:00",
         "params": {
           "service": "WCS",
           "request": "GetCoverage",
@@ -35,7 +35,7 @@
         "year": 2022,
         "request_signature": "e89ea493b10d6a13b2b9114f402d7a93ae469e50919b4cc7b34691c7fe1fb3c5",
         "sha256": "90a0327ef6f6c84e85248e43f383a97693aa990deb6273b1e4c0ce2c63438087",
-        "retrieved_utc": "2026-11-18T18:51:13.013134+00:00",
+        "retrieved_utc": "2026-11-18T18:48:38.102702+00:00",
         "params": {
           "service": "WCS",
           "request": "GetCoverage",
@@ -59,7 +59,7 @@
         "year": 2022,
         "request_signature": "16dca59fbb491236fb587ffba4d0c07aff2c651b1626f3d1a8cb6d216cd23b90",
         "sha256": "f9e645af8bbefd90b3b789935bb23538895cac065558b86c65e773a4ceb20b43",
-        "retrieved_utc": "2026-11-18T18:51:16.442398+00:00",
+        "retrieved_utc": "2026-11-18T18:48:40.256089+00:00",
         "params": {
           "service": "WCS",
           "request": "GetCoverage",
@@ -81,7 +81,7 @@
         "year": 2022,
         "request_signature": "0e95759f454c7a1511b6bf2ede094ac01d874da559bb5f5240de44b6bf4f9f72",
         "sha256": "728427690015cca456f5e81aa7e17e8a8927beffd0cc85adaa221b2737996dc3",
-        "retrieved_utc": "2026-11-18T18:51:18.519467+00:00",
+        "retrieved_utc": "2026-11-18T18:48:42.136219+00:00",
         "params": {
           "service": "WCS",
           "request": "GetCoverage",
@@ -105,7 +105,7 @@
         "year": 2022,
         "request_signature": "5e83e09ab9888d8b192ebe2baaf78dfef412098df7c1dbce8609265f0044c7e7",
         "sha256": "3459c638ec9b040df2bba208531acc87fb70fdf62b5131ff286d8cd1b49e226c",
-        "retrieved_utc": "2026-11-18T18:51:21.925180+00:00",
+        "retrieved_utc": "2026-11-18T18:49:41.914155+00:00",
         "params": {
           "service": "WCS",
           "request": "GetCoverage",
@@ -127,7 +127,7 @@
         "year": 2022,
         "request_signature": "3af13080b544a119ac7b28afa00faa1e36f687ad6c56ebce4f8a03532ea50100",
         "sha256": "f7cf0814c504622b20ecabff253f757e85daf5944bfb9f50db8e8e63dbbc2c9d",
-        "retrieved_utc": "2026-11-18T18:51:24.056004+00:00",
+        "retrieved_utc": "2026-11-18T18:49:44.021997+00:00",
         "params": {
           "service": "WCS",
           "request": "GetCoverage",
@@ -151,7 +151,7 @@
         "year": 2022,
         "request_signature": "f9fb91be320090c1d3298ba900e6de39463d3aedec6d8acff1d4932514593f27",
         "sha256": "be08127593cddb7946b304c909d4b6c0035752a48bd3aadc9e2b41f68f099ee6",
-        "retrieved_utc": "2026-11-18T18:51:27.076148+00:00",
+        "retrieved_utc": "2026-11-18T18:49:46.212393+00:00",
         "params": {
           "service": "WCS",
           "request": "GetCoverage",
@@ -173,7 +173,7 @@
         "year": 2022,
         "request_signature": "c30f8caf101d9c94d6695106469b41645530966dad8c337e1a77a25a4e7acac5",
         "sha256": "99cf3260b91c62c9b76015e89f593ac3d42cb89a1fac372d580970accd7edac0",
-        "retrieved_utc": "2026-11-18T18:51:29.745129+00:00",
+        "retrieved_utc": "2026-11-18T18:49:48.125997+00:00",
         "params": {
           "service": "WCS",
           "request": "GetCoverage",
@@ -197,7 +197,7 @@
         "year": 2022,
         "request_signature": "184e24e4c3443c2ee647ff6a88acdd57221d74efe36856c412ec3180f47e4693",
         "sha256": "30410935d7823a755a857bd2d349178b28f2a5c58c5b2f0cd115a53a7db220ae",
-        "retrieved_utc": "2026-11-18T18:51:33.351024+00:00",
+        "retrieved_utc": "2026-11-18T18:49:02.782239+00:00",
         "params": {
           "service": "WCS",
           "request": "GetCoverage",
@@ -219,7 +219,7 @@
         "year": 2022,
         "request_signature": "a97b8cb882004a41d2c92ebd439790e139ef99003a4f7c276987398197521aa2",
         "sha256": "d3562c62f1137efff3eedea274039c71b860d643abbcfcd2f3ecfbcd143168a5",
-        "retrieved_utc": "2026-11-18T18:51:36.123355+00:00",
+        "retrieved_utc": "2026-11-18T18:49:04.506220+00:00",
         "params": {
           "service": "WCS",
           "request": "GetCoverage",
@@ -230,6 +230,282 @@
           "bbox": "396555,1504185,443565,1562355",
           "width": 1567,
           "height": 1939,
+          "format": "GeoTIFF",
+          "time": "2022-01-01T00:00:00.000Z",
+          "interpolation": "nearest neighbor"
+        }
+      }
+    },
+    "coastal_marsh_train": {
+      "Land-Cover": {
+        "url": "https://dmsdata.cr.usgs.gov/geoserver/mrlc_Land-Cover-Native_conus_year_data/wcs?service=WCS&request=GetCoverage&version=1.0.0&coverage=mrlc_Land-Cover-Native_conus_year_data%3ALand-Cover-Native_conus_year_data&crs=EPSG%3A5070&response_crs=EPSG%3A5070&bbox=115635%2C714645%2C164835%2C770865&width=1640&height=1874&format=GeoTIFF&time=2022-01-01T00%3A00%3A00.000Z&interpolation=nearest+neighbor",
+        "release": "Collection 1.2",
+        "year": 2022,
+        "request_signature": "261a63ee0dbb6d330836472c02601a6b9451d66e4fa7a030e9d2d159e4da2db6",
+        "sha256": "b388a0fc1d894f7e30c346b285cebf7715a73254cf826c3d381fd7fb4d46d48a",
+        "retrieved_utc": "2026-11-18T20:48:12.546699+00:00",
+        "params": {
+          "service": "WCS",
+          "request": "GetCoverage",
+          "version": "1.0.0",
+          "coverage": "mrlc_Land-Cover-Native_conus_year_data:Land-Cover-Native_conus_year_data",
+          "crs": "EPSG:5070",
+          "response_crs": "EPSG:5070",
+          "bbox": "115635,714645,164835,770865",
+          "width": 1640,
+          "height": 1874,
+          "format": "GeoTIFF",
+          "time": "2022-01-01T00:00:00.000Z",
+          "interpolation": "nearest neighbor"
+        }
+      },
+      "Land-Cover-Confidence": {
+        "url": "https://dmsdata.cr.usgs.gov/geoserver/mrlc_Land-Cover-Confidence-Native_conus_year_data/wcs?service=WCS&request=GetCoverage&version=1.0.0&coverage=mrlc_Land-Cover-Confidence-Native_conus_year_data%3ALand-Cover-Confidence-Native_conus_year_data&crs=EPSG%3A5070&response_crs=EPSG%3A5070&bbox=115635%2C714645%2C164835%2C770865&width=1640&height=1874&format=GeoTIFF&time=2022-01-01T00%3A00%3A00.000Z&interpolation=nearest+neighbor",
+        "release": "Collection 1.2",
+        "year": 2022,
+        "request_signature": "48a51418753af11e2241024b541034ff1404441200443a7ff002ae632f5a5f29",
+        "sha256": "7d6a7fcb11f257f4d38c0e62380b8e59ff63ae5b435638d8c3405f073612550a",
+        "retrieved_utc": "2026-11-18T20:48:15.183165+00:00",
+        "params": {
+          "service": "WCS",
+          "request": "GetCoverage",
+          "version": "1.0.0",
+          "coverage": "mrlc_Land-Cover-Confidence-Native_conus_year_data:Land-Cover-Confidence-Native_conus_year_data",
+          "crs": "EPSG:5070",
+          "response_crs": "EPSG:5070",
+          "bbox": "115635,714645,164835,770865",
+          "width": 1640,
+          "height": 1874,
+          "format": "GeoTIFF",
+          "time": "2022-01-01T00:00:00.000Z",
+          "interpolation": "nearest neighbor"
+        }
+      }
+    },
+    "barrier_island_train": {
+      "Land-Cover": {
+        "url": "https://dmsdata.cr.usgs.gov/geoserver/mrlc_Land-Cover-Native_conus_year_data/wcs?service=WCS&request=GetCoverage&version=1.0.0&coverage=mrlc_Land-Cover-Native_conus_year_data%3ALand-Cover-Native_conus_year_data&crs=EPSG%3A5070&response_crs=EPSG%3A5070&bbox=-139185%2C482175%2C-88935%2C537945&width=1675&height=1859&format=GeoTIFF&time=2022-01-01T00%3A00%3A00.000Z&interpolation=nearest+neighbor",
+        "release": "Collection 1.2",
+        "year": 2022,
+        "request_signature": "179b5d83e075a33e6f6fee190b0c2b3c6cd75e67c0683e774f9bba7496926570",
+        "sha256": "e415bb44daccae576fd54fdd01df29c5a9298cd3556528462eabd6f095aeb258",
+        "retrieved_utc": "2026-11-18T20:49:30.680896+00:00",
+        "params": {
+          "service": "WCS",
+          "request": "GetCoverage",
+          "version": "1.0.0",
+          "coverage": "mrlc_Land-Cover-Native_conus_year_data:Land-Cover-Native_conus_year_data",
+          "crs": "EPSG:5070",
+          "response_crs": "EPSG:5070",
+          "bbox": "-139185,482175,-88935,537945",
+          "width": 1675,
+          "height": 1859,
+          "format": "GeoTIFF",
+          "time": "2022-01-01T00:00:00.000Z",
+          "interpolation": "nearest neighbor"
+        }
+      },
+      "Land-Cover-Confidence": {
+        "url": "https://dmsdata.cr.usgs.gov/geoserver/mrlc_Land-Cover-Confidence-Native_conus_year_data/wcs?service=WCS&request=GetCoverage&version=1.0.0&coverage=mrlc_Land-Cover-Confidence-Native_conus_year_data%3ALand-Cover-Confidence-Native_conus_year_data&crs=EPSG%3A5070&response_crs=EPSG%3A5070&bbox=-139185%2C482175%2C-88935%2C537945&width=1675&height=1859&format=GeoTIFF&time=2022-01-01T00%3A00%3A00.000Z&interpolation=nearest+neighbor",
+        "release": "Collection 1.2",
+        "year": 2022,
+        "request_signature": "5f15e6524a751707d1f3f81c802cc67c7c5b5ab563dd2b15b7228f3542fda960",
+        "sha256": "bf59544d0993a721234e4186d2a95237a9817aa28e59d37d96c01391af42c15a",
+        "retrieved_utc": "2026-11-18T20:49:36.074464+00:00",
+        "params": {
+          "service": "WCS",
+          "request": "GetCoverage",
+          "version": "1.0.0",
+          "coverage": "mrlc_Land-Cover-Confidence-Native_conus_year_data:Land-Cover-Confidence-Native_conus_year_data",
+          "crs": "EPSG:5070",
+          "response_crs": "EPSG:5070",
+          "bbox": "-139185,482175,-88935,537945",
+          "width": 1675,
+          "height": 1859,
+          "format": "GeoTIFF",
+          "time": "2022-01-01T00:00:00.000Z",
+          "interpolation": "nearest neighbor"
+        }
+      }
+    },
+    "west_texas_train": {
+      "Land-Cover": {
+        "url": "https://dmsdata.cr.usgs.gov/geoserver/mrlc_Land-Cover-Native_conus_year_data/wcs?service=WCS&request=GetCoverage&version=1.0.0&coverage=mrlc_Land-Cover-Native_conus_year_data%3ALand-Cover-Native_conus_year_data&crs=EPSG%3A5070&response_crs=EPSG%3A5070&bbox=-717765%2C849555%2C-665865%2C908655&width=1730&height=1970&format=GeoTIFF&time=2022-01-01T00%3A00%3A00.000Z&interpolation=nearest+neighbor",
+        "release": "Collection 1.2",
+        "year": 2022,
+        "request_signature": "412af68feef6542f6254a86e185490319990869e805b5e4dfb1d7c00c798720c",
+        "sha256": "08827a76c7efcc6f4a8c272a6db1102e03d5ef8a167eb52c74b13196bfd775c1",
+        "retrieved_utc": "2026-11-18T20:48:22.531057+00:00",
+        "params": {
+          "service": "WCS",
+          "request": "GetCoverage",
+          "version": "1.0.0",
+          "coverage": "mrlc_Land-Cover-Native_conus_year_data:Land-Cover-Native_conus_year_data",
+          "crs": "EPSG:5070",
+          "response_crs": "EPSG:5070",
+          "bbox": "-717765,849555,-665865,908655",
+          "width": 1730,
+          "height": 1970,
+          "format": "GeoTIFF",
+          "time": "2022-01-01T00:00:00.000Z",
+          "interpolation": "nearest neighbor"
+        }
+      },
+      "Land-Cover-Confidence": {
+        "url": "https://dmsdata.cr.usgs.gov/geoserver/mrlc_Land-Cover-Confidence-Native_conus_year_data/wcs?service=WCS&request=GetCoverage&version=1.0.0&coverage=mrlc_Land-Cover-Confidence-Native_conus_year_data%3ALand-Cover-Confidence-Native_conus_year_data&crs=EPSG%3A5070&response_crs=EPSG%3A5070&bbox=-717765%2C849555%2C-665865%2C908655&width=1730&height=1970&format=GeoTIFF&time=2022-01-01T00%3A00%3A00.000Z&interpolation=nearest+neighbor",
+        "release": "Collection 1.2",
+        "year": 2022,
+        "request_signature": "0ad2ae2ac18d5bc4c16cd3b93ff8b446d66b19be1ca3b94f3f2ee03c5e26adfe",
+        "sha256": "b0986f8412f8edf92276fcb854c8f38382d9f80c68c513d75c94a5da97314180",
+        "retrieved_utc": "2026-11-18T20:48:28.334340+00:00",
+        "params": {
+          "service": "WCS",
+          "request": "GetCoverage",
+          "version": "1.0.0",
+          "coverage": "mrlc_Land-Cover-Confidence-Native_conus_year_data:Land-Cover-Confidence-Native_conus_year_data",
+          "crs": "EPSG:5070",
+          "response_crs": "EPSG:5070",
+          "bbox": "-717765,849555,-665865,908655",
+          "width": 1730,
+          "height": 1970,
+          "format": "GeoTIFF",
+          "time": "2022-01-01T00:00:00.000Z",
+          "interpolation": "nearest neighbor"
+        }
+      }
+    },
+    "southeast_texas": {
+      "Land-Cover": {
+        "url": "https://dmsdata.cr.usgs.gov/geoserver/mrlc_Land-Cover-Native_conus_year_data/wcs?service=WCS&request=GetCoverage&version=1.0.0&coverage=mrlc_Land-Cover-Native_conus_year_data%3ALand-Cover-Native_conus_year_data&crs=EPSG%3A5070&response_crs=EPSG%3A5070&bbox=47595%2C825015%2C95805%2C880995&width=1607&height=1866&format=GeoTIFF&time=2022-01-01T00%3A00%3A00.000Z&interpolation=nearest+neighbor",
+        "release": "Collection 1.2",
+        "year": 2022,
+        "request_signature": "c9117a80149857f65404574b66c92e5e224b8d99c84fb5873ba870196e9a58e0",
+        "sha256": "cd1628542902ec95a09a1ae9ab1ba80ab27d1ae7a0d94a68c8f8ccda600ed9bd",
+        "retrieved_utc": "2026-11-18T18:49:51.253012+00:00",
+        "params": {
+          "service": "WCS",
+          "request": "GetCoverage",
+          "version": "1.0.0",
+          "coverage": "mrlc_Land-Cover-Native_conus_year_data:Land-Cover-Native_conus_year_data",
+          "crs": "EPSG:5070",
+          "response_crs": "EPSG:5070",
+          "bbox": "47595,825015,95805,880995",
+          "width": 1607,
+          "height": 1866,
+          "format": "GeoTIFF",
+          "time": "2022-01-01T00:00:00.000Z",
+          "interpolation": "nearest neighbor"
+        }
+      },
+      "Land-Cover-Confidence": {
+        "url": "https://dmsdata.cr.usgs.gov/geoserver/mrlc_Land-Cover-Confidence-Native_conus_year_data/wcs?service=WCS&request=GetCoverage&version=1.0.0&coverage=mrlc_Land-Cover-Confidence-Native_conus_year_data%3ALand-Cover-Confidence-Native_conus_year_data&crs=EPSG%3A5070&response_crs=EPSG%3A5070&bbox=47595%2C825015%2C95805%2C880995&width=1607&height=1866&format=GeoTIFF&time=2022-01-01T00%3A00%3A00.000Z&interpolation=nearest+neighbor",
+        "release": "Collection 1.2",
+        "year": 2022,
+        "request_signature": "7978542178e1790b7b19bee660a54b76433fe4462860af6041d5b3d2d891d558",
+        "sha256": "ae8b4af5aa70e38c78077f72761142f7a78fa6fb06bb7dafb28c7fcb1fbe9f94",
+        "retrieved_utc": "2026-11-18T18:49:54.446147+00:00",
+        "params": {
+          "service": "WCS",
+          "request": "GetCoverage",
+          "version": "1.0.0",
+          "coverage": "mrlc_Land-Cover-Confidence-Native_conus_year_data:Land-Cover-Confidence-Native_conus_year_data",
+          "crs": "EPSG:5070",
+          "response_crs": "EPSG:5070",
+          "bbox": "47595,825015,95805,880995",
+          "width": 1607,
+          "height": 1866,
+          "format": "GeoTIFF",
+          "time": "2022-01-01T00:00:00.000Z",
+          "interpolation": "nearest neighbor"
+        }
+      }
+    },
+    "coastal_marsh_holdout": {
+      "Land-Cover": {
+        "url": "https://dmsdata.cr.usgs.gov/geoserver/mrlc_Land-Cover-Native_conus_year_data/wcs?service=WCS&request=GetCoverage&version=1.0.0&coverage=mrlc_Land-Cover-Native_conus_year_data%3ALand-Cover-Native_conus_year_data&crs=EPSG%3A5070&response_crs=EPSG%3A5070&bbox=68025%2C636645%2C117345%2C692505&width=1644&height=1862&format=GeoTIFF&time=2022-01-01T00%3A00%3A00.000Z&interpolation=nearest+neighbor",
+        "release": "Collection 1.2",
+        "year": 2022,
+        "request_signature": "e7e4dafb516abb80adff1bab7b41d673fa2fd7a7036be297ea24aade2280c86b",
+        "sha256": "4bfeaf447977f68d26f7846fb97a4e9cd0e6d18c0b9c818aa6857d0591df74b5",
+        "retrieved_utc": "2026-11-18T20:48:18.221174+00:00",
+        "params": {
+          "service": "WCS",
+          "request": "GetCoverage",
+          "version": "1.0.0",
+          "coverage": "mrlc_Land-Cover-Native_conus_year_data:Land-Cover-Native_conus_year_data",
+          "crs": "EPSG:5070",
+          "response_crs": "EPSG:5070",
+          "bbox": "68025,636645,117345,692505",
+          "width": 1644,
+          "height": 1862,
+          "format": "GeoTIFF",
+          "time": "2022-01-01T00:00:00.000Z",
+          "interpolation": "nearest neighbor"
+        }
+      },
+      "Land-Cover-Confidence": {
+        "url": "https://dmsdata.cr.usgs.gov/geoserver/mrlc_Land-Cover-Confidence-Native_conus_year_data/wcs?service=WCS&request=GetCoverage&version=1.0.0&coverage=mrlc_Land-Cover-Confidence-Native_conus_year_data%3ALand-Cover-Confidence-Native_conus_year_data&crs=EPSG%3A5070&response_crs=EPSG%3A5070&bbox=68025%2C636645%2C117345%2C692505&width=1644&height=1862&format=GeoTIFF&time=2022-01-01T00%3A00%3A00.000Z&interpolation=nearest+neighbor",
+        "release": "Collection 1.2",
+        "year": 2022,
+        "request_signature": "dbef9e30d47280ade2f5f7d76689851e995f14c41c51426a8af52cd63fc5ab2e",
+        "sha256": "e41dc3adfe184116deaa04ef488d14b83d349e1835db78d97a18bec3adcc26a1",
+        "retrieved_utc": "2026-11-18T20:48:19.932505+00:00",
+        "params": {
+          "service": "WCS",
+          "request": "GetCoverage",
+          "version": "1.0.0",
+          "coverage": "mrlc_Land-Cover-Confidence-Native_conus_year_data:Land-Cover-Confidence-Native_conus_year_data",
+          "crs": "EPSG:5070",
+          "response_crs": "EPSG:5070",
+          "bbox": "68025,636645,117345,692505",
+          "width": 1644,
+          "height": 1862,
+          "format": "GeoTIFF",
+          "time": "2022-01-01T00:00:00.000Z",
+          "interpolation": "nearest neighbor"
+        }
+      }
+    },
+    "rocky_texas_train": {
+      "Land-Cover": {
+        "url": "https://dmsdata.cr.usgs.gov/geoserver/mrlc_Land-Cover-Native_conus_year_data/wcs?service=WCS&request=GetCoverage&version=1.0.0&coverage=mrlc_Land-Cover-Native_conus_year_data%3ALand-Cover-Native_conus_year_data&crs=EPSG%3A5070&response_crs=EPSG%3A5070&bbox=-975195%2C961725%2C-922275%2C1022085&width=1764&height=2012&format=GeoTIFF&time=2022-01-01T00%3A00%3A00.000Z&interpolation=nearest+neighbor",
+        "release": "Collection 1.2",
+        "year": 2022,
+        "request_signature": "cc99cd177984abce85b11d39a2a26550fe70016350bc356550c71d44c809fcc9",
+        "sha256": "f4534858ae4ba145a26ff48ba9541515a7974613f273580d11cc669556838df3",
+        "retrieved_utc": "2026-11-18T20:49:39.366960+00:00",
+        "params": {
+          "service": "WCS",
+          "request": "GetCoverage",
+          "version": "1.0.0",
+          "coverage": "mrlc_Land-Cover-Native_conus_year_data:Land-Cover-Native_conus_year_data",
+          "crs": "EPSG:5070",
+          "response_crs": "EPSG:5070",
+          "bbox": "-975195,961725,-922275,1022085",
+          "width": 1764,
+          "height": 2012,
+          "format": "GeoTIFF",
+          "time": "2022-01-01T00:00:00.000Z",
+          "interpolation": "nearest neighbor"
+        }
+      },
+      "Land-Cover-Confidence": {
+        "url": "https://dmsdata.cr.usgs.gov/geoserver/mrlc_Land-Cover-Confidence-Native_conus_year_data/wcs?service=WCS&request=GetCoverage&version=1.0.0&coverage=mrlc_Land-Cover-Confidence-Native_conus_year_data%3ALand-Cover-Confidence-Native_conus_year_data&crs=EPSG%3A5070&response_crs=EPSG%3A5070&bbox=-975195%2C961725%2C-922275%2C1022085&width=1764&height=2012&format=GeoTIFF&time=2022-01-01T00%3A00%3A00.000Z&interpolation=nearest+neighbor",
+        "release": "Collection 1.2",
+        "year": 2022,
+        "request_signature": "78809c6b1d15acbb94f1e3a9279a32e45c377af8c5d0744752a72b58c2b3dd2f",
+        "sha256": "7c82878f61f59caa0f690d3b3ffecb2489c3e8933b67cdc30d0fa4e684418d39",
+        "retrieved_utc": "2026-11-18T20:49:41.510992+00:00",
+        "params": {
+          "service": "WCS",
+          "request": "GetCoverage",
+          "version": "1.0.0",
+          "coverage": "mrlc_Land-Cover-Confidence-Native_conus_year_data:Land-Cover-Confidence-Native_conus_year_data",
+          "crs": "EPSG:5070",
+          "response_crs": "EPSG:5070",
+          "bbox": "-975195,961725,-922275,1022085",
+          "width": 1764,
+          "height": 2012,
           "format": "GeoTIFF",
           "time": "2022-01-01T00:00:00.000Z",
           "interpolation": "nearest neighbor"

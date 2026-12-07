@@ -1,0 +1,11 @@
+{
+  "confirmed_date": "2026-12-06",
+  "parcel_id": "65055362010020100",
+  "source": "DCAD ParcelPublishing public GIS layer",
+  "query_receipt": {
+    "url": "https://maps.dcad.org/prdwa/rest/services/Property/ParcelQuery/MapServer/4/query?f=geojson&where=1%3D1&geometry=-96.62629105458355%2C32.625555438634294%2C-96.60901474986778%2C32.65471076279477&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outSR=4326&outFields=PARCELID%2CLOWPARCELID%2COWNERNME1%2CSITEADDRESS%2CSTATEDAREA%2CPRPRTYDSCRP%2CLASTUPDATE&returnGeometry=true&resultRecordCount=2000",
+    "purpose": "Eastern study-boundary review"
+  },
+  "policy": "Retain the complete mapped parcel, including slough and water portions. Water/drainage screening is separate from ownership/study boundary.",
+  "original_shapefile": "Park_Parcels/Park_Parcles.shp preserved unchanged"
+}

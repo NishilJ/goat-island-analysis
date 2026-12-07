@@ -1,0 +1,31 @@
+split,source_label,count,source_class,final_class
+train,11,480,Open water,Open Water
+train,21,0,Developed open space,Developed
+train,22,0,Developed low intensity,Developed
+train,23,138,Developed medium intensity,Developed
+train,24,480,Developed high intensity,Developed
+train,31,120,Barren,Barren Land (Rock/Sand/Clay)
+train,41,481,Deciduous forest,Non-wetland forest
+train,42,135,Evergreen forest,Non-wetland forest
+train,43,0,Mixed forest,Non-wetland forest
+train,52,120,Shrub,Low vegetation
+train,71,120,Herbaceous,Low vegetation
+train,81,281,Pasture/hay,Agriculture
+train,82,372,Crops,Agriculture
+train,90,480,Woody wetland,Woody Wetlands
+train,95,240,Herbaceous wetland,Emergent Herbaceous Wetlands
+test,11,658,Open water,Open Water
+test,21,0,Developed open space,Developed
+test,22,0,Developed low intensity,Developed
+test,23,87,Developed medium intensity,Developed
+test,24,480,Developed high intensity,Developed
+test,31,242,Barren,Barren Land (Rock/Sand/Clay)
+test,41,269,Deciduous forest,Non-wetland forest
+test,42,360,Evergreen forest,Non-wetland forest
+test,43,0,Mixed forest,Non-wetland forest
+test,52,120,Shrub,Low vegetation
+test,71,120,Herbaceous,Low vegetation
+test,81,461,Pasture/hay,Agriculture
+test,82,239,Crops,Agriculture
+test,90,394,Woody wetland,Woody Wetlands
+test,95,240,Herbaceous wetland,Emergent Herbaceous Wetlands
