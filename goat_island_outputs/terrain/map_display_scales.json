@@ -1,13 +1,13 @@
 {
-  "reference": "valid pixels inside seven selected parcels",
+  "reference": "valid pixels inside eight selected parcels",
   "reference_raster": "terrain_one_mile_10m.tif",
   "reference_grid_m": 10.0,
   "elevation_percentiles": [
     2,
     98
   ],
-  "elevation_min_m": 110.15527557373046,
-  "elevation_max_m": 118.73333099365234,
+  "elevation_min_m": 109.78490295410157,
+  "elevation_max_m": 118.52478469848633,
   "slope_class_edges_deg": [
     0,
     2,

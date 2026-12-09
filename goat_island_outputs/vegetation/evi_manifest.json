@@ -1,44 +1,5 @@
 {
   "source": "COPERNICUS/S2_SR_HARMONIZED",
-  "formula": "2.5 * (NIR - Red) / (NIR + 6*Red - 7.5*Blue + 1)",
-  "bands": {
-    "NIR": "B8",
-    "Red": "B4",
-    "Blue": "B2"
-  },
-  "reflectance_scale": 0.0001,
-  "denominator_mask": "> 1e-6",
-  "clipping": "No numerical clipping of EVI values",
-  "summer_window": "June 1 to September 1 exclusive",
-  "composite": "EVI calculated from the same cloud-masked median reflectance composites as NDVI",
-  "boundary_hash": "48fa0c7855e7dd7b1d35b5856c1aafdcb88d221630bc05c4dc5a17cb1ff306fe",
-  "parcel_ids": [
-    "65079661510030000",
-    "65130905010020000",
-    "65130905010030000",
-    "65130905010050000",
-    "65130905010060000",
-    "65146334010100000",
-    "65146334010140000"
-  ],
-  "analysis_crs": "EPSG:26914",
-  "grid_transform": [
-    10,
-    0,
-    719060.0,
-    0,
-    -10,
-    3613710.0
-  ],
-  "comparison_years": [
-    2018,
-    2022,
-    2026
-  ],
-  "change_mask": "common EVI-valid pixels across comparison years",
-  "current_comparison_mask": "intersection of NDVI and EVI masks for 2026",
-  "run_utc": "2026-11-04T16:14:16.776264+00:00",
-  "constraints_model": "Baseline model uses EVI at 20%; alternative scenarios retain NDVI",
   "source_image_ids": {
     "2017": [
       "20170611T171429_20170611T171423_T14SQB",
@@ -348,5 +309,45 @@
       "20260828T165841_20260828T171417_T14SQB",
       "20260831T170851_20260831T172131_T14SQB"
     ]
-  }
+  },
+  "formula": "2.5 * (NIR - Red) / (NIR + 6*Red - 7.5*Blue + 1)",
+  "bands": {
+    "NIR": "B8",
+    "Red": "B4",
+    "Blue": "B2"
+  },
+  "reflectance_scale": 0.0001,
+  "denominator_mask": "> 1e-6",
+  "clipping": "No numerical clipping of EVI values",
+  "summer_window": "June 1 to September 1 exclusive",
+  "composite": "EVI calculated from the same cloud-masked median reflectance composites as NDVI",
+  "boundary_hash": "d9021365b9b11b3c29bc4996969c3319bd87f20d81b439be923a9d543c1f7458",
+  "parcel_ids": [
+    "65055362010020100",
+    "65079661510030000",
+    "65130905010020000",
+    "65130905010030000",
+    "65130905010050000",
+    "65130905010060000",
+    "65146334010100000",
+    "65146334010140000"
+  ],
+  "analysis_crs": "EPSG:26914",
+  "grid_transform": [
+    10,
+    0,
+    719060.0,
+    0,
+    -10,
+    3613710.0
+  ],
+  "comparison_years": [
+    2018,
+    2022,
+    2026
+  ],
+  "change_mask": "common EVI-valid pixels across comparison years",
+  "current_comparison_mask": "intersection of NDVI and EVI masks for 2026",
+  "run_utc": "2026-12-09T06:04:49.855462+00:00",
+  "constraints_model": "Baseline model uses EVI at 20%; alternative scenarios retain NDVI"
 }

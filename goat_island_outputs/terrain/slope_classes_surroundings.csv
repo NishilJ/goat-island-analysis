@@ -1,9 +1,9 @@
 zone,slope_range_deg,area_acres,pct_valid_slope_area
-Full one-mile buffer (includes parcels),0-2,5753.510233532423,75.9259217521443
-Full one-mile buffer (includes parcels),2-5,1019.3887170518623,13.452314295855386
-Full one-mile buffer (includes parcels),5-10,534.2011071716805,7.049559280634814
-Full one-mile buffer (includes parcels),10-90,270.69432494532543,3.572204671639172
-Surrounding one-mile ring (excludes parcels),0-2,5401.767785120297,76.17388263000996
-Surrounding one-mile ring (excludes parcels),2-5,960.8833131741984,13.550047989935292
-Surrounding one-mile ring (excludes parcels),5-10,491.5233962018916,6.931294898555688
-Surrounding one-mile ring (excludes parcels),10-90,237.19015522113017,3.3447744818978453
+Full one-mile buffer (includes parcels),0-2,5978.242931014112,75.81879289587745
+Full one-mile buffer (includes parcels),2-5,1065.024826970959,13.507128719404704
+Full one-mile buffer (includes parcels),5-10,560.1106980684144,7.103578343279308
+Full one-mile buffer (includes parcels),10-90,281.53068411152884,3.570500041366806
+Surrounding one-mile ring (excludes parcels),0-2,5577.271582866974,76.11113663533675
+Surrounding one-mile ring (excludes parcels),2-5,994.0341949818662,13.565248044738492
+Surrounding one-mile ring (excludes parcels),5-10,510.531075818742,6.967044708310833
+Surrounding one-mile ring (excludes parcels),10-90,245.96276860272818,3.356570611665419

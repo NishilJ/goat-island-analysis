@@ -27,13 +27,13 @@
     "existing mapped path overlay",
     "USGS hydrography and separate Parsons Slough screen",
     "Notebook 07 ML land-cover predictions, confidence, class areas and local NLCD agreement (2026-12-07)",
-    "Notebook 08 V2 land-cover predictions, class areas and local NLCD agreement (2026-12-08)"
+    "Notebook 08 V2 land-cover predictions, class areas and local NLCD agreement (2026-12-08)",
+    "land cover maps, tables, and spatial layers (2026-12-08)",
+    "terrain maps, tables, and spatial layers (2026-12-08)",
+    "flooding maps, tables, and spatial layers (2026-12-08)",
+    "vegetation NDVI and EVI maps, statistics, and rasters (2026-12-09)"
   ],
   "pending_spatial_refresh": [
-    "vegetation",
-    "terrain parcel summaries",
-    "land-cover parcel summaries",
-    "flooding parcel summaries",
     "environmental constraints",
     "demographics/accessibility outputs"
   ],

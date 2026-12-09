@@ -1,33 +1,33 @@
 zone,year,class_code,class_name,area_acres,pct_valid_area
-Selected parcel,2024,11,Open water,14.412057983805559,2.964146827959305
+Selected parcel,2024,11,Open water,37.45041947852313,6.724861833460973
 Selected parcel,2024,12,Perennial ice/snow,0.0,0.0
-Selected parcel,2024,21,"Developed, open space",7.255304712089464,1.492208015842266
-Selected parcel,2024,22,"Developed, low intensity",2.7873487029496244,0.5732776558038084
-Selected parcel,2024,23,"Developed, medium intensity",0.3976943080553908,0.08179430883809033
+Selected parcel,2024,21,"Developed, open space",7.255304712089464,1.3028137582394863
+Selected parcel,2024,22,"Developed, low intensity",5.175258824562914,0.9293060273341884
+Selected parcel,2024,23,"Developed, medium intensity",0.8398675847748713,0.15081255549761094
 Selected parcel,2024,24,"Developed, high intensity",0.0,0.0
-Selected parcel,2024,31,Barren land,0.0,0.0
-Selected parcel,2024,41,Deciduous forest,86.13395888633003,17.715284055849725
+Selected parcel,2024,31,Barren land,1.5567639032431415,0.27954352187251874
+Selected parcel,2024,41,Deciduous forest,87.18837208466113,15.656159902026653
 Selected parcel,2024,42,Evergreen forest,0.0,0.0
-Selected parcel,2024,43,Mixed forest,0.03401332897842158,0.006995565887468253
+Selected parcel,2024,43,Mixed forest,0.03401332897842158,0.006107673587130663
 Selected parcel,2024,52,Shrub/scrub,0.0,0.0
-Selected parcel,2024,71,Grassland/herbaceous,34.2113039958088,7.036283668403002
-Selected parcel,2024,81,Pasture/hay,32.95019441368579,6.776909610113797
-Selected parcel,2024,82,Cultivated crops,2.3713395254443146,0.48771650379554293
-Selected parcel,2024,90,Woody wetlands,305.22166006610763,62.77533829839137
-Selected parcel,2024,95,Emergent herbaceous wetlands,0.4378125935171188,0.09004548911561698
-Surrounding one-mile ring,2024,11,Open water,1027.3481819672902,14.48780069639323
+Selected parcel,2024,71,Grassland/herbaceous,74.04265650282144,13.295622364108183
+Selected parcel,2024,81,Pasture/hay,34.326426032351165,6.163895505535277
+Selected parcel,2024,82,Cultivated crops,2.3713395254443146,0.4258144739335453
+Selected parcel,2024,90,Woody wetlands,305.8269228945955,54.91644232711759
+Selected parcel,2024,95,Emergent herbaceous wetlands,0.8276576718082584,0.1486200572868461
+Surrounding one-mile ring,2024,11,Open water,1055.4545294797927,14.40394542946215
 Surrounding one-mile ring,2024,12,Perennial ice/snow,0.0,0.0
-Surrounding one-mile ring,2024,21,"Developed, open space",146.8259476968007,2.0705590418400455
-Surrounding one-mile ring,2024,22,"Developed, low intensity",682.7643789067446,9.628434076999778
-Surrounding one-mile ring,2024,23,"Developed, medium intensity",435.6994064372542,6.1442909763194065
-Surrounding one-mile ring,2024,24,"Developed, high intensity",166.32169015791965,2.345490594903226
-Surrounding one-mile ring,2024,31,Barren land,39.88891352528379,0.5625187636418826
-Surrounding one-mile ring,2024,41,Deciduous forest,213.99093465285716,3.017728620640331
-Surrounding one-mile ring,2024,42,Evergreen forest,0.6671845299613464,0.009408724975097624
-Surrounding one-mile ring,2024,43,Mixed forest,35.42357392606536,0.49954795073665387
-Surrounding one-mile ring,2024,52,Shrub/scrub,6.753826143817864,0.09524335451915819
-Surrounding one-mile ring,2024,71,Grassland/herbaceous,746.3536056368642,10.525177809528294
-Surrounding one-mile ring,2024,81,Pasture/hay,586.6523047167705,8.273048824149212
-Surrounding one-mile ring,2024,82,Cultivated crops,1676.8867712819604,23.647680269633153
-Surrounding one-mile ring,2024,90,Woody wetlands,1176.5297707300074,16.591579301838173
-Surrounding one-mile ring,2024,95,Emergent herbaceous wetlands,149.0193713475887,2.1014909938823605
+Surrounding one-mile ring,2024,21,"Developed, open space",154.12834778747572,2.1034125570129243
+Surrounding one-mile ring,2024,22,"Developed, low intensity",702.3080888830895,9.584503267921738
+Surrounding one-mile ring,2024,23,"Developed, medium intensity",437.80212787743307,5.974750955834227
+Surrounding one-mile ring,2024,24,"Developed, high intensity",166.32169015791965,2.2698169194947337
+Surrounding one-mile ring,2024,31,Barren land,38.33214962204065,0.5231245647521973
+Surrounding one-mile ring,2024,41,Deciduous forest,251.29396303914046,3.429446204710572
+Surrounding one-mile ring,2024,42,Evergreen forest,0.6671845299613464,0.009105166819153413
+Surrounding one-mile ring,2024,43,Mixed forest,35.64596876938581,0.48646585389861213
+Surrounding one-mile ring,2024,52,Shrub/scrub,6.753826143817864,0.09217047300329939
+Surrounding one-mile ring,2024,71,Grassland/herbaceous,775.2518532189154,10.579977702458143
+Surrounding one-mile ring,2024,81,Pasture/hay,624.2945942561975,8.519841467738612
+Surrounding one-mile ring,2024,82,Cultivated crops,1697.1273184340425,23.1609497129373
+Surrounding one-mile ring,2024,90,Woody wetlands,1229.8696476612963,16.784214568671587
+Surrounding one-mile ring,2024,95,Emergent herbaceous wetlands,152.28639520279813,2.078275155284752
