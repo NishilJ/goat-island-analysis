@@ -1,0 +1,24 @@
+# Core data & geospatial stack
+pandas>=2.0.0
+geopandas>=0.14.0
+shapely>=2.0.0
+numpy>=1.24.0
+
+# Visualization & mapping
+matplotlib>=3.7.0
+folium>=0.14.0
+mapclassify>=2.5.0
+branca>=0.6.0
+
+# Machine learning & data processing
+scikit-learn>=1.2.0
+
+# OpenStreetMap & spatial network analysis (Notebook 03)
+osmnx>=1.6.0
+
+# HTTP requests & API
+requests>=2.28.0
+
+# Jupyter environment
+notebook>=7.0.0
+ipykernel>=6.20.0
