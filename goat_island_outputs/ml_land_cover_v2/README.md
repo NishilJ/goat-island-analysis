@@ -1,3 +1,15 @@
+# V2 land-cover refinement
+
+- **Final seven-class outputs**: [map](land_cover_2022_7class.png), [acreage](class_areas_7class.csv), and [GIS raster](land_cover_2022_7class_2m.tif). Wetlands combines codes 90 and 95.
+- **Eight-class source**: [raster](land_cover_2022_2m.tif), [acreage](class_areas.csv), and [original vs. V2 figure](figures/goat_original_vs_refined.png).
+- **Selected model**: [frozen selection](selection.json) and `models/`. Notebook 08 is the analysis entry point.
+- **Evaluation**: [development comparison](development_model_comparison.csv), [fresh-test summary](fresh_test_metrics.csv), [confirmation results](confirmation_test/), and detailed class reports in [evaluation_reports](evaluation_reports/).
+- **Local checks**: [NLCD agreement](goat_nlcd_agreement/) and [local reference review](local_reference_review/).
+- **Experiments**: [added training, seven-class retraining, soil predictors, and other diagnostics](experiments/).
+- **Boundary**: the V2 map now covers eight parcels (557.3 acres). See [prediction manifest](prediction_manifest.json).
+
+## Run details
+
 Land-cover refinement — completed automated run
 
 Completed automated refinement
@@ -8,7 +20,7 @@ Fresh mapped-reference test (2,157 common-valid cells): refined RF F1 0.607; ori
 
 Additional post-correction confirmation (2,291 cells): refined RF F1 0.652; original RF 0.304; native NLCD 0.519. No further model fitting or selection used these confirmation labels.
 
-The 2022 Goat Island prediction has 492,305 valid 2 m cells. The independent local reference package has 280 blank review records; local accuracy remains pending reference review. Original model and environmental-constraints outputs are preserved.
+The 2022 V2 prediction covers all eight parcels (557.3 acres) and has 563,835 valid 2 m cells. The existing blind local review sample was drawn on the earlier footprint.
 
 
 | Method | Fresh-test macro F1 | Sample agreement |
@@ -37,10 +49,4 @@ Repeat the staged steps in notebooks/08_ML_Land_Cover_Refinement.ipynb. Cached d
 
 ## Goat Island agreement with same-year NLCD
 
-Using 2022 NLCD and our eight-class crosswalk, the refined map has **68.1% native-scale agreement** and **0.269 macro F1**, versus 54.4% and 0.242 for the original RF. This compares majority-aggregated predictions on 2,181 native 30 m NLCD cells with at least 50% exact parcel overlap.
-
-The 2 m grid area-agreement values are 67.4% refined versus 53.6% original. These repeat coarse reference labels; they are not hundreds of thousands of independent 2 m validation observations.
-
-The overall improvement is dominated by woody wetlands. Against NLCD, refined non-wetland forest recall is only **6.3%**, while woody-wetland recall is **99.4%**. Forest versus woody-wetland discrimination remains weak locally. The NLCD comparison does not establish which map is correct: NLCD supplied weak training labels and also contributes to embedding pretraining. This is map agreement, not independent local field accuracy. Local reference review remains necessary.
-
-Full per-class reports, confusion matrices, native-grid majority rasters, and the official source receipt are saved in `ml_land_cover_v2/goat_nlcd_agreement/`.
+On 2,498 native 30 m NLCD cells with at least 50% parcel overlap, V2 had **63.9% mapped agreement** and **0.285 macro F1**. The original RF had 50.7% agreement and 0.267 macro F1. These scores measure agreement with the 2022 NLCD map. Independent field validation is still pending.

@@ -26,7 +26,8 @@
     "trail screening maps and corridors",
     "existing mapped path overlay",
     "USGS hydrography and separate Parsons Slough screen",
-    "Notebook 07 ML land-cover predictions, confidence, class areas and local NLCD agreement (2026-12-07)"
+    "Notebook 07 ML land-cover predictions, confidence, class areas and local NLCD agreement (2026-12-07)",
+    "Notebook 08 V2 land-cover predictions, class areas and local NLCD agreement (2026-12-08)"
   ],
   "pending_spatial_refresh": [
     "vegetation",
@@ -34,7 +35,6 @@
     "land-cover parcel summaries",
     "flooding parcel summaries",
     "environmental constraints",
-    "V2 ML local prediction/area maps",
     "demographics/accessibility outputs"
   ],
   "regional_ml_evaluations": "Existing regional holdout results remain historical evaluations; this boundary update does not refit the models.",
@@ -48,5 +48,13 @@
     "model_sha256": "5c8ff66a9108f92d0b22e399746c949b94f77dc48d290227de340857456afc73",
     "coverage_pct": 100.0,
     "v2_refreshed": false
+  },
+  "v2_ml_refresh": {
+    "client_date": "2026-12-08",
+    "model_refitted": false,
+    "parcel_count": 8,
+    "valid_pixels": 563835,
+    "added_parcel": "65055362010020100",
+    "coverage_pct": 100
   }
 }

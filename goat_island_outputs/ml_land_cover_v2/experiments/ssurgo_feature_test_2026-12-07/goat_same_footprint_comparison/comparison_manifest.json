@@ -1,0 +1,35 @@
+{
+  "created_utc": "2026-12-07T19:28:14.445937+00:00",
+  "year": 2022,
+  "before_model": "Frozen V2 with 87 raw predictors",
+  "before_sha256": "0ac1b487821069a2b5ac3a3cd4d858cdfd396b781b1c99cbdd2307effd92951b",
+  "after_model": "Experimental plus_all_ssurgo with 103 raw predictors",
+  "after_sha256": "9b864fd2f0dbaa37e252fafb0bc92ade0a075891688faef50acaebc26e4629b9",
+  "footprint": "Exact saved V2 valid-cell mask on the prior seven-parcel footprint; NOT the expanded eight-parcel boundary.",
+  "valid_pixels": 492305,
+  "pixel_size_m": 2,
+  "compared_acres": 486.6048592927713,
+  "baseline_reproduced_pixel_for_pixel": true,
+  "missing_extra_soil_lookup_keys": [],
+  "changed_pixels": 25810,
+  "changed_pct": 5.242684920933161,
+  "protected_artifacts_unchanged": true,
+  "protected_hashes": {
+    "C:\\Users\\Nishil\\Documents\\GitHub\\goat-island-analysis\\goat_island_outputs\\ml_land_cover_v2\\models\\soils_water_embeddings_87.joblib": "0ac1b487821069a2b5ac3a3cd4d858cdfd396b781b1c99cbdd2307effd92951b",
+    "C:\\Users\\Nishil\\Documents\\GitHub\\goat-island-analysis\\goat_island_outputs\\ml_land_cover_v2\\selection.json": "84319e1d1db3c77477376a371e6dc3fd7d9f4b36fc4c6a95ff4a68969771fd2f",
+    "C:\\Users\\Nishil\\Documents\\GitHub\\goat-island-analysis\\goat_island_outputs\\ml_land_cover_v2\\land_cover_2022_2m.tif": "1d4aa5c3f917d9f5da40235cac260848292db0d62bb61a3d9770ea56c7e5ee40",
+    "C:\\Users\\Nishil\\Documents\\GitHub\\goat-island-analysis\\goat_island_outputs\\ml_land_cover_v2\\class_areas.csv": "9be99af398aef9289f9caa24d213b28e9d8c5bdfc133bad8c516cd9e924ef0e5"
+  },
+  "interpretation": "Predicted class allocation only. Differences are not measured land-cover change or evidence of improved accuracy. Experimental model is not promoted.",
+  "sources": {
+    "archived_18_predictors": "C:\\Users\\Nishil\\Documents\\GitHub\\goat-island-analysis\\goat_island_outputs\\ml_land_cover\\archive\\before_eight_parcel_refresh_2026-12-07\\goat_predictors_2022_2m.tif",
+    "saved_baseline_map": "C:\\Users\\Nishil\\Documents\\GitHub\\goat-island-analysis\\goat_island_outputs\\ml_land_cover_v2\\land_cover_2022_2m.tif",
+    "auxiliary_files": [
+      "C:\\Users\\Nishil\\Documents\\GitHub\\goat-island-analysis\\goat_island_outputs\\ml_land_cover_v2\\cache\\goat_auxiliary_2022_00_35c6c57aa7b7.tif",
+      "C:\\Users\\Nishil\\Documents\\GitHub\\goat-island-analysis\\goat_island_outputs\\ml_land_cover_v2\\cache\\goat_auxiliary_2022_16_0c85a9391505.tif",
+      "C:\\Users\\Nishil\\Documents\\GitHub\\goat-island-analysis\\goat_island_outputs\\ml_land_cover_v2\\cache\\goat_auxiliary_2022_32_8801c734d870.tif",
+      "C:\\Users\\Nishil\\Documents\\GitHub\\goat-island-analysis\\goat_island_outputs\\ml_land_cover_v2\\cache\\goat_auxiliary_2022_48_15b8b91460ab.tif",
+      "C:\\Users\\Nishil\\Documents\\GitHub\\goat-island-analysis\\goat_island_outputs\\ml_land_cover_v2\\cache\\goat_auxiliary_2022_64_3a34dcdcc7c8.tif"
+    ]
+  }
+}

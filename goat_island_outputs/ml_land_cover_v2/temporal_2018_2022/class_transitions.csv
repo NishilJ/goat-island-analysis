@@ -1,0 +1,148 @@
+start_year,end_year,from_class,to_class,pixels,acres
+2018,2020,Open Water,Open Water,26950,26.637960122160422
+2018,2020,Open Water,Developed,176,0.1739621885528844
+2018,2020,Open Water,Barren Land (Rock/Sand/Clay),0,0.0
+2018,2020,Open Water,Non-wetland forest,1,0.0009884215258686613
+2018,2020,Open Water,Low vegetation,2,0.0019768430517373226
+2018,2020,Open Water,Agriculture,111,0.1097147893714214
+2018,2020,Open Water,Wetlands,473,0.4675233817358768
+2018,2020,Developed,Open Water,22,0.02174527356911055
+2018,2020,Developed,Developed,1821,1.7999155986068323
+2018,2020,Developed,Barren Land (Rock/Sand/Clay),0,0.0
+2018,2020,Developed,Non-wetland forest,1,0.0009884215258686613
+2018,2020,Developed,Low vegetation,349,0.3449591125281628
+2018,2020,Developed,Agriculture,28,0.027675802724322518
+2018,2020,Developed,Wetlands,210,0.20756852043241888
+2018,2020,Barren Land (Rock/Sand/Clay),Open Water,0,0.0
+2018,2020,Barren Land (Rock/Sand/Clay),Developed,0,0.0
+2018,2020,Barren Land (Rock/Sand/Clay),Barren Land (Rock/Sand/Clay),0,0.0
+2018,2020,Barren Land (Rock/Sand/Clay),Non-wetland forest,0,0.0
+2018,2020,Barren Land (Rock/Sand/Clay),Low vegetation,0,0.0
+2018,2020,Barren Land (Rock/Sand/Clay),Agriculture,0,0.0
+2018,2020,Barren Land (Rock/Sand/Clay),Wetlands,0,0.0
+2018,2020,Non-wetland forest,Open Water,23,0.02273369509497921
+2018,2020,Non-wetland forest,Developed,0,0.0
+2018,2020,Non-wetland forest,Barren Land (Rock/Sand/Clay),0,0.0
+2018,2020,Non-wetland forest,Non-wetland forest,15125,14.949875578763502
+2018,2020,Non-wetland forest,Low vegetation,77,0.07610845749188692
+2018,2020,Non-wetland forest,Agriculture,37,0.03657159645714047
+2018,2020,Non-wetland forest,Wetlands,6300,6.227055612972566
+2018,2020,Low vegetation,Open Water,93,0.0919232019057855
+2018,2020,Low vegetation,Developed,449,0.44380126511502893
+2018,2020,Low vegetation,Barren Land (Rock/Sand/Clay),0,0.0
+2018,2020,Low vegetation,Non-wetland forest,5953,5.884073343496141
+2018,2020,Low vegetation,Low vegetation,28867,28.532764187250645
+2018,2020,Low vegetation,Agriculture,3841,3.796527080861528
+2018,2020,Low vegetation,Wetlands,2886,2.8525845236569567
+2018,2020,Agriculture,Open Water,1479,1.46187543675975
+2018,2020,Agriculture,Developed,302,0.2985033008123357
+2018,2020,Agriculture,Barren Land (Rock/Sand/Clay),0,0.0
+2018,2020,Agriculture,Non-wetland forest,1348,1.3323922168709554
+2018,2020,Agriculture,Low vegetation,4838,4.781983342152583
+2018,2020,Agriculture,Agriculture,19702,19.473880902664366
+2018,2020,Agriculture,Wetlands,4373,4.322367332623656
+2018,2020,Wetlands,Open Water,6844,6.764756923045118
+2018,2020,Wetlands,Developed,59,0.058316870026251015
+2018,2020,Wetlands,Barren Land (Rock/Sand/Clay),0,0.0
+2018,2020,Wetlands,Non-wetland forest,3591,3.5494216993943626
+2018,2020,Wetlands,Low vegetation,578,0.5713076419520863
+2018,2020,Wetlands,Agriculture,237,0.23425590163087273
+2018,2020,Wetlands,Wetlands,426689,421.7485924513732
+2020,2022,Open Water,Open Water,27785,27.463292096260755
+2020,2022,Open Water,Developed,190,0.18780008991504565
+2020,2022,Open Water,Barren Land (Rock/Sand/Clay),0,0.0
+2020,2022,Open Water,Non-wetland forest,240,0.23722116620847872
+2020,2022,Open Water,Low vegetation,382,0.3775770228818286
+2020,2022,Open Water,Agriculture,2626,2.5955949269311045
+2020,2022,Open Water,Wetlands,4188,4.139509350337954
+2020,2022,Developed,Open Water,9,0.008895793732817951
+2020,2022,Developed,Developed,1526,1.508331248475577
+2020,2022,Developed,Barren Land (Rock/Sand/Clay),0,0.0
+2020,2022,Developed,Non-wetland forest,1,0.0009884215258686613
+2020,2022,Developed,Low vegetation,950,0.9390004495752282
+2020,2022,Developed,Agriculture,241,0.23820958773434736
+2020,2022,Developed,Wetlands,80,0.0790737220694929
+2020,2022,Barren Land (Rock/Sand/Clay),Open Water,0,0.0
+2020,2022,Barren Land (Rock/Sand/Clay),Developed,0,0.0
+2020,2022,Barren Land (Rock/Sand/Clay),Barren Land (Rock/Sand/Clay),0,0.0
+2020,2022,Barren Land (Rock/Sand/Clay),Non-wetland forest,0,0.0
+2020,2022,Barren Land (Rock/Sand/Clay),Low vegetation,0,0.0
+2020,2022,Barren Land (Rock/Sand/Clay),Agriculture,0,0.0
+2020,2022,Barren Land (Rock/Sand/Clay),Wetlands,0,0.0
+2020,2022,Non-wetland forest,Open Water,0,0.0
+2020,2022,Non-wetland forest,Developed,2,0.0019768430517373226
+2020,2022,Non-wetland forest,Barren Land (Rock/Sand/Clay),0,0.0
+2020,2022,Non-wetland forest,Non-wetland forest,16349,16.159703526426743
+2020,2022,Non-wetland forest,Low vegetation,5248,5.187236167758734
+2020,2022,Non-wetland forest,Agriculture,268,0.26489696893280124
+2020,2022,Non-wetland forest,Wetlands,4152,4.103926175406682
+2020,2022,Low vegetation,Open Water,0,0.0
+2020,2022,Low vegetation,Developed,59,0.058316870026251015
+2020,2022,Low vegetation,Barren Land (Rock/Sand/Clay),0,0.0
+2020,2022,Low vegetation,Non-wetland forest,3015,2.9800909004940137
+2020,2022,Low vegetation,Low vegetation,28526,28.19571244692943
+2020,2022,Low vegetation,Agriculture,1672,1.6526407912524017
+2020,2022,Low vegetation,Wetlands,1439,1.4223385757250036
+2020,2022,Agriculture,Open Water,7,0.0069189506810806295
+2020,2022,Agriculture,Developed,156,0.15419375803551116
+2020,2022,Agriculture,Barren Land (Rock/Sand/Clay),0,0.0
+2020,2022,Agriculture,Non-wetland forest,574,0.5673539558486116
+2020,2022,Agriculture,Low vegetation,3646,3.603784883317139
+2020,2022,Agriculture,Agriculture,18599,18.38365195963123
+2020,2022,Agriculture,Wetlands,974,0.9627225661960761
+2020,2022,Wetlands,Open Water,968,0.9567920370408641
+2020,2022,Wetlands,Developed,213,0.21053378501002484
+2020,2022,Wetlands,Barren Land (Rock/Sand/Clay),0,0.0
+2020,2022,Wetlands,Non-wetland forest,6597,6.520616806155559
+2020,2022,Wetlands,Low vegetation,2114,2.08952310568635
+2020,2022,Wetlands,Agriculture,3044,3.008755124744205
+2020,2022,Wetlands,Wetlands,427995,423.0394709641577
+2018,2022,Open Water,Open Water,24268,23.987013589780673
+2018,2022,Open Water,Developed,112,0.11070321089729007
+2018,2022,Open Water,Barren Land (Rock/Sand/Clay),0,0.0
+2018,2022,Open Water,Non-wetland forest,8,0.00790737220694929
+2018,2022,Open Water,Low vegetation,154,0.15221691498377385
+2018,2022,Open Water,Agriculture,1746,1.7257839841666827
+2018,2022,Open Water,Wetlands,1425,1.4085006743628423
+2018,2022,Developed,Open Water,2,0.0019768430517373226
+2018,2022,Developed,Developed,1422,1.4055354097852364
+2018,2022,Developed,Barren Land (Rock/Sand/Clay),0,0.0
+2018,2022,Developed,Non-wetland forest,0,0.0
+2018,2022,Developed,Low vegetation,863,0.8530077768246547
+2018,2022,Developed,Agriculture,29,0.02866422425019118
+2018,2022,Developed,Wetlands,115,0.11366847547489604
+2018,2022,Barren Land (Rock/Sand/Clay),Open Water,0,0.0
+2018,2022,Barren Land (Rock/Sand/Clay),Developed,0,0.0
+2018,2022,Barren Land (Rock/Sand/Clay),Barren Land (Rock/Sand/Clay),0,0.0
+2018,2022,Barren Land (Rock/Sand/Clay),Non-wetland forest,0,0.0
+2018,2022,Barren Land (Rock/Sand/Clay),Low vegetation,0,0.0
+2018,2022,Barren Land (Rock/Sand/Clay),Agriculture,0,0.0
+2018,2022,Barren Land (Rock/Sand/Clay),Wetlands,0,0.0
+2018,2022,Non-wetland forest,Open Water,1,0.0009884215258686613
+2018,2022,Non-wetland forest,Developed,0,0.0
+2018,2022,Non-wetland forest,Barren Land (Rock/Sand/Clay),0,0.0
+2018,2022,Non-wetland forest,Non-wetland forest,14024,13.861623478782105
+2018,2022,Non-wetland forest,Low vegetation,2142,2.1171989084106726
+2018,2022,Non-wetland forest,Agriculture,17,0.01680316593976724
+2018,2022,Non-wetland forest,Wetlands,5378,5.31573096612166
+2018,2022,Low vegetation,Open Water,2,0.0019768430517373226
+2018,2022,Low vegetation,Developed,216,0.21349904958763083
+2018,2022,Low vegetation,Barren Land (Rock/Sand/Clay),0,0.0
+2018,2022,Low vegetation,Non-wetland forest,5347,5.285089898819732
+2018,2022,Low vegetation,Low vegetation,30763,30.406811400297627
+2018,2022,Low vegetation,Agriculture,2829,2.796244496682443
+2018,2022,Low vegetation,Wetlands,2932,2.8980519138469147
+2018,2022,Agriculture,Open Water,46,0.04546739018995842
+2018,2022,Agriculture,Developed,220,0.2174527356911055
+2018,2022,Agriculture,Barren Land (Rock/Sand/Clay),0,0.0
+2018,2022,Agriculture,Non-wetland forest,2546,2.5165212048616117
+2018,2022,Agriculture,Low vegetation,5970,5.900876509435908
+2018,2022,Agriculture,Agriculture,20348,20.11240120837552
+2018,2022,Agriculture,Wetlands,2912,2.878283483329542
+2018,2022,Wetlands,Open Water,4450,4.398475790115543
+2018,2022,Wetlands,Developed,176,0.1739621885528844
+2018,2022,Wetlands,Barren Land (Rock/Sand/Clay),0,0.0
+2018,2022,Wetlands,Non-wetland forest,4851,4.794832821988876
+2018,2022,Wetlands,Low vegetation,974,0.9627225661960761
+2018,2022,Wetlands,Agriculture,1481,1.4638522798114875
+2018,2022,Wetlands,Wetlands,426066,421.13280584075704

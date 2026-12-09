@@ -1,0 +1,15 @@
+{
+  "protected_artifacts_unchanged": true,
+  "protected_hashes": {
+    "C:\\Users\\Nishil\\Documents\\GitHub\\goat-island-analysis\\goat_island_outputs\\ml_land_cover_v2\\selection.json": "84319e1d1db3c77477376a371e6dc3fd7d9f4b36fc4c6a95ff4a68969771fd2f",
+    "C:\\Users\\Nishil\\Documents\\GitHub\\goat-island-analysis\\goat_island_outputs\\ml_land_cover_v2\\models\\soils_water_embeddings_87.joblib": "0ac1b487821069a2b5ac3a3cd4d858cdfd396b781b1c99cbdd2307effd92951b",
+    "C:\\Users\\Nishil\\Documents\\GitHub\\goat-island-analysis\\goat_island_outputs\\ml_land_cover_v2\\land_cover_2022_2m.tif": "1d4aa5c3f917d9f5da40235cac260848292db0d62bb61a3d9770ea56c7e5ee40"
+  },
+  "development_rows": 1143,
+  "baseline_macro_f1": 0.6002012170602966,
+  "raw_inputs_tested": 87,
+  "groups_tested": 8,
+  "repeats": 5,
+  "test_labels_used": false,
+  "refitted_or_promoted": false
+}

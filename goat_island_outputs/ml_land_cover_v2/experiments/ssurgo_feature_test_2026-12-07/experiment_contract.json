@@ -1,0 +1,55 @@
+{
+  "client_date": "2026-12-07",
+  "baseline_model_sha256": "0ac1b487821069a2b5ac3a3cd4d858cdfd396b781b1c99cbdd2307effd92951b",
+  "sample_sha256": "3dc67bd0071435e697d2c692c1271cea4a493101b7e3d7980bcb8edbffa49cb2",
+  "confirmation_sample_sha256": "1459ff69bb42516b5767c5078c43c345f58b02990170f0647e59d5e7e3e10d14",
+  "feature_groups": {
+    "physical": [
+      "soil_hydrologic_group",
+      "soil_sand_pct_0_30",
+      "soil_silt_pct_0_30",
+      "soil_clay_pct_0_30",
+      "soil_ksat_log10_0_30",
+      "soil_organic_matter_pct_0_30",
+      "soil_ph_0_30",
+      "soil_linear_extensibility_pct_0_30",
+      "soil_erodibility_kf_0_30"
+    ],
+    "hydrology": [
+      "soil_water_table_min_cm",
+      "soil_flood_duration_max_code",
+      "soil_pond_duration_max_code",
+      "soil_pond_depth_max_cm"
+    ],
+    "interpretations": [
+      "soil_paths_trails_class",
+      "soil_paths_trails_score",
+      "soil_road_trail_erosion_hazard"
+    ]
+  },
+  "candidates": [
+    "baseline_87",
+    "plus_physical",
+    "plus_hydrology",
+    "plus_interpretations",
+    "plus_all_ssurgo"
+  ],
+  "fit_population": "Same common-valid train/development rows and source weights as frozen V2. No resampling or new labels.",
+  "selection": "Development macro F1 only; candidates within 0.001 of maximum prefer fewer raw predictors. No hyperparameter tuning.",
+  "model_parameters": {
+    "n_estimators": 300,
+    "min_samples_leaf": 3,
+    "max_features": "sqrt",
+    "class_weight": "balanced_subsample",
+    "random_state": 6379
+  },
+  "seed": 6379,
+  "horizon_aggregation": "0\u201330 cm overlap-thickness weighted within component, then composition-percent weighted over available components. Ksat uses log10(max(value,1e-6)); pH is aggregated as hydrogen activity then converted back.",
+  "monthly_aggregation": "Annual maximum reported monthly duration code/depth among components >=15%. Duration codes None=0, extremely brief=1, very brief=2, brief=3, long=4, very long=5; these are ordinal classes, not days. Zero is derived only when event frequency explicitly says None; other missingness stays missing.",
+  "missing_values": "Median numeric / Unknown categorical fitted on train only, with numeric missingness indicators. New all-missing train fields, or fully observed constants, are excluded and reported.",
+  "excluded_predictors": "Coordinates, map-unit/component IDs, reference labels, source IDs, NWI and FEMA.",
+  "confirmation": "Previously inspected 2,291-cell geography is used only once after selection is frozen, as a diagnostic; it is not an untouched final test.",
+  "promotion": "Original V2 model/selection and all main land-cover products are unchanged.",
+  "signature": "56c16899d1f146bd6463b5f01cacbf5cbb34594faff7685ecf0641df09d015e4",
+  "declared_utc": "2026-12-07T18:22:51.670607+00:00"
+}

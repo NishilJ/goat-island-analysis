@@ -1,0 +1,57 @@
+{
+  "contract": {
+    "sites": [
+      [
+        "pg_west_training",
+        "prince_georges",
+        [
+          -76.96,
+          38.82,
+          -76.9,
+          38.88
+        ]
+      ],
+      [
+        "pg_northeast_training",
+        "prince_georges",
+        [
+          -76.77,
+          38.97,
+          -76.71,
+          39.03
+        ]
+      ],
+      [
+        "dorchester_cambridge_training",
+        "dorchester",
+        [
+          -76.12,
+          38.44,
+          -76.06,
+          38.5
+        ]
+      ],
+      [
+        "dorchester_south_training",
+        "dorchester",
+        [
+          -76.07,
+          38.27,
+          -76.01,
+          38.33
+        ]
+      ]
+    ],
+    "classes": [
+      31,
+      41,
+      90
+    ],
+    "max_per_class_site": 150,
+    "spacing": "one sample per 30 m block across classes in each window",
+    "baseline_model_sha256": "0ac1b487821069a2b5ac3a3cd4d858cdfd396b781b1c99cbdd2307effd92951b",
+    "baseline_samples_sha256": "3dc67bd0071435e697d2c692c1271cea4a493101b7e3d7980bcb8edbffa49cb2",
+    "evaluation": "Fixed existing development set. Historic test scores are excluded from candidate selection."
+  },
+  "declared_utc": "2026-12-09T01:42:51.039788+00:00"
+}

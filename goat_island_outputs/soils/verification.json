@@ -1,0 +1,24 @@
+{
+  "geometry_coverage_verified": true,
+  "no_polygon_overlap": true,
+  "parcel_count": 8,
+  "area_summary_sums_to_parcel_area": true,
+  "aggregation_hand_calculations_passed": true,
+  "missing_values_not_imputed": true,
+  "protected_artifacts_unchanged": true,
+  "protected_hashes": {
+    "C:\\Users\\Nishil\\Documents\\GitHub\\goat-island-analysis\\goat_island_outputs\\ml_land_cover_v2\\selection.json": "84319e1d1db3c77477376a371e6dc3fd7d9f4b36fc4c6a95ff4a68969771fd2f",
+    "C:\\Users\\Nishil\\Documents\\GitHub\\goat-island-analysis\\goat_island_outputs\\ml_land_cover_v2\\land_cover_2022_2m.tif": "1d4aa5c3f917d9f5da40235cac260848292db0d62bb61a3d9770ea56c7e5ee40",
+    "C:\\Users\\Nishil\\Documents\\GitHub\\goat-island-analysis\\goat_island_outputs\\environmental_constraints\\manifest.json": "cdfd7c418e6e02d7de693615d9347a6518aa9ebe69f839258a86309dbb3484c4",
+    "C:\\Users\\Nishil\\Documents\\GitHub\\goat-island-analysis\\notebooks\\trail_corridor_screening.py": "e7dbeeb0c78c5416a1897898a0c3537f31ecc857a82f3d3f6871d426f7d2821e",
+    "C:\\Users\\Nishil\\Documents\\GitHub\\goat-island-analysis\\notebooks\\Final goat island data.ipynb": "d46442662b6b39aa0fc562c080da7a2a5fc282475faa01aed65dadc76b7ae062"
+  },
+  "canonical_boundary_hash_verified": true,
+  "original_20_soil_attributes_retained": true,
+  "notebook_schema_and_code_verified": true,
+  "all_9_notebook_code_cells_executed_without_errors": true,
+  "gis_layer_area_verified": true,
+  "water_and_unrated_units_not_assigned_a_score": true,
+  "png_maps": 8,
+  "pdf_outputs": 0
+}

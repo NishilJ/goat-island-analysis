@@ -1,0 +1,13 @@
+site,class,eligible_pure_cells,sampled
+pg_west_training,31,2821,102
+pg_west_training,41,1671231,150
+pg_west_training,90,18243,150
+pg_northeast_training,31,105,7
+pg_northeast_training,41,2566270,150
+pg_northeast_training,90,165414,150
+dorchester_cambridge_training,31,99,2
+dorchester_cambridge_training,41,2089763,150
+dorchester_cambridge_training,90,1745312,150
+dorchester_south_training,31,1816,85
+dorchester_south_training,41,99384,150
+dorchester_south_training,90,374381,150

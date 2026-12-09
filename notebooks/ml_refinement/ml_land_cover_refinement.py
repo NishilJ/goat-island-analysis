@@ -399,9 +399,11 @@ def report(root,frame,predicted,name):
     _,out=setup(root)
     labels=list(CLASSES)
     result=classification_report(frame.label,predicted,labels=labels,target_names=list(CLASSES.values()),output_dict=True,zero_division=0)
-    pd.DataFrame(result).T.to_csv(out/f'{name}_class_report.csv')
+    report_dir = out / 'evaluation_reports'
+    report_dir.mkdir(exist_ok=True)
+    pd.DataFrame(result).T.to_csv(report_dir/f'{name}_class_report.csv')
     matrix=confusion_matrix(frame.label,predicted,labels=labels)
-    pd.DataFrame(matrix,index=pd.Index(labels,name='reference'),columns=labels).to_csv(out/f'{name}_confusion_matrix.csv')
+    pd.DataFrame(matrix,index=pd.Index(labels,name='reference'),columns=labels).to_csv(report_dir/f'{name}_confusion_matrix.csv')
 
 def native_nlcd_predictions(frame,out):
     rows=[]
@@ -651,7 +653,7 @@ def test_figures(root):
     fig.tight_layout(rect=(0,.05,1,1))
     fig.savefig(out/'figures/fresh_test_comparison.png',dpi=180)
     plt.close(fig)
-    cm=pd.read_csv(out/'all_fresh_selected_v2_confusion_matrix.csv',index_col=0).to_numpy()
+    cm=pd.read_csv(out/'evaluation_reports'/'all_fresh_selected_v2_confusion_matrix.csv',index_col=0).to_numpy()
     normalized=cm/np.maximum(cm.sum(axis=1,keepdims=True),1)
     fig,ax=plt.subplots(figsize=(9,8))
     im=ax.imshow(normalized,cmap='Blues',vmin=0,vmax=1)

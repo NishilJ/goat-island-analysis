@@ -1,0 +1,132 @@
+{
+  "mapunit": {
+    "endpoint": "https://sdmdataaccess.sc.egov.usda.gov/Tabular/post.rest",
+    "query": "SELECT mukey, hydclprs, drclassdcd, flodfreqdcd, pondfreqprs, hydgrpdcd, wtdepannmin, urbrecptdcd, urbrecptwta, forpehrtdcp FROM muaggatt WHERE mukey IN ('364840','364843','364848','364849','364858','364859','364864','364865','364870')",
+    "query_sha256": "9459e1c11c297920a4212ccd4884c98549f215740ee0161bd991bf8d0b6fd2b2",
+    "retrieved_utc": "2026-12-07T20:06:15.095496+00:00",
+    "columns": [
+      "mukey",
+      "hydclprs",
+      "drclassdcd",
+      "flodfreqdcd",
+      "pondfreqprs",
+      "hydgrpdcd",
+      "wtdepannmin",
+      "urbrecptdcd",
+      "urbrecptwta",
+      "forpehrtdcp"
+    ],
+    "rows": 9,
+    "status": "rows returned",
+    "cache_file": "C:\\Users\\Nishil\\Documents\\GitHub\\goat-island-analysis\\goat_island_outputs\\soils\\cache\\sda\\mapunit_9459e1c11c29.json"
+  },
+  "component": {
+    "endpoint": "https://sdmdataaccess.sc.egov.usda.gov/Tabular/post.rest",
+    "query": "SELECT mukey, cokey, comppct_r, majcompflag, runoff FROM component WHERE mukey IN ('364840','364843','364848','364849','364858','364859','364864','364865','364870')",
+    "query_sha256": "c6315071e9b79a719642d3d6c8ad17a2d14d5aa397d11eb8758eedea943152a5",
+    "retrieved_utc": "2026-12-07T20:06:15.098645+00:00",
+    "columns": [
+      "mukey",
+      "cokey",
+      "comppct_r",
+      "majcompflag",
+      "runoff"
+    ],
+    "rows": 25,
+    "status": "rows returned",
+    "cache_file": "C:\\Users\\Nishil\\Documents\\GitHub\\goat-island-analysis\\goat_island_outputs\\soils\\cache\\sda\\component_c6315071e9b7.json"
+  },
+  "horizon": {
+    "endpoint": "https://sdmdataaccess.sc.egov.usda.gov/Tabular/post.rest",
+    "query": "SELECT c.mukey, h.cokey, h.chkey, h.hzdept_r, h.hzdepb_r, h.sandtotal_r, h.silttotal_r, h.claytotal_r, h.ksat_r, h.om_r, h.ph1to1h2o_r, h.lep_r, h.kffact, h.awc_r, h.dbthirdbar_r, h.pi_r, h.ll_r FROM component c INNER JOIN chorizon h ON c.cokey=h.cokey WHERE c.mukey IN ('364840','364843','364848','364849','364858','364859','364864','364865','364870') AND h.hzdept_r < 30 AND h.hzdepb_r > 0",
+    "query_sha256": "c0ed9f5b55aa94949545e3c6e4cc3c23e0f0f9966785aa6c933ae904d70f585b",
+    "retrieved_utc": "2026-12-07T20:06:15.096179+00:00",
+    "columns": [
+      "mukey",
+      "cokey",
+      "chkey",
+      "hzdept_r",
+      "hzdepb_r",
+      "sandtotal_r",
+      "silttotal_r",
+      "claytotal_r",
+      "ksat_r",
+      "om_r",
+      "ph1to1h2o_r",
+      "lep_r",
+      "kffact",
+      "awc_r",
+      "dbthirdbar_r",
+      "pi_r",
+      "ll_r"
+    ],
+    "rows": 14,
+    "status": "rows returned",
+    "cache_file": "C:\\Users\\Nishil\\Documents\\GitHub\\goat-island-analysis\\goat_island_outputs\\soils\\cache\\sda\\horizon_c0ed9f5b55aa.json"
+  },
+  "monthly": {
+    "endpoint": "https://sdmdataaccess.sc.egov.usda.gov/Tabular/post.rest",
+    "query": "SELECT c.mukey, m.cokey, m.monthseq, m.flodfreqcl, m.floddurcl, m.pondfreqcl, m.ponddurcl, m.ponddep_r FROM component c INNER JOIN comonth m ON c.cokey=m.cokey WHERE c.mukey IN ('364840','364843','364848','364849','364858','364859','364864','364865','364870')",
+    "query_sha256": "96b6165ccf503b2df4260c5eb245a6e1737ae0dee06743a28620505b46733308",
+    "retrieved_utc": "2026-12-07T20:06:16.027521+00:00",
+    "columns": [
+      "mukey",
+      "cokey",
+      "monthseq",
+      "flodfreqcl",
+      "floddurcl",
+      "pondfreqcl",
+      "ponddurcl",
+      "ponddep_r"
+    ],
+    "rows": 300,
+    "status": "rows returned",
+    "cache_file": "C:\\Users\\Nishil\\Documents\\GitHub\\goat-island-analysis\\goat_island_outputs\\soils\\cache\\sda\\monthly_96b6165ccf50.json"
+  },
+  "interpretation": {
+    "endpoint": "https://sdmdataaccess.sc.egov.usda.gov/Tabular/post.rest",
+    "query": "SELECT c.mukey, c.cokey, c.comppct_r, i.cointerpkey, i.mrulename, i.rulename, i.ruledepth, i.interphr, i.interphrc FROM component c INNER JOIN cointerp i ON c.cokey=i.cokey WHERE c.mukey IN ('364840','364843','364848','364849','364858','364859','364864','364865','364870') AND i.mrulename='URB/REC - Paths and Trails'",
+    "query_sha256": "f04a363bb1f43fd981725fce8fb72511fdbad2964f2aca4f47e07952de85449b",
+    "retrieved_utc": "2026-12-07T20:06:15.944593+00:00",
+    "columns": [
+      "mukey",
+      "cokey",
+      "comppct_r",
+      "cointerpkey",
+      "mrulename",
+      "rulename",
+      "ruledepth",
+      "interphr",
+      "interphrc"
+    ],
+    "rows": 127,
+    "status": "rows returned",
+    "cache_file": "C:\\Users\\Nishil\\Documents\\GitHub\\goat-island-analysis\\goat_island_outputs\\soils\\cache\\sda\\interpretation_f04a363bb1f4.json"
+  },
+  "restrictions": {
+    "endpoint": "https://sdmdataaccess.sc.egov.usda.gov/Tabular/post.rest",
+    "query": "SELECT c.mukey, c.cokey, c.comppct_r, r.reskind, r.resdept_r FROM component c INNER JOIN corestrictions r ON c.cokey=r.cokey WHERE c.mukey IN ('364840','364843','364848','364849','364858','364859','364864','364865','364870')",
+    "query_sha256": "ac6926ce13cdb64dded12da67c7dd864d51e46595ce35783b02a86a18d92cb7f",
+    "retrieved_utc": "2026-12-07T20:06:15.901570+00:00",
+    "columns": [
+      "mukey",
+      "cokey",
+      "comppct_r",
+      "reskind",
+      "resdept_r"
+    ],
+    "rows": 2,
+    "status": "rows returned",
+    "cache_file": "C:\\Users\\Nishil\\Documents\\GitHub\\goat-island-analysis\\goat_island_outputs\\soils\\cache\\sda\\restrictions_ac6926ce13cd.json"
+  },
+  "surface_fragments": {
+    "endpoint": "https://sdmdataaccess.sc.egov.usda.gov/Tabular/post.rest",
+    "query": "SELECT c.mukey, c.cokey, c.comppct_r, f.sfragcov_r, f.sfragsize_r FROM component c INNER JOIN cosurffrags f ON c.cokey=f.cokey WHERE c.mukey IN ('364840','364843','364848','364849','364858','364859','364864','364865','364870')",
+    "query_sha256": "33e04ecb459d71c1ef44492c4a37f5f970e230722130a8704e9e879a683884b4",
+    "retrieved_utc": "2026-12-07T20:06:16.398266+00:00",
+    "columns": [],
+    "rows": 0,
+    "status": "no records returned",
+    "cache_file": "C:\\Users\\Nishil\\Documents\\GitHub\\goat-island-analysis\\goat_island_outputs\\soils\\cache\\sda\\surface_fragments_33e04ecb459d.json"
+  }
+}

@@ -1,0 +1,9 @@
+reason,reported_rating_acres,map_unit_acres_with_positive_limitation,meaning
+Clayey surface,512.8049693309549,512.8049693309549,Whole map units containing reported limiting components; reasons overlap and are not additive or precisely located.
+Sandy surface,19.592008833575285,19.592008833575285,Whole map units containing reported limiting components; reasons overlap and are not additive or precisely located.
+Large surface stones,0.0,0.0,Whole map units containing reported limiting components; reasons overlap and are not additive or precisely located.
+Small surface stones,0.0,0.0,Whole map units containing reported limiting components; reasons overlap and are not additive or precisely located.
+Dust generation,530.2647035238356,530.2647035238356,Whole map units containing reported limiting components; reasons overlap and are not additive or precisely located.
+Shallow groundwater,30.49590674250872,30.49590674250872,Whole map units containing reported limiting components; reasons overlap and are not additive or precisely located.
+Flooding,365.2348564779032,365.2348564779032,Whole map units containing reported limiting components; reasons overlap and are not additive or precisely located.
+Slope,0.0,0.0,Whole map units containing reported limiting components; reasons overlap and are not additive or precisely located.

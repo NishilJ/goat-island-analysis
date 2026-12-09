@@ -1,0 +1,9 @@
+{
+  "candidate": "baseline_87",
+  "development_macro_f1": 0.6002012170602966,
+  "raw_predictors": 87,
+  "contract_signature": "56c16899d1f146bd6463b5f01cacbf5cbb34594faff7685ecf0641df09d015e4",
+  "frozen_utc": "2026-12-07T18:23:31.044522+00:00",
+  "confirmation_used_for_selection": false,
+  "promoted_to_v2": false
+}

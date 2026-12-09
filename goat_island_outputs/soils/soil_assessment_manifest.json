@@ -1,0 +1,41 @@
+{
+  "created_utc": "2026-12-07T20:08:25.578614+00:00",
+  "boundary_path": "C:\\Users\\Nishil\\Documents\\GitHub\\goat-island-analysis\\goat_island_outputs\\preserve_boundary.geojson",
+  "boundary_file_sha256": "54e2d2dcdd2845def770247b83bfe37f8765e9b7ea36cf6271f2e620b8d0bd37",
+  "boundary_hash": "d9021365b9b11b3c29bc4996969c3319bd87f20d81b439be923a9d543c1f7458",
+  "parcel_count": 8,
+  "parcel_ids": [
+    "65055362010020100",
+    "65079661510030000",
+    "65130905010020000",
+    "65130905010030000",
+    "65130905010050000",
+    "65130905010060000",
+    "65146334010100000",
+    "65146334010140000"
+  ],
+  "selected_parcel_acres": 557.2827316578918,
+  "soil_coverage_pct": 100.00000000000031,
+  "soil_map_units": 9,
+  "soil_geometry_source": "C:\\Users\\Nishil\\Documents\\GitHub\\goat-island-analysis\\goat_island_outputs\\soils\\goat_island_soils.gpkg",
+  "soil_geometry_sha256": "e1a333677b6cab0e59b4afef499bac133b529579213ac895f735c0cd7d74287b",
+  "sources": {
+    "ssurgo": "https://www.nrcs.usda.gov/resources/data-and-reports/soil-survey-geographic-database-ssurgo",
+    "sda": "https://sdmdataaccess.nrcs.usda.gov/WebServiceHelp.aspx",
+    "metadata": "https://www.nrcs.usda.gov/sites/default/files/2022-08/SSURGO-Metadata-Table-Column-Descriptions-Report.pdf",
+    "trail_interpretation": "https://efotg.sc.egov.usda.gov/references/Public/NC/Soil_Interpretations.pdf#page=46"
+  },
+  "source_receipts": "source_receipts.json",
+  "property_fields": 48,
+  "original_20_attributes": "All retained; Ksat stored as a geometric mean in micrometres/second instead of its log10 transform.",
+  "primary_score": "Published muaggatt.urbrecptwta; no custom sum of all properties. NRCS class and score kept separately.",
+  "supporting_maps": "Raw or published supporting properties/reasons, not additional independently weighted indices.",
+  "resolution": "SSURGO vector map-unit support. No artificial 2 m or 10 m soil detail; no raster output.",
+  "missingness": "Unknown retained; no regional median imputation. Literal None flooding means no reported flooding. Missing fragments/reasons/depth are never set to zero.",
+  "pH_and_organic_matter": "Retained as ecological context without automatic trail-constraint weights.",
+  "duration": "Ordinal codes, not days: None=0, extremely brief=1, very brief=2, brief=3, long=4, very long=5; reported maxima may have incomplete information.",
+  "soil_vs_flood": "Soil survey flooding/ponding context remains distinct from FEMA exposure and hydrography.",
+  "component_support": "Components are not geographically located within map units; reported reason acres overlap.",
+  "integration": "Ready for explicit future integration through soil_constraint_index/class and uncertainty fields. Existing Notebook 03 and 09 scores are unchanged.",
+  "limits": "Exploratory trail planning context; not measured trail conditions, field-validated routing, a legal restriction or an inundation-depth model."
+}

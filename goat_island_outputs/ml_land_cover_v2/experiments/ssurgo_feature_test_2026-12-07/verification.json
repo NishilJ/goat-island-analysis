@@ -1,0 +1,27 @@
+{
+  "protected_artifacts_unchanged": true,
+  "protected_hashes": {
+    "C:\\Users\\Nishil\\Documents\\GitHub\\goat-island-analysis\\goat_island_outputs\\ml_land_cover_v2\\selection.json": "84319e1d1db3c77477376a371e6dc3fd7d9f4b36fc4c6a95ff4a68969771fd2f",
+    "C:\\Users\\Nishil\\Documents\\GitHub\\goat-island-analysis\\goat_island_outputs\\ml_land_cover_v2\\models\\soils_water_embeddings_87.joblib": "0ac1b487821069a2b5ac3a3cd4d858cdfd396b781b1c99cbdd2307effd92951b",
+    "C:\\Users\\Nishil\\Documents\\GitHub\\goat-island-analysis\\goat_island_outputs\\ml_land_cover\\selected_model.joblib": "5c8ff66a9108f92d0b22e399746c949b94f77dc48d290227de340857456afc73"
+  },
+  "contract_signature": "56c16899d1f146bd6463b5f01cacbf5cbb34594faff7685ecf0641df09d015e4",
+  "baseline_development_reproduced": true,
+  "train_rows": 5711,
+  "development_rows": 1143,
+  "diagnostic_confirmation_rows": 2291,
+  "map_unit_count": 452,
+  "new_features_requested": 16,
+  "excluded_features": {},
+  "new_models_selected_on_development_only": true,
+  "missing_values_imputed_with_training_data_only": true,
+  "source_metadata": "USDA query texts, source rows and retrieval dates retained in cache/ssurgo_online.",
+  "spatial_products": "No Goat Island land-cover raster or trail/constraints map is changed by this experiment.",
+  "notebook_schema_and_code_valid": true,
+  "new_results_cell_executed": true,
+  "sample_ids_unique_and_train_development_disjoint": true,
+  "all_development_confusion_matrices_total_1143": true,
+  "confirmation_confusion_matrix_total_2291": true,
+  "aggregation_hand_calculation_passed": true,
+  "notebook_path": "C:\\Users\\Nishil\\Documents\\GitHub\\goat-island-analysis\\notebooks\\08_ML_Land_Cover_Refinement.ipynb"
+}

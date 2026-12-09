@@ -1,0 +1,49 @@
+field,label,group,map_units_with_values,known_parcel_acres,parcel_area_known_pct,assessable_soil_area_known_pct
+hydric_pct,Hydric component share,Wetness,9,557.2827316578936,100.00000000000034,100.0
+drainage_class,Dominant drainage class,Wetness,8,549.8716705800367,98.67014341969517,100.0
+soil_flood_frequency,Soil-survey flooding frequency,Wetness,8,549.8716705800367,98.67014341969517,100.0
+ponding_pct,Ponding presence component share,Wetness,9,557.2827316578936,100.00000000000034,100.0
+soil_hydrologic_group,Dominant hydrologic soil group,Wetness,9,557.2827316578936,100.00000000000034,100.0
+soil_water_table_min_cm,Minimum annual water-table depth,Wetness,2,31.101811148982172,5.580975218172586,5.656348363128788
+soil_paths_trails_class,NRCS Paths and Trails limitation class,Overall interpretation,7,549.8567123574109,98.6674592843764,100.0
+soil_paths_trails_score,NRCS Paths and Trails weighted-average rating,Overall interpretation,7,549.8567123574109,98.6674592843764,100.0
+soil_road_trail_erosion_hazard,NRCS road/trail erosion-hazard rating,Stability,7,549.8567123574109,98.6674592843764,100.0
+sand_pct_0_30,Sand (0–30 cm),Surface,7,549.8567123574109,98.6674592843764,100.0
+sand_pct_0_10,Sand (0–10 cm),Surface,7,549.8567123574109,98.6674592843764,100.0
+silt_pct_0_30,Silt (0–30 cm),Surface,7,549.8567123574109,98.6674592843764,100.0
+silt_pct_0_10,Silt (0–10 cm),Surface,7,549.8567123574109,98.6674592843764,100.0
+clay_pct_0_30,Clay (0–30 cm),Surface,8,549.8716705800367,98.67014341969517,100.0
+clay_pct_0_10,Clay (0–10 cm),Surface,8,549.8716705800367,98.67014341969517,100.0
+ksat_um_s_0_30,Saturated hydraulic conductivity (0–30 cm),Surface,8,549.8716705800367,98.67014341969517,100.0
+ksat_um_s_0_10,Saturated hydraulic conductivity (0–10 cm),Surface,8,549.8716705800367,98.67014341969517,100.0
+organic_matter_pct_0_30,Organic matter (0–30 cm),Ecological context,8,549.8716705800367,98.67014341969517,100.0
+organic_matter_pct_0_10,Organic matter (0–10 cm),Ecological context,8,549.8716705800367,98.67014341969517,100.0
+ph_0_30,pH (1:1 water) (0–30 cm),Ecological context,8,549.8716705800367,98.67014341969517,100.0
+ph_0_10,pH (1:1 water) (0–10 cm),Ecological context,8,549.8716705800367,98.67014341969517,100.0
+linear_extensibility_pct_0_30,Linear extensibility / shrink-swell proxy (0–30 cm),Stability,8,549.8716705800367,98.67014341969517,100.0
+linear_extensibility_pct_0_10,Linear extensibility / shrink-swell proxy (0–10 cm),Stability,8,549.8716705800367,98.67014341969517,100.0
+erodibility_kf_0_30,Water erodibility Kf factor (0–30 cm),Stability,8,549.8716705800367,98.67014341969517,100.0
+erodibility_kf_0_10,Water erodibility Kf factor (0–10 cm),Stability,8,549.8716705800367,98.67014341969517,100.0
+available_water_capacity_0_30,Plant-available water capacity (0–30 cm),Ecological context,8,549.8716705800367,98.67014341969517,100.0
+available_water_capacity_0_10,Plant-available water capacity (0–10 cm),Ecological context,8,549.8716705800367,98.67014341969517,100.0
+bulk_density_0_30,Bulk density at 1/3 bar (0–30 cm),Surface,8,549.8716705800367,98.67014341969517,100.0
+bulk_density_0_10,Bulk density at 1/3 bar (0–10 cm),Surface,8,549.8716705800367,98.67014341969517,100.0
+plasticity_index_0_30,Plasticity index (0–30 cm),Surface,8,549.8716705800367,98.67014341969517,100.0
+plasticity_index_0_10,Plasticity index (0–10 cm),Surface,8,549.8716705800367,98.67014341969517,100.0
+liquid_limit_pct_0_30,Liquid limit (0–30 cm),Surface,8,549.8716705800367,98.67014341969517,100.0
+liquid_limit_pct_0_10,Liquid limit (0–10 cm),Surface,8,549.8716705800367,98.67014341969517,100.0
+soil_flood_duration_max_code,Maximum reported flood-duration class,Wetness,5,37.06670124908179,6.65132779887329,6.7384360677536
+soil_pond_duration_max_code,Maximum reported ponding-duration class,Wetness,7,549.8567123574109,98.6674592843764,100.0
+soil_pond_depth_max_cm,Maximum reported ponding depth,Wetness,7,549.8567123574109,98.6674592843764,100.0
+runoff_class,Dominant reported runoff class,Wetness,8,549.8716705800367,98.67014341969517,100.0
+restrictive_layer_depth_cm,Shallowest reported restrictive layer,Surface,0,0.0,0.0,0.0
+restrictive_layer_kind,Kind of shallowest reported restriction,Surface,0,0.0,0.0,0.0
+surface_fragment_cover_pct,Reported surface fragment cover,Surface,0,0.0,0.0,0.0
+reason_clayey,NRCS reported limitation: Clayey surface,Surface,4,512.8199275535808,92.02149975614066,93.2615639322464
+reason_sandy,NRCS reported limitation: Sandy surface,Surface,1,19.592008833575285,3.515631782684154,3.563111696786987
+reason_large_stones,NRCS reported limitation: Large surface stones,Surface,0,0.0,0.0,0.0
+reason_small_stones,NRCS reported limitation: Small surface stones,Surface,0,0.0,0.0,0.0
+reason_dust,NRCS reported limitation: Dust generation,Surface,6,530.2647035238356,95.15182750169225,96.43688830321301
+reason_groundwater,NRCS reported limitation: Shallow groundwater,Wetness,1,30.49590674250872,5.472250441312748,5.546155217740828
+reason_flooding,NRCS reported limitation: Flooding,Wetness,1,365.2348564779032,65.53852034699614,66.42364242713798
+reason_slope,NRCS reported limitation: Slope,Terrain context,0,0.0,0.0,0.0
