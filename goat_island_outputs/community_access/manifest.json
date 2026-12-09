@@ -1,0 +1,54 @@
+{
+  "parcel_ids": [
+    "65055362010020100",
+    "65079661510030000",
+    "65130905010020000",
+    "65130905010030000",
+    "65130905010050000",
+    "65130905010060000",
+    "65146334010100000",
+    "65146334010140000"
+  ],
+  "area_acres": 557.2827316578918,
+  "catchment": "Dallas County 2024 TIGER/Line block groups intersecting a 5 km buffer of the eight-parcel boundary.",
+  "coverage_check": "The block group GEOID set must match the saved ACS need layer exactly.",
+  "acs_block_groups": 20,
+  "total_population": 50399,
+  "need_method": "Aashir's 2020\u20132024 ACS index: 30% population density, 30% inverse income, 20% no vehicle, 20% demographic composition. Higher need starts at the local median.",
+  "median_need": 4.1,
+  "tract_context": "Brian's 2018\u20132022 ACS poverty rates apply to whole tracts. Maps clip to 5 km. OSM building density counts closed building ways with centroids in each clipped tract per square km. Mapping completeness varies.",
+  "tract_count": 11,
+  "west": "Park access reference near county-listed Post Oak at Fulghum, using the mapped Trailforks parking point.",
+  "east": "Hypothetical South Belt Line Road point. Sampled every 10 m within 50 m of the eastern parcel, excluding tagged bridges and restricted or construction ways. Maximizes area with higher or conditional suitability within a 100 m radius, then minimizes distance to eastern parcel.",
+  "dual": "Minimum modeled time to either entrance for each mode. Each entrance serves a separate parcel group.",
+  "gap_lengths_m": [
+    47.03408454583482,
+    15.141550999665188
+  ],
+  "connectivity": "Minimum summed straight-line gaps between parcel components. These segments do not establish a crossing or public right of way.",
+  "origins": "For each block group, use the residential street node closest to the length-weighted mean of residential segment midpoints. Fall back to the Census internal point if no suitable street exists. Population figures sum entire block groups whose origin meets each threshold. They include residents beyond the buffer.",
+  "routing": "Shortest travel time on directed OSM segments, with mode filters and node snaps. Walking and cycling describe possible network connections. Sidewalks, crossings, traffic, turns and safe facilities need independent review.",
+  "speeds_kmh": {
+    "walk": 4.8,
+    "bike": 15,
+    "drive": {
+      "motorway": 95,
+      "trunk": 80,
+      "primary": 65,
+      "secondary": 55,
+      "tertiary": 45,
+      "unclassified": 35,
+      "residential": 30,
+      "living_street": 15,
+      "service": 15
+    },
+    "drive_links": 40
+  },
+  "connectors": "Straight-line offsets to local road nodes at 4.8 km/h. Exclude origins over 500 m from network. Record entrance offsets.",
+  "sources": [
+    "https://www.dallascounty.org/departments/plandev/openspaces/locations/10-goat-island.php",
+    "https://www2.census.gov/geo/tiger/TIGER2024/BG/tl_2024_48_bg.zip",
+    "https://download.geofabrik.de/north-america/us/texas/texas-261208.osm.pbf",
+    "\u00a9 OpenStreetMap contributors, ODbL https://www.openstreetmap.org/copyright"
+  ]
+}

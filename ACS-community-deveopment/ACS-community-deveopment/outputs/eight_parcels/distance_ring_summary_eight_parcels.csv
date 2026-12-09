@@ -1,0 +1,5 @@
+distance_ring,tract_count,total_population,access_need_score,median_hh_income,pct_zero_vehicle,poverty_rate
+1-2 mi,2,11052,37.5,61071.5,7.1,16.3
+2-3 mi,2,7197,46.8,58822.5,6.3,24.5
+3-5 mi,9,39338,55.8,50114.0,11.5,16.8
+5+ mi,7,37764,41.7,63937.0,7.5,16.5

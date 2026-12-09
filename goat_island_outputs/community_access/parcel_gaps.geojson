@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "parcel_gaps",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "gap_m": 47.034084545834823 }, "geometry": { "type": "LineString", "coordinates": [ [ -96.628235587392396, 32.624992638517888 ], [ -96.62774449940531, 32.624908401489456 ] ] } },
+{ "type": "Feature", "properties": { "gap_m": 15.141550999665188 }, "geometry": { "type": "LineString", "coordinates": [ [ -96.621514342611235, 32.626574079159056 ], [ -96.621378544339493, 32.626647756506834 ] ] } }
+]
+}

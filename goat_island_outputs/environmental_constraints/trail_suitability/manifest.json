@@ -1,0 +1,63 @@
+{
+  "wetland_method": "2022 ML class 90 share of valid 2 m pixels per 10 m cell. The screening flag uses 2024 NLCD classes 90 and 95. A 50% ML threshold is used for comparison only. Water takes precedence.",
+  "hypothetical_ml_flags_relative_to_2024_nlcd": {
+    "added_flag_acres": 117.79513534539771,
+    "removed_flag_acres": 3.805422874594346
+  },
+  "boundary_hash": "d9021365b9b11b3c29bc4996969c3319bd87f20d81b439be923a9d543c1f7458",
+  "parcel_ids": [
+    "65055362010020100",
+    "65079661510030000",
+    "65130905010020000",
+    "65130905010030000",
+    "65130905010050000",
+    "65130905010060000",
+    "65146334010100000",
+    "65146334010140000"
+  ],
+  "sources": {
+    "terrain": "terrain/lidar_terrain_1m.tif",
+    "land_cover": "land_cover/land_cover_2024.tif",
+    "modeled_cover": "ml_land_cover_v2/land_cover_2022_7class_2m.tif",
+    "floodway": "flooding/mapped_floodways.geojson",
+    "flood_zones": "flooding/fema_zones.geojson",
+    "soils": "soils/soil_trail_limitations.geojson",
+    "water": "hydrography/mapped_open_water.geojson",
+    "paths": "trail_screening/existing_mapped_paths.geojson"
+  },
+  "grid": {
+    "crs": "EPSG:26914",
+    "transform": [
+      10.0,
+      0.0,
+      718760.0,
+      0.0,
+      -10.0,
+      3614000.0
+    ],
+    "shape": [
+      315,
+      544
+    ]
+  },
+  "terrain_method": "Area-weighted mean of valid 1 m lidar elevation and slope within each 10 m screening cell.",
+  "map_display": "The PNG shows the exact count of high-constraint flags on land. The GeoTIFF retains the suitability classes.",
+  "vector_acres": 557.2827316578918,
+  "classified_acres": 557.9145302765659,
+  "precedence": [
+    "Open water: NLCD class 11, USGS NHD mapped open water, or an NRCS SSURGO map unit named Water.",
+    "High constraint: FEMA floodway, NLCD wetland (90 or 95), very limited NRCS trail soils, and mean slope >= 10 degrees.",
+    "Insufficient information: required layer coverage missing or soil not rated, unless a higher-priority class applies.",
+    "Conditional: somewhat limited soil, slope >= 5 degrees, or potential wet ground.",
+    "Higher suitability: remaining cells with complete inputs."
+  ],
+  "wet_ground_rule": "More than 1 m below the mean of available parcel lidar elevations in a 210 m window and mapped soil with poor drainage or reported ponding.",
+  "largest_higher_suitability_patch_acres": 0.0,
+  "limitations": [
+    "Averaging slope can smooth short steep sections. Use the native lidar grid when checking individual routes. Local means near parcel edges use fewer elevation cells.",
+    "Flags can reflect related conditions. Their count shows overlap and does not measure hazard severity.",
+    "FEMA layer effective date remains unverified. NLCD and modeled land cover do not delineate jurisdictional wetlands.",
+    "Existing OpenStreetMap paths are context only, with completeness and access unverified.",
+    "Separate route-level checks are needed for crossings, connectivity and field conditions."
+  ]
+}

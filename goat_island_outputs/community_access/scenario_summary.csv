@@ -1,0 +1,10 @@
+mode,scenario,routed_groups,unrouted_population,median_minutes,population_saving_1min,groups_saving_1min,higher_need_population_saving_1min,population_within_5min,population_within_10min,population_within_15min,population_within_30min,population_within_60min
+drive,west,20,0,16.901,0,0,0,0,1066,14381,50399,50399
+drive,east,20,0,14.571,31141,12,23096,0,15241,27609,47204,50399
+drive,dual,20,0,12.430,31141,12,23096,0,16307,40145,50399,50399
+walk,west,20,0,157.195,0,0,0,0,0,0,0,0
+walk,east,20,0,136.881,29120,11,23096,0,0,0,0,1377
+walk,dual,20,0,103.654,29120,11,23096,0,0,0,0,1377
+bike,west,20,0,50.159,0,0,0,0,0,0,5703,30290
+bike,east,20,0,44.104,29120,11,23096,0,0,1377,14929,36890
+bike,dual,20,0,33.421,29120,11,23096,0,0,1377,20632,50399

@@ -1,0 +1,16 @@
+flags,flag_count,pixels,acres
+FEMA floodway + NLCD wetland + Very limited trail soils + Mean slope ≥10°,4,1380,34.10054264246882
+FEMA floodway + NLCD wetland + Very limited trail soils,3,9430,233.0203747235369
+FEMA floodway + Very limited trail soils + Mean slope ≥10°,3,488,12.058742615597668
+NLCD wetland + Very limited trail soils + Mean slope ≥10°,3,167,4.126659870501661
+FEMA floodway + NLCD wetland + Mean slope ≥10°,3,2,0.049421076293433064
+FEMA floodway + Very limited trail soils,2,2451,60.56552899760222
+NLCD wetland + Very limited trail soils,2,848,20.95453634841562
+NLCD wetland + Mean slope ≥10°,2,48,1.1861058310423935
+FEMA floodway + Mean slope ≥10°,2,16,0.3953686103474645
+FEMA floodway + NLCD wetland,2,10,0.24710538146716532
+Very limited trail soils + Mean slope ≥10°,2,5,0.12355269073358266
+Mean slope ≥10°,1,318,7.857951130655858
+Very limited trail soils,1,171,4.225502023088527
+FEMA floodway,1,69,1.7050271321234407
+NLCD wetland,1,45,1.111974216602244

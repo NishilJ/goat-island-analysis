@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "entrances",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "gate": "west", "land_review_acres": 2.2486589713512046, "water_acres": 0.0, "high_constraint_acres": 0.0, "parcel_offset_m": 3.4586961133099754, "drive_snap_m": 23.66473197141304, "walk_snap_m": 23.66473197141304, "bike_snap_m": 23.66473197141304 }, "geometry": { "type": "Point", "coordinates": [ -96.662279, 32.632745 ] } },
+{ "type": "Feature", "properties": { "gate": "east", "land_review_acres": 2.6193170435519524, "water_acres": 0.024710538146716532, "high_constraint_acres": 0.34594753405403145, "parcel_offset_m": 17.965617799984713, "drive_snap_m": 35.591715339967557, "walk_snap_m": 35.591715339967557, "bike_snap_m": 35.591715339967557 }, "geometry": { "type": "Point", "coordinates": [ -96.613367750681007, 32.627485319406823 ] } }
+]
+}
