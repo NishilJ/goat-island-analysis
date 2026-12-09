@@ -1,0 +1,30 @@
+{
+  "source_urls": [
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/TX_Pecos_Dallas_2018_D19/TIFF/USGS_1M_14_x71y362_TX_Pecos_Dallas_2018_D19.tif",
+    "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/TX_Pecos_Dallas_2018_D19/TIFF/USGS_1M_14_x72y362_TX_Pecos_Dallas_2018_D19.tif"
+  ],
+  "flight_year": 2019,
+  "vertical_datum": "NAVD88 (GEOID12B)",
+  "grid_m": 1,
+  "coverage_pct": 100.0,
+  "parcel_ids": [
+    "65055362010020100",
+    "65079661510030000",
+    "65130905010020000",
+    "65130905010030000",
+    "65130905010050000",
+    "65130905010060000",
+    "65146334010100000",
+    "65146334010140000"
+  ],
+  "slope_method": "Centered elevation differences on the 1 m mosaic, before clipping",
+  "elevation_display_percentiles_m": [
+    109.09711608886718,
+    118.69903793334962
+  ],
+  "elevation_m": {
+    "min": 106.45246124267578,
+    "max": 123.00881958007812
+  },
+  "slope_pct_area_below_2_deg": 44.797179616334176
+}
