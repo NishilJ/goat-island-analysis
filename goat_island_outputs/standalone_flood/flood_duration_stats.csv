@@ -1,0 +1,12 @@
+,0
+"high-flow threshold (cfs, 95th percentile)",10200
+high-flow events,261
+avg high-flow days per year (years with sufficient records),18.3
+"avg high-flow days per year, last 10 years with sufficient records (2017-2026)",22.5
+median event duration (days),2.0
+mean event duration (days),4.6
+longest event (days),59
+events lasting 7+ days (%),16.1
+events lasting 30+ days,5
+year with the most high-flow days,2015 (91 high-flow days)
+month with the most high-flow days,May

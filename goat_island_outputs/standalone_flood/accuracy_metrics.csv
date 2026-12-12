@@ -1,0 +1,6 @@
+,0
+overall_accuracy,0.7197197197197197
+kappa,0.4382912583926478
+roc_auc,0.8474535930499059
+train_points,2002.0
+test_points,1998.0

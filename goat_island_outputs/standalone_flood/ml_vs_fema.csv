@@ -1,0 +1,11 @@
+area,FEMA zone,mean_ML_probability,pct_high_susceptibility,acres
+Whole study box,Floodway,0.44999998807907104,24.83,7626.58
+Whole study box,100-year floodplain,0.5299999713897705,34.12,5665.06
+Whole study box,500-year floodplain,0.18000000715255737,2.68,739.91
+Whole study box,Outside SFHA,0.1899999976158142,5.89,11695.29
+Whole study box,Other or unmapped,0.33000001311302185,21.88,35.58
+Study parcels,Floodway,0.12,2.47,368.73
+Study parcels,100-year floodplain,0.45,30.08,177.47
+Study parcels,500-year floodplain,0.17,0.0,2.67
+Study parcels,Outside SFHA,0.35,0.0,6.45
+Study parcels,Other or unmapped,,,0.0

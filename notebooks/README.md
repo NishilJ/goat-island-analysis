@@ -17,3 +17,7 @@ The study area comprises eight parcels totaling 557.3 acres. Notebook 00 builds 
 Run notebooks from the repository root or the notebooks folder. Remote imagery retrieval requires authenticated Earth Engine access. The final trail figure uses saved environmental and road-access layers and runs locally.
 
 The suitability map is a planning screen. Model evaluation measures agreement with mapped reference labels. Field work would establish trail conditions, crossings, and public access.
+
+## Standalone flood analysis
+
+[Flood history and exposure](standalone/Standalone_Flood_History_and_Exposure.ipynb) consolidates Htoi San Roi's analysis of historical surface water, FEMA floodways, mapped trails, and Trinity River high flows. It uses bundled boundary and path data, downloads public source data, and writes to `goat_island_outputs/standalone_flood`.

@@ -1,0 +1,4 @@
+ml_class,miles,percent
+High (>0.66),0.11,1.7
+Moderate (0.33-0.66),0.56,8.6
+Low (<0.33),5.82,89.6

@@ -1,0 +1,4 @@
+threshold,cfs,events,flood_days_per_year,median_duration_days,peak_month,largest_flood
+90th,7040,400,37.0,2.0,May,1990
+95th,10200,261,18.3,2.0,May,1990
+99th,19600,74,3.7,2.0,May,1990

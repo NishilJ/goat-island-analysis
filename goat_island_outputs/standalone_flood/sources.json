@@ -1,0 +1,19 @@
+{
+  "boundary": "notebooks/standalone/inputs/study_parcels.geojson",
+  "paths": "notebooks/standalone/inputs/mapped_paths.geojson",
+  "water_occurrence": "https://storage.googleapis.com/global-surface-water/downloads2021/occurrence/occurrence_100W_40Nv1_4_2021.tif",
+  "elevation": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/13/TIFF/current/n33w097/USGS_13_n33w097.tif",
+  "land_cover": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N30W099_Map.tif",
+  "sentinel_scenes": [
+    "S2B_14SQB_20240614_0_L2A (0.0% cloud)"
+  ],
+  "fema_source": "FEMA NFHL",
+  "streamgage": "USGS-08057410",
+  "gauge_percentile": 95,
+  "gauge_threshold_cfs": 10200.0,
+  "gauge_dates": [
+    "1956-11-01",
+    "2026-12-10"
+  ],
+  "grid_m": 30
+}
