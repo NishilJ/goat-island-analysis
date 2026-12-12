@@ -1,8 +1,0 @@
-{
-  "status": "spatial outputs require review or refresh after boundary expansion",
-  "current_selected_parcels": 8,
-  "current_area_acres": 557.2827316578914,
-  "previous_area_acres": 486.5773109597455,
-  "added_parcel": "65055362010020100",
-  "note": "Existing source files may cover the added parcel, but historical parcel maps, masks, acreage summaries, and local model predictions have not been relabeled as updated. Rebuild corresponding notebook products for the eight-parcel footprint. Regional ML test results are not invalidated by this local boundary change."
-}

@@ -5,7 +5,6 @@ import ast
 import hashlib
 import json
 import math
-import shutil
 import time
 import numpy as np
 import pandas as pd
@@ -18,7 +17,6 @@ import requests
 import joblib
 from sklearn.metrics import classification_report, confusion_matrix, accuracy_score, f1_score
 
-CLIENT_DATE='2026-12-07'
 CRS='EPSG:26914'
 ACRE=4046.8564224
 CLASSES={21:'Developed',41:'Non-wetland forest',90:'Woody Wetlands',52:'Low vegetation',81:'Agriculture',95:'Emergent Herbaceous Wetlands',11:'Open Water',31:'Barren Land (Rock/Sand/Clay)'}
@@ -97,14 +95,10 @@ def run(root):
     width=math.ceil((roi.bounds[2]-left)/2);height=math.ceil((top-roi.bounds[1])/2)
     transform=rasterio.Affine(2,0,left,0,-2,top)
     inside=geometry_mask([roi.__geo_interface__],out_shape=(height,width),transform=transform,invert=True)
-    archive=out/'archive'/f'before_eight_parcel_refresh_{CLIENT_DATE}'
-    archive.mkdir(parents=True,exist_ok=True)
-    for name in ['goat_predictors_2022_2m.tif','land_cover.tif','model_confidence.tif','land_cover.png','model_confidence.png','class_areas.csv','prediction_coverage.json','run_manifest.json','boundary_refresh_required.json']:
-        if (out/name).exists() and not (archive/name).exists():shutil.copy2(out/name,archive/name)
-    old_features=archive/'goat_predictors_2022_2m.tif'
-    old_manifest=json.loads((archive/'run_manifest.json').read_text(encoding='utf-8'))
+    old_features=out/'goat_predictors_2022_2m.tif'
+    previous_scenes=manifest.get('imagery_provenance',{}).get('goat_island')
     array=np.full((len(bands),height,width),-9999,dtype='float32')
-    reuse=False;audit={'scene_ids_match':provenance==old_manifest['imagery_provenance']['goat_island']}
+    reuse=False;audit={'scene_ids_match':provenance==previous_scenes}
     if old_features.exists() and audit['scene_ids_match']:
         with rasterio.open(old_features) as src:
             old=src.read();old_valid=(old!=-9999).all(axis=0)&np.isfinite(old).all(axis=0)
@@ -179,7 +173,7 @@ def run(root):
     pd.DataFrame(classification_report(holdout.label,held_pred,labels=codes,target_names=[CLASSES[c] for c in codes],output_dict=True,zero_division=0)).T.to_csv(out/'refreshed_holdout_class_report.csv')
     pd.DataFrame(confusion_matrix(holdout.label,held_pred,labels=codes),index=codes,columns=codes).to_csv(out/'refreshed_holdout_confusion_matrix.csv')
     dump(out/'refreshed_holdout_metrics.json',held)
-    manifest.update({'run_utc':datetime.now(timezone.utc).isoformat(),'client_refresh_date':CLIENT_DATE,'boundary_hash':boundary_hash,
+    manifest.update({'run_utc':datetime.now(timezone.utc).isoformat(),'boundary_hash':boundary_hash,
         'parcel_ids':parcel_ids,'spatial_refresh_only':True,'model_sha256':model_hash,'model_refitted':False,
         'predictor_function_sha256':predictor_hash,'predictor_cache_audit':audit,'prediction_coverage':coverage,
         'refreshed_holdout_metrics':held,'sample_exclusion_audit':{'minimum_distance_m':min_distance,'samples_inside_10km':0,'training_rows':int(samples.split.eq('train').sum()),'holdout_rows':len(holdout)}})
@@ -189,7 +183,7 @@ def run(root):
     if sha(model_path)!=model_hash:raise RuntimeError('Saved model changed during prediction refresh')
     dump(out/'spatial_refresh_verification.json',{'model_unchanged':True,'model_sha256':model_hash,'boundary_hash':boundary_hash,
         'sample_sha256':sha(out/'training_and_holdout_samples.csv'),'predictor_sha256':sha(feature_path),
-        'old_predictions_archived':str(archive),'coverage':coverage,'holdout':held,'audit':audit})
+        'coverage':coverage,'holdout':held,'audit':audit})
     print(areas.to_string(index=False),flush=True);print('Coverage:',coverage,flush=True);print('Holdout:',held,flush=True)
     return coverage
 
