@@ -1,3 +1,33 @@
-/.idea
+# Editor and Python / Jupyter files
+/.idea/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
 
-/notebooks/archive
+# Local credentials
+.env
+.env.*
+!.env.example
+
+# Local archives and generated caches
+/notebooks/archive/
+/goat_island_outputs/boundary_updates/
+/goat_island_outputs/**/archive/
+/goat_island_outputs/**/cache/
+/goat_island_outputs/**/predictor_tiles/
+
+# Downloaded reference rasters and model artifacts
+/goat_island_outputs/ml_land_cover/chesapeake_test/reference/*.tif
+/goat_island_outputs/ml_land_cover/official_nlcd/**/*.tif
+/goat_island_outputs/ml_land_cover/goat_predictors_*.tif
+*.joblib
+
+# Temporary GIS and operating-system files
+*.gpkg-wal
+*.gpkg-shm
+*.tif.aux.xml
+*.tif.ovr
+.DS_Store
+Thumbs.db
