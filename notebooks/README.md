@@ -20,4 +20,4 @@ The suitability map is a planning screen. Model evaluation measures agreement wi
 
 ## Standalone flood analysis
 
-[Flood history and exposure](standalone/Standalone_Flood_History_and_Exposure.ipynb) consolidates Htoi San Roi's analysis of historical surface water, FEMA floodways, mapped trails, and Trinity River high flows. It uses bundled boundary and path data, downloads public source data, and writes to `goat_island_outputs/standalone_flood`.
+[Flood history and exposure](Standalone_Flood_History_and_Exposure.ipynb) consolidates Htoi San Roi's analysis of historical surface water, FEMA floodways, mapped trails, and Trinity River high flows. It reads the saved project boundary and mapped paths, downloads public source data, and writes to `goat_island_outputs/standalone_flood`.
