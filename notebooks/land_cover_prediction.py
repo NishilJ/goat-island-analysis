@@ -1,4 +1,4 @@
-"""Refresh notebook 07 predictions after a boundary change without refitting its RF."""
+"""Generate 2022 land-cover predictions for the eight study parcels with the saved Random Forest."""
 from pathlib import Path
 from datetime import datetime, timezone
 import ast
@@ -84,7 +84,7 @@ def run(root):
     samples=pd.read_csv(out/'training_and_holdout_samples.csv')
     points=gpd.GeoSeries(gpd.points_from_xy(samples.longitude,samples.latitude),crs=4326).to_crs(CRS)
     min_distance=float(points.distance(roi).min())
-    if min_distance<10000:raise ValueError('Cached samples violate expanded study exclusion; new sample design required')
+    if min_distance<10000:raise ValueError('Training or holdout samples fall within the 10 km study-area exclusion zone')
     ee.Initialize(project='stalwart-glider-279103')
     ns,predictor_hash=predictor_namespace(root)
     ee_roi=ee.Geometry(json.loads(json.dumps(saved_boundary.geometry.iloc[0].__geo_interface__)))
@@ -127,7 +127,7 @@ def run(root):
     audit['reuse_verified']=bool(reuse)
     print('Cache audit:',audit,flush=True)
     signature=hashlib.sha256((image.serialize()+json.dumps([boundary_hash,list(transform)[:6],width,height,bands])).encode()).hexdigest()[:20]
-    cache=out/'cache/boundary_refresh'/signature;cache.mkdir(parents=True,exist_ok=True)
+    cache=out/'cache/predictor_exports'/signature;cache.mkdir(parents=True,exist_ok=True)
     export=image.select(bands).toFloat().clip(ee_roi).unmask(-9999,False)
     if missing.any():
         rr,cc=np.where(missing);rmin,rmax=int(rr.min()),int(rr.max())+1;cmin,cmax=int(cc.min()),int(cc.max())+1
@@ -210,7 +210,7 @@ def make_maps(out,boundary,prediction,probability,transform,acres):
     fig,ax=plt.subplots(figsize=(12,8))
     im=ax.imshow(np.ma.masked_where(probability==-9999,probability),extent=extent,cmap='viridis',vmin=0,vmax=1,interpolation='nearest')
     boundary.boundary.plot(ax=ax,color='#292929',linewidth=.6)
-    ax.set(title='Goat Island ML class score | expanded eight-parcel footprint',xlabel='UTM easting (m)',ylabel='UTM northing (m)')
+    ax.set(title='Goat Island ML class score | eight study parcels',xlabel='UTM easting (m)',ylabel='UTM northing (m)')
     ax.ticklabel_format(style='plain',useOffset=False)
     fig.colorbar(im,ax=ax,label='Maximum RF class score (uncalibrated)',shrink=.8)
     fig.text(.08,.03,'High model scores do not establish local classification accuracy. Water and slough remain inside the parcel boundary.',fontsize=9)
