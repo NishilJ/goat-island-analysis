@@ -12,6 +12,10 @@
   "area_acres": 557.2827316578918,
   "catchment": "Dallas County 2024 TIGER/Line block groups intersecting a 5 km buffer of the eight-parcel boundary.",
   "coverage_check": "The block group GEOID set must match the saved ACS need layer exactly.",
+  "contributions": {
+    "Brian Pak": "Tract geography, demographic and development analysis",
+    "Aashir": "Block-group need index and road-access methods"
+  },
   "acs_block_groups": 20,
   "total_population": 50399,
   "need_method": "Aashir's 2020\u20132024 ACS index: 30% population density, 30% inverse income, 20% no vehicle, 20% demographic composition. Higher need starts at the local median.",
