@@ -1,0 +1,8 @@
+{
+"type": "FeatureCollection",
+"name": "belt_line_closure",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{ "type": "Feature", "properties": { "road": "South Belt Line Road", "extent": "Trinity River bridge and east approach to Bilindsay Road", "osm_way_ids": "30763476,9970075,1569191535", "closure_record": "https://dallascounty.civicweb.net/document/1046793/Authorize%20Work%20Order%20No.%202%20between%20Dallas%20Count.pdf?handle=7ADAC79DE40547D594264B661DA21487#page=1", "field_observation": "2026-10-17" }, "geometry": { "type": "LineString", "coordinates": [ [ -96.6156231, 32.6235876 ], [ -96.617092, 32.6219233 ], [ -96.6175738, 32.6214917 ], [ -96.6177908, 32.6212937 ], [ -96.6180038, 32.6211147 ], [ -96.6183238, 32.6208587 ], [ -96.6187138, 32.6205637 ], [ -96.6195563, 32.619874 ], [ -96.6246179, 32.615894 ] ] } }
+]
+}
